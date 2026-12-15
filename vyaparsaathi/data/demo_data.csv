@@ -1,0 +1,2524 @@
+date,product,category,quantity,selling_price,cost_price,customer,payment_status
+2025-09-19,Tea (250g),Beverages,3,123.69,103.44,Neha Iyer,Paid
+2025-09-19,Tea (250g),Beverages,6,119.71,100.12,Reyansh Chauhan,Paid
+2025-09-19,Detergent (1kg),Household,5,71.97,56.07,Riya Pillai,Paid
+2025-09-19,Household Items (Misc),Household,3,187.48,150.5,Sunita Iyer,Paid
+2025-09-19,Milk (1L),Dairy,6,30.33,28.2,Anika Rao,Paid
+2025-09-19,Cooking Oil (1L),Grocery Staples,6,338.17,294.41,Anita Desai,Paid
+2025-09-19,Wheat Flour (5kg),Grocery Staples,6,209.39,189.69,Nisha Yadav,Paid
+2025-09-20,Milk (1L),Dairy,8,29.05,27.01,Priya Nair,Paid
+2025-09-20,Household Items (Misc),Household,3,199.37,160.05,Arjun Joshi,Paid
+2025-09-20,Detergent (1kg),Household,5,68.94,53.71,Ishaan Yadav,Pending
+2025-09-22,Milk (1L),Dairy,2,23.88,22.2,Anita Malhotra,Pending
+2025-09-22,Sugar (1kg),Grocery Staples,5,236.57,217.69,Suresh Agarwal,Paid
+2025-09-22,Soft Drinks (1L),Beverages,4,56.22,41.76,Deepak Reddy,Paid
+2025-09-23,Household Items (Misc),Household,2,201.08,161.42,Pari Gupta,Paid
+2025-09-23,Toothpaste (150g),Personal Care,3,45.99,35.59,Kabir Bansal,Paid
+2025-09-23,Soap (Pack of 4),Personal Care,3,89.24,69.34,Aarav Menon,Paid
+2025-09-23,Wheat Flour (5kg),Grocery Staples,5,214.42,194.25,Geeta Mehta,Paid
+2025-09-23,Biscuits (Pack),Snacks & Food,4,34.69,27.85,Anika Nair,Paid
+2025-09-24,Soft Drinks (1L),Beverages,7,56.17,41.72,Kabir Desai,Paid
+2025-09-24,Wheat Flour (5kg),Grocery Staples,3,191.18,173.2,Pari Shah,Paid
+2025-09-24,Detergent (1kg),Household,3,73.7,57.42,Sanjay Rao,Paid
+2025-09-24,Milk (1L),Dairy,5,31.01,28.83,Rajesh Menon,Paid
+2025-09-24,Soft Drinks (1L),Beverages,7,52.41,38.93,Aadhya Shah,Paid
+2025-09-24,Wheat Flour (5kg),Grocery Staples,3,227.04,205.68,Rohan Kapoor,Paid
+2025-09-25,Wheat Flour (5kg),Grocery Staples,5,213.51,193.42,Rohan Nair,Paid
+2025-09-25,Biscuits (Pack),Snacks & Food,8,40.91,32.84,Pari Menon,Paid
+2025-09-25,Wheat Flour (5kg),Grocery Staples,3,217.6,197.13,Kabir Chopra,Paid
+2025-09-25,Rice (5kg),Grocery Staples,3,331.46,300.63,Reyansh Menon,Paid
+2025-09-26,Shampoo (200ml),Personal Care,7,55.96,44.59,Vivaan Singh,Paid
+2025-09-26,Rice (5kg),Grocery Staples,6,325.78,295.48,Anita Rao,Pending
+2025-09-26,Milk (1L),Dairy,1,25.68,23.88,Pooja Mehta,Paid
+2025-09-26,Soap (Pack of 4),Personal Care,4,89.92,69.86,Rohan Nair,Paid
+2025-09-26,Household Items (Misc),Household,2,184.48,148.09,Isha Bansal,Paid
+2025-09-26,Milk (1L),Dairy,5,29.87,27.77,Vihaan Chauhan,Paid
+2025-09-26,Household Items (Misc),Household,6,188.79,151.55,Sanjay Sharma,Paid
+2025-09-26,Biscuits (Pack),Snacks & Food,5,44.21,35.49,Ananya Sharma,Paid
+2025-09-26,Cooking Oil (1L),Grocery Staples,6,316.13,275.22,Sanjay Gupta,Paid
+2025-09-26,Milk (1L),Dairy,6,28.34,26.35,Priya Mishra,Paid
+2025-09-27,Stationery (Assorted),Stationery,5,135.91,85.59,Rohan Kapoor,Paid
+2025-09-27,Milk (1L),Dairy,1,29.32,27.26,Suresh Chopra,Paid
+2025-09-27,Rice (5kg),Grocery Staples,4,305.68,277.25,Isha Agarwal,Paid
+2025-09-27,Tea (250g),Beverages,3,115.24,96.38,Sai Malhotra,Paid
+2025-09-27,Wheat Flour (5kg),Grocery Staples,5,197.92,179.3,Reyansh Menon,Paid
+2025-09-27,Pulses (1kg),Grocery Staples,4,158.17,139.24,Reyansh Rao,Paid
+2025-09-27,Shampoo (200ml),Personal Care,2,44.1,35.14,Suresh Reddy,Paid
+2025-09-28,Sugar (1kg),Grocery Staples,2,255.47,235.08,Vivaan Singh,Paid
+2025-09-28,Cooking Oil (1L),Grocery Staples,6,346.54,301.7,Riya Patel,Pending
+2025-09-29,Wheat Flour (5kg),Grocery Staples,1,207.86,188.31,Kabir Desai,Paid
+2025-09-29,Soap (Pack of 4),Personal Care,4,90.18,70.07,Anita Mishra,Paid
+2025-09-29,Cooking Oil (1L),Grocery Staples,1,335.85,292.39,Sai Shah,Partial
+2025-09-29,Biscuits (Pack),Snacks & Food,5,39.86,32.0,Ananya Shah,Paid
+2025-09-29,Pulses (1kg),Grocery Staples,1,166.42,146.5,Reyansh Mishra,Paid
+2025-09-30,Shampoo (200ml),Personal Care,2,59.64,47.52,Rakesh Nair,Pending
+2025-09-30,Soft Drinks (1L),Beverages,4,54.01,40.12,Vihaan Chopra,Paid
+2025-09-30,Cooking Oil (1L),Grocery Staples,5,350.01,304.72,Isha Agarwal,Paid
+2025-09-30,Shampoo (200ml),Personal Care,4,57.93,46.16,Nisha Pillai,Paid
+2025-09-30,Cooking Oil (1L),Grocery Staples,5,316.87,275.87,Aadhya Malhotra,Paid
+2025-09-30,Biscuits (Pack),Snacks & Food,4,41.27,33.13,Vihaan Chopra,Paid
+2025-09-30,Cooking Oil (1L),Grocery Staples,3,342.98,298.6,Ishaan Yadav,Paid
+2025-10-01,Soft Drinks (1L),Beverages,1,54.41,40.42,Vivaan Kumar,Partial
+2025-10-01,Snacks (Namkeen 200g),Snacks & Food,5,84.42,67.55,Ananya Singh,Partial
+2025-10-01,Stationery (Assorted),Stationery,2,140.36,88.4,Anita Rao,Paid
+2025-10-02,Detergent (1kg),Household,3,71.39,55.62,Kavya Chauhan,Pending
+2025-10-02,Shampoo (200ml),Personal Care,3,54.38,43.33,Kavya Shah,Pending
+2025-10-02,Cooking Oil (1L),Grocery Staples,5,332.07,289.1,Vivaan Bansal,Paid
+2025-10-02,Sugar (1kg),Grocery Staples,7,245.61,226.0,Sai Chauhan,Paid
+2025-10-02,Wheat Flour (5kg),Grocery Staples,4,232.24,210.39,Saanvi Joshi,Paid
+2025-10-03,Milk (1L),Dairy,4,28.65,26.64,Aditya Mishra,Pending
+2025-10-04,Snacks (Namkeen 200g),Snacks & Food,5,87.01,69.62,Vikram Gupta,Paid
+2025-10-04,Rice (5kg),Grocery Staples,3,313.71,284.53,Ramesh Gupta,Paid
+2025-10-04,Coffee (200g),Beverages,4,47.55,36.74,Vikram Verma,Pending
+2025-10-04,Rice (5kg),Grocery Staples,7,313.38,284.23,Ishaan Yadav,Paid
+2025-10-04,Soap (Pack of 4),Personal Care,4,87.77,68.19,Aditya Verma,Paid
+2025-10-04,Wheat Flour (5kg),Grocery Staples,2,224.71,203.57,Vivaan Gupta,Pending
+2025-10-04,Detergent (1kg),Household,7,68.53,53.39,Geeta Chopra,Paid
+2025-10-04,Milk (1L),Dairy,6,28.23,26.25,Ramesh Shah,Paid
+2025-10-04,Rice (5kg),Grocery Staples,6,311.51,282.54,Sanjay Sharma,Paid
+2025-10-04,Pulses (1kg),Grocery Staples,9,158.2,139.27,Diya Kumar,Paid
+2025-10-04,Biscuits (Pack),Snacks & Food,4,41.27,33.13,Rajesh Joshi,Pending
+2025-10-04,Detergent (1kg),Household,2,67.61,52.67,Rajesh Joshi,Paid
+2025-10-04,Tea (250g),Beverages,3,123.4,103.2,Krishna Shah,Paid
+2025-10-04,Household Items (Misc),Household,4,199.99,160.54,Amit Patel,Paid
+2025-10-04,Stationery (Assorted),Stationery,4,141.1,88.86,Diya Gupta,Paid
+2025-10-04,Rice (5kg),Grocery Staples,7,321.81,291.88,Anita Rao,Paid
+2025-10-04,Household Items (Misc),Household,6,186.64,149.83,Ananya Yadav,Paid
+2025-10-04,Shampoo (200ml),Personal Care,3,53.22,42.41,Ananya Rao,Paid
+2025-10-04,Toothpaste (150g),Personal Care,6,43.04,33.3,Sai Chauhan,Paid
+2025-10-04,Cooking Oil (1L),Grocery Staples,10,345.68,300.95,Pari Singh,Partial
+2025-10-04,Wheat Flour (5kg),Grocery Staples,6,224.35,203.25,Sanjay Sharma,Paid
+2025-10-04,Shampoo (200ml),Personal Care,14,56.81,45.27,Nisha Chopra,Paid
+2025-10-04,Tea (250g),Beverages,4,125.42,104.89,Reyansh Rao,Paid
+2025-10-05,Cooking Oil (1L),Grocery Staples,4,351.44,305.96,Aditya Mishra,Paid
+2025-10-05,Cooking Oil (1L),Grocery Staples,3,339.01,295.14,Anika Rao,Paid
+2025-10-06,Rice (5kg),Grocery Staples,16,309.89,281.07,Kiran Kumar,Paid
+2025-10-06,Detergent (1kg),Household,3,72.83,56.74,Nisha Kapoor,Paid
+2025-10-06,Milk (1L),Dairy,4,29.54,27.47,Pari Yadav,Paid
+2025-10-06,Biscuits (Pack),Snacks & Food,2,39.86,32.0,Diya Yadav,Paid
+2025-10-06,Pulses (1kg),Grocery Staples,6,161.43,142.11,Kavya Shah,Paid
+2025-10-06,Biscuits (Pack),Snacks & Food,10,40.83,32.78,Kiran Kumar,Paid
+2025-10-06,Cooking Oil (1L),Grocery Staples,6,338.07,294.32,Priya Nair,Partial
+2025-10-06,Biscuits (Pack),Snacks & Food,2,34.6,27.77,Ishaan Yadav,Pending
+2025-10-06,Soft Drinks (1L),Beverages,26,48.65,36.14,Ananya Desai,Paid
+2025-10-06,Milk (1L),Dairy,21,30.9,28.73,Kabir Chopra,Paid
+2025-10-06,Biscuits (Pack),Snacks & Food,4,44.14,35.43,Anita Rao,Paid
+2025-10-06,Sugar (1kg),Grocery Staples,4,228.33,210.1,Aditya Mishra,Paid
+2025-10-06,Rice (5kg),Grocery Staples,8,313.84,284.65,Amit Singh,Partial
+2025-10-06,Tea (250g),Beverages,3,126.17,105.52,Pooja Singh,Paid
+2025-10-07,Stationery (Assorted),Stationery,3,124.26,78.26,Arjun Gupta,Pending
+2025-10-07,Wheat Flour (5kg),Grocery Staples,4,208.65,189.02,Anika Rao,Paid
+2025-10-08,Cooking Oil (1L),Grocery Staples,4,326.94,284.63,Kiran Sharma,Pending
+2025-10-08,Milk (1L),Dairy,7,27.96,26.0,Isha Verma,Paid
+2025-10-08,Pulses (1kg),Grocery Staples,3,161.09,141.81,Krishna Shah,Paid
+2025-10-09,Cooking Oil (1L),Grocery Staples,5,354.71,308.81,Nisha Yadav,Paid
+2025-10-10,Milk (1L),Dairy,6,29.4,27.34,Geeta Bansal,Paid
+2025-10-10,Coffee (200g),Beverages,4,49.15,37.98,Sunita Kumar,Paid
+2025-10-11,Wheat Flour (5kg),Grocery Staples,6,220.22,199.5,Isha Verma,Paid
+2025-10-11,Cooking Oil (1L),Grocery Staples,4,313.04,272.53,Pari Shah,Pending
+2025-10-11,Snacks (Namkeen 200g),Snacks & Food,8,87.32,69.87,Rakesh Nair,Pending
+2025-10-11,Soft Drinks (1L),Beverages,3,56.17,41.72,Aadhya Desai,Paid
+2025-10-11,Snacks (Namkeen 200g),Snacks & Food,2,86.97,69.59,Pooja Singh,Paid
+2025-10-11,Cooking Oil (1L),Grocery Staples,5,327.15,284.82,Pari Yadav,Paid
+2025-10-12,Biscuits (Pack),Snacks & Food,7,42.75,34.32,Geeta Kumar,Paid
+2025-10-12,Coffee (200g),Beverages,4,46.05,35.58,Vihaan Chopra,Paid
+2025-10-12,Sugar (1kg),Grocery Staples,11,249.39,229.48,Suresh Singh,Paid
+2025-10-13,Cooking Oil (1L),Grocery Staples,6,347.35,302.4,Neha Chauhan,Paid
+2025-10-13,Milk (1L),Dairy,3,28.73,26.71,Reyansh Patel,Partial
+2025-10-13,Tea (250g),Beverages,2,126.53,105.82,Vihaan Nair,Pending
+2025-10-13,Sugar (1kg),Grocery Staples,4,265.93,244.7,Anika Shah,Paid
+2025-10-13,Tea (250g),Beverages,5,120.67,100.92,Sanjay Menon,Paid
+2025-10-13,Biscuits (Pack),Snacks & Food,3,36.46,29.27,Anita Desai,Paid
+2025-10-14,Soft Drinks (1L),Beverages,6,56.99,42.33,Ishaan Yadav,Paid
+2025-10-14,Shampoo (200ml),Personal Care,2,53.65,42.75,Aditya Verma,Paid
+2025-10-14,Toothpaste (150g),Personal Care,3,47.46,36.72,Isha Sharma,Paid
+2025-10-15,Cooking Oil (1L),Grocery Staples,5,341.16,297.01,Sunita Iyer,Pending
+2025-10-15,Pulses (1kg),Grocery Staples,5,165.54,145.73,Reyansh Mishra,Pending
+2025-10-15,Biscuits (Pack),Snacks & Food,3,42.95,34.48,Vikram Gupta,Paid
+2025-10-15,Soft Drinks (1L),Beverages,6,55.16,40.97,Deepak Chauhan,Paid
+2025-10-15,Toothpaste (150g),Personal Care,7,47.75,36.95,Rakesh Nair,Pending
+2025-10-16,Snacks (Namkeen 200g),Snacks & Food,1,86.07,68.87,Isha Joshi,Paid
+2025-10-16,Soap (Pack of 4),Personal Care,2,88.34,68.64,Geeta Agarwal,Paid
+2025-10-16,Tea (250g),Beverages,5,114.05,95.38,Priya Gupta,Paid
+2025-10-16,Toothpaste (150g),Personal Care,1,43.87,33.95,Geeta Kumar,Paid
+2025-10-16,Snacks (Namkeen 200g),Snacks & Food,4,86.94,69.56,Pari Yadav,Pending
+2025-10-16,Toothpaste (150g),Personal Care,5,44.43,34.38,Kavya Agarwal,Paid
+2025-10-16,Wheat Flour (5kg),Grocery Staples,3,210.24,190.46,Vikram Reddy,Pending
+2025-10-17,Cooking Oil (1L),Grocery Staples,2,347.49,302.53,Aadhya Malhotra,Paid
+2025-10-17,Soap (Pack of 4),Personal Care,4,91.42,71.03,Saanvi Patel,Partial
+2025-10-17,Sugar (1kg),Grocery Staples,5,255.46,235.07,Riya Pillai,Paid
+2025-10-17,Soap (Pack of 4),Personal Care,2,83.19,64.64,Anita Bansal,Paid
+2025-10-17,Coffee (200g),Beverages,7,48.02,37.11,Nisha Yadav,Paid
+2025-10-17,Biscuits (Pack),Snacks & Food,7,42.91,34.45,Vihaan Bansal,Paid
+2025-10-17,Cooking Oil (1L),Grocery Staples,3,271.95,236.76,Saanvi Sharma,Paid
+2025-10-17,Milk (1L),Dairy,5,28.1,26.13,Rajesh Malhotra,Partial
+2025-10-17,Soft Drinks (1L),Beverages,4,56.3,41.82,Diya Gupta,Paid
+2025-10-18,Sugar (1kg),Grocery Staples,6,247.92,228.13,Ramesh Mehta,Paid
+2025-10-18,Wheat Flour (5kg),Grocery Staples,4,212.06,192.11,Pooja Verma,Paid
+2025-10-18,Cooking Oil (1L),Grocery Staples,2,341.83,297.6,Reyansh Malhotra,Paid
+2025-10-18,Rice (5kg),Grocery Staples,4,328.49,297.94,Saanvi Kapoor,Pending
+2025-10-18,Rice (5kg),Grocery Staples,3,303.13,274.94,Neha Iyer,Paid
+2025-10-18,Soap (Pack of 4),Personal Care,4,88.72,68.93,Pooja Mishra,Paid
+2025-10-18,Pulses (1kg),Grocery Staples,6,142.7,125.62,Isha Mehta,Paid
+2025-10-18,Snacks (Namkeen 200g),Snacks & Food,3,67.71,54.18,Anita Desai,Partial
+2025-10-18,Cooking Oil (1L),Grocery Staples,2,321.44,279.85,Sai Chauhan,Pending
+2025-10-18,Milk (1L),Dairy,2,30.7,28.55,Pari Shah,Paid
+2025-10-18,Snacks (Namkeen 200g),Snacks & Food,3,83.63,66.92,Priya Nair,Paid
+2025-10-18,Detergent (1kg),Household,5,70.44,54.88,Pari Gupta,Paid
+2025-10-18,Milk (1L),Dairy,5,30.09,27.98,Anita Rao,Partial
+2025-10-18,Sugar (1kg),Grocery Staples,2,259.23,238.54,Vivaan Patel,Paid
+2025-10-19,Detergent (1kg),Household,4,70.85,55.2,Sai Kapoor,Pending
+2025-10-19,Soft Drinks (1L),Beverages,2,52.27,38.83,Diya Mishra,Paid
+2025-10-19,Coffee (200g),Beverages,2,46.18,35.68,Rajesh Joshi,Paid
+2025-10-19,Pulses (1kg),Grocery Staples,1,166.18,146.29,Saanvi Kapoor,Paid
+2025-10-20,Soft Drinks (1L),Beverages,4,53.6,39.81,Manoj Chauhan,Paid
+2025-10-20,Shampoo (200ml),Personal Care,4,54.91,43.75,Sanjay Gupta,Paid
+2025-10-20,Wheat Flour (5kg),Grocery Staples,1,215.96,195.64,Ishaan Menon,Paid
+2025-10-20,Detergent (1kg),Household,4,69.18,53.9,Rohan Agarwal,Paid
+2025-10-20,Soft Drinks (1L),Beverages,7,51.93,38.57,Vihaan Gupta,Paid
+2025-10-21,Tea (250g),Beverages,3,117.28,98.08,Manoj Sharma,Paid
+2025-10-21,Soap (Pack of 4),Personal Care,5,87.32,67.84,Rajesh Sharma,Paid
+2025-10-21,Soft Drinks (1L),Beverages,5,52.15,38.74,Mahesh Kapoor,Paid
+2025-10-21,Stationery (Assorted),Stationery,3,130.59,82.24,Sanjay Mehta,Paid
+2025-10-21,Rice (5kg),Grocery Staples,1,331.47,300.64,Vihaan Gupta,Paid
+2025-10-21,Sugar (1kg),Grocery Staples,3,239.16,220.07,Rajesh Iyer,Paid
+2025-10-22,Cooking Oil (1L),Grocery Staples,6,345.89,301.13,Vihaan Shah,Pending
+2025-10-22,Coffee (200g),Beverages,3,48.15,37.21,Saanvi Patel,Partial
+2025-10-23,Shampoo (200ml),Personal Care,3,58.39,46.53,Kabir Bansal,Paid
+2025-10-23,Coffee (200g),Beverages,5,45.34,35.04,Reyansh Menon,Paid
+2025-10-23,Soft Drinks (1L),Beverages,3,54.08,40.17,Reyansh Desai,Paid
+2025-10-24,Toothpaste (150g),Personal Care,4,45.71,35.37,Suresh Gupta,Paid
+2025-10-24,Biscuits (Pack),Snacks & Food,4,43.31,34.77,Sanjay Sharma,Pending
+2025-10-24,Cooking Oil (1L),Grocery Staples,3,328.43,285.93,Suresh Chopra,Paid
+2025-10-24,Stationery (Assorted),Stationery,3,132.41,83.39,Kavya Yadav,Partial
+2025-10-24,Milk (1L),Dairy,3,28.62,26.61,Kavya Kapoor,Pending
+2025-10-24,Sugar (1kg),Grocery Staples,1,259.61,238.89,Kavya Kapoor,Paid
+2025-10-24,Snacks (Namkeen 200g),Snacks & Food,4,80.35,64.29,Riya Chopra,Paid
+2025-10-24,Biscuits (Pack),Snacks & Food,3,40.71,32.68,Myra Reddy,Paid
+2025-10-25,Tea (250g),Beverages,2,124.55,104.16,Geeta Chopra,Paid
+2025-10-25,Wheat Flour (5kg),Grocery Staples,8,226.94,205.59,Pooja Singh,Paid
+2025-10-25,Detergent (1kg),Household,3,71.93,56.04,Pooja Mehta,Paid
+2025-10-25,Wheat Flour (5kg),Grocery Staples,4,230.54,208.85,Anika Nair,Paid
+2025-10-25,Sugar (1kg),Grocery Staples,1,239.37,220.26,Amit Agarwal,Paid
+2025-10-25,Shampoo (200ml),Personal Care,4,59.4,47.33,Vihaan Kapoor,Paid
+2025-10-25,Biscuits (Pack),Snacks & Food,2,43.72,35.1,Ramesh Shah,Paid
+2025-10-25,Pulses (1kg),Grocery Staples,4,159.05,140.01,Arjun Joshi,Paid
+2025-10-25,Wheat Flour (5kg),Grocery Staples,2,214.01,193.88,Pari Shah,Paid
+2025-10-25,Soft Drinks (1L),Beverages,3,55.14,40.96,Pooja Singh,Pending
+2025-10-25,Pulses (1kg),Grocery Staples,2,164.54,144.85,Krishna Nair,Paid
+2025-10-26,Rice (5kg),Grocery Staples,4,298.5,270.74,Ramesh Singh,Paid
+2025-10-26,Stationery (Assorted),Stationery,2,127.54,80.32,Mahesh Gupta,Pending
+2025-10-26,Snacks (Namkeen 200g),Snacks & Food,4,86.35,69.09,Sunita Singh,Paid
+2025-10-26,Sugar (1kg),Grocery Staples,4,249.26,229.36,Mahesh Chopra,Pending
+2025-10-26,Sugar (1kg),Grocery Staples,3,195.57,179.96,Rajesh Menon,Paid
+2025-10-27,Biscuits (Pack),Snacks & Food,2,44.18,35.46,Reyansh Patel,Paid
+2025-10-27,Biscuits (Pack),Snacks & Food,5,43.19,34.67,Aadhya Mishra,Partial
+2025-10-27,Soap (Pack of 4),Personal Care,3,92.67,72.0,Riya Pillai,Paid
+2025-10-28,Cooking Oil (1L),Grocery Staples,3,346.23,301.43,Vihaan Nair,Paid
+2025-10-28,Shampoo (200ml),Personal Care,6,58.59,46.69,Anita Bansal,Paid
+2025-10-28,Shampoo (200ml),Personal Care,4,59.73,47.59,Vihaan Nair,Paid
+2025-10-29,Sugar (1kg),Grocery Staples,3,254.2,233.91,Suresh Reddy,Paid
+2025-10-29,Shampoo (200ml),Personal Care,6,58.58,46.68,Vivaan Bansal,Paid
+2025-10-29,Wheat Flour (5kg),Grocery Staples,4,212.17,192.21,Nisha Chopra,Paid
+2025-10-29,Toothpaste (150g),Personal Care,5,44.61,34.52,Krishna Shah,Partial
+2025-10-29,Household Items (Misc),Household,4,196.66,157.87,Reyansh Mishra,Paid
+2025-10-29,Milk (1L),Dairy,3,30.43,28.29,Vihaan Nair,Paid
+2025-10-29,Coffee (200g),Beverages,2,46.21,35.71,Riya Reddy,Pending
+2025-10-29,Wheat Flour (5kg),Grocery Staples,2,213.06,193.02,Sanjay Sharma,Paid
+2025-10-29,Snacks (Namkeen 200g),Snacks & Food,8,88.65,70.93,Neha Kapoor,Partial
+2025-10-30,Soft Drinks (1L),Beverages,3,54.66,40.6,Ramesh Singh,Partial
+2025-10-30,Cooking Oil (1L),Grocery Staples,5,328.29,285.81,Pari Gupta,Paid
+2025-10-30,Rice (5kg),Grocery Staples,1,306.3,277.81,Riya Singh,Paid
+2025-10-31,Wheat Flour (5kg),Grocery Staples,1,224.38,203.27,Pari Iyer,Paid
+2025-10-31,Shampoo (200ml),Personal Care,4,58.58,46.68,Anita Desai,Paid
+2025-10-31,Detergent (1kg),Household,1,67.09,52.27,Sai Shah,Paid
+2025-10-31,Pulses (1kg),Grocery Staples,5,156.67,137.92,Geeta Agarwal,Partial
+2025-11-01,Wheat Flour (5kg),Grocery Staples,7,223.31,202.3,Amit Patel,Paid
+2025-11-01,Cooking Oil (1L),Grocery Staples,7,350.08,304.78,Riya Desai,Paid
+2025-11-01,Sugar (1kg),Grocery Staples,6,245.5,225.9,Neha Kapoor,Paid
+2025-11-01,Toothpaste (150g),Personal Care,8,43.61,33.75,Vikram Reddy,Partial
+2025-11-01,Tea (250g),Beverages,5,126.24,105.58,Priya Nair,Paid
+2025-11-01,Detergent (1kg),Household,5,69.8,54.38,Pooja Mishra,Paid
+2025-11-01,Biscuits (Pack),Snacks & Food,6,41.46,33.28,Neha Singh,Paid
+2025-11-01,Toothpaste (150g),Personal Care,4,47.17,36.5,Sanjay Rao,Paid
+2025-11-02,Pulses (1kg),Grocery Staples,7,170.48,150.08,Vivaan Patel,Paid
+2025-11-02,Snacks (Namkeen 200g),Snacks & Food,2,89.25,71.41,Kiran Chopra,Paid
+2025-11-02,Soft Drinks (1L),Beverages,5,50.13,37.24,Nisha Pillai,Paid
+2025-11-02,Shampoo (200ml),Personal Care,2,53.91,42.96,Reyansh Chopra,Paid
+2025-11-02,Pulses (1kg),Grocery Staples,4,158.75,139.75,Amit Mehta,Paid
+2025-11-02,Detergent (1kg),Household,4,67.92,52.91,Reyansh Chauhan,Paid
+2025-11-02,Cooking Oil (1L),Grocery Staples,4,344.57,299.98,Kabir Chopra,Paid
+2025-11-02,Snacks (Namkeen 200g),Snacks & Food,3,84.72,67.79,Nisha Patel,Partial
+2025-11-03,Shampoo (200ml),Personal Care,3,55.38,44.13,Sanjay Kumar,Paid
+2025-11-03,Wheat Flour (5kg),Grocery Staples,6,223.93,202.86,Nisha Chauhan,Paid
+2025-11-03,Soap (Pack of 4),Personal Care,7,92.81,72.11,Kiran Kapoor,Paid
+2025-11-03,Biscuits (Pack),Snacks & Food,3,39.82,31.96,Ishaan Gupta,Paid
+2025-11-03,Household Items (Misc),Household,4,161.24,129.44,Anita Mishra,Partial
+2025-11-03,Sugar (1kg),Grocery Staples,6,236.74,217.84,Ananya Mehta,Paid
+2025-11-03,Coffee (200g),Beverages,4,48.48,37.46,Anita Rao,Paid
+2025-11-04,Cooking Oil (1L),Grocery Staples,5,318.0,276.85,Riya Reddy,Partial
+2025-11-04,Snacks (Namkeen 200g),Snacks & Food,4,83.78,67.04,Meera Chauhan,Paid
+2025-11-04,Tea (250g),Beverages,3,116.17,97.15,Amit Pillai,Paid
+2025-11-04,Rice (5kg),Grocery Staples,3,305.81,277.37,Nisha Kapoor,Paid
+2025-11-04,Rice (5kg),Grocery Staples,4,302.5,274.37,Isha Joshi,Partial
+2025-11-05,Stationery (Assorted),Stationery,4,135.01,85.03,Nisha Patel,Paid
+2025-11-05,Tea (250g),Beverages,4,119.96,100.32,Amit Mehta,Paid
+2025-11-06,Sugar (1kg),Grocery Staples,2,233.78,215.12,Sanjay Menon,Paid
+2025-11-06,Snacks (Namkeen 200g),Snacks & Food,6,80.01,64.02,Sunita Chopra,Pending
+2025-11-06,Snacks (Namkeen 200g),Snacks & Food,2,84.18,67.36,Neha Kapoor,Paid
+2025-11-06,Stationery (Assorted),Stationery,2,128.69,81.05,Sanjay Rao,Paid
+2025-11-06,Toothpaste (150g),Personal Care,3,47.73,36.93,Manoj Verma,Partial
+2025-11-06,Soft Drinks (1L),Beverages,1,53.54,39.77,Mahesh Chopra,Partial
+2025-11-06,Toothpaste (150g),Personal Care,4,47.8,36.99,Manoj Chauhan,Paid
+2025-11-07,Milk (1L),Dairy,6,29.29,27.23,Sanjay Rao,Paid
+2025-11-07,Rice (5kg),Grocery Staples,4,305.5,277.09,Pooja Singh,Pending
+2025-11-07,Sugar (1kg),Grocery Staples,5,254.86,234.52,Nisha Kapoor,Paid
+2025-11-07,Sugar (1kg),Grocery Staples,4,260.84,240.02,Kavya Agarwal,Paid
+2025-11-08,Cooking Oil (1L),Grocery Staples,4,331.25,288.39,Ramesh Agarwal,Pending
+2025-11-08,Biscuits (Pack),Snacks & Food,2,41.11,33.0,Vivaan Bansal,Paid
+2025-11-08,Stationery (Assorted),Stationery,1,136.42,85.91,Anika Desai,Paid
+2025-11-08,Pulses (1kg),Grocery Staples,7,171.52,150.99,Amit Singh,Pending
+2025-11-08,Wheat Flour (5kg),Grocery Staples,4,224.21,203.12,Saanvi Patel,Paid
+2025-11-08,Biscuits (Pack),Snacks & Food,5,41.43,33.26,Saanvi Sharma,Paid
+2025-11-08,Tea (250g),Beverages,8,114.59,95.83,Deepak Chauhan,Paid
+2025-11-08,Snacks (Namkeen 200g),Snacks & Food,3,87.32,69.87,Anita Rao,Paid
+2025-11-09,Pulses (1kg),Grocery Staples,7,158.47,139.5,Sanjay Mehta,Paid
+2025-11-09,Milk (1L),Dairy,5,28.58,26.57,Ramesh Gupta,Paid
+2025-11-09,Sugar (1kg),Grocery Staples,4,246.46,226.79,Diya Gupta,Paid
+2025-11-09,Wheat Flour (5kg),Grocery Staples,3,225.28,204.09,Krishna Shah,Paid
+2025-11-09,Soap (Pack of 4),Personal Care,2,90.42,70.25,Rohan Gupta,Paid
+2025-11-09,Cooking Oil (1L),Grocery Staples,6,355.52,309.52,Pari Gupta,Paid
+2025-11-09,Biscuits (Pack),Snacks & Food,3,40.99,32.9,Riya Patel,Partial
+2025-11-10,Cooking Oil (1L),Grocery Staples,6,318.5,277.29,Vihaan Nair,Pending
+2025-11-10,Pulses (1kg),Grocery Staples,4,153.51,135.14,Nisha Patel,Paid
+2025-11-10,Soap (Pack of 4),Personal Care,3,91.5,71.09,Vihaan Nair,Paid
+2025-11-10,Soap (Pack of 4),Personal Care,3,89.23,69.33,Rajesh Malhotra,Pending
+2025-11-10,Milk (1L),Dairy,3,30.74,28.58,Nisha Yadav,Paid
+2025-11-10,Wheat Flour (5kg),Grocery Staples,4,209.59,189.87,Riya Patel,Paid
+2025-11-10,Rice (5kg),Grocery Staples,5,306.99,278.44,Reyansh Patel,Pending
+2025-11-11,Soft Drinks (1L),Beverages,3,52.0,38.63,Rohan Kapoor,Paid
+2025-11-11,Household Items (Misc),Household,2,197.62,158.64,Rajesh Sharma,Paid
+2025-11-11,Pulses (1kg),Grocery Staples,5,169.13,148.89,Sai Kapoor,Pending
+2025-11-11,Wheat Flour (5kg),Grocery Staples,1,215.23,194.98,Rohan Gupta,Paid
+2025-11-11,Snacks (Namkeen 200g),Snacks & Food,3,80.13,64.11,Kabir Bansal,Partial
+2025-11-12,Pulses (1kg),Grocery Staples,1,155.48,136.87,Suresh Singh,Paid
+2025-11-12,Wheat Flour (5kg),Grocery Staples,3,212.11,192.16,Anita Chauhan,Paid
+2025-11-12,Soap (Pack of 4),Personal Care,6,88.5,68.76,Saanvi Joshi,Partial
+2025-11-12,Sugar (1kg),Grocery Staples,2,245.95,226.32,Saanvi Mishra,Paid
+2025-11-12,Biscuits (Pack),Snacks & Food,5,39.58,31.77,Pari Singh,Paid
+2025-11-12,Wheat Flour (5kg),Grocery Staples,1,209.33,189.64,Kiran Nair,Paid
+2025-11-12,Toothpaste (150g),Personal Care,4,45.81,35.45,Saanvi Joshi,Partial
+2025-11-12,Sugar (1kg),Grocery Staples,5,238.96,219.88,Ishaan Gupta,Paid
+2025-11-13,Snacks (Namkeen 200g),Snacks & Food,3,87.46,69.98,Ramesh Shah,Paid
+2025-11-13,Rice (5kg),Grocery Staples,5,308.82,280.1,Nisha Pillai,Paid
+2025-11-13,Biscuits (Pack),Snacks & Food,4,42.21,33.88,Sanjay Singh,Paid
+2025-11-14,Soft Drinks (1L),Beverages,7,49.24,36.58,Neha Kapoor,Paid
+2025-11-14,Milk (1L),Dairy,4,29.06,27.02,Diya Gupta,Paid
+2025-11-14,Milk (1L),Dairy,3,27.78,25.83,Diya Desai,Paid
+2025-11-15,Soft Drinks (1L),Beverages,4,51.7,38.4,Kiran Kapoor,Pending
+2025-11-15,Detergent (1kg),Household,3,69.34,54.02,Pooja Shah,Pending
+2025-11-15,Milk (1L),Dairy,4,30.4,28.27,Riya Agarwal,Paid
+2025-11-15,Pulses (1kg),Grocery Staples,2,139.22,122.56,Suresh Reddy,Paid
+2025-11-15,Household Items (Misc),Household,6,192.3,154.37,Rohan Gupta,Paid
+2025-11-15,Stationery (Assorted),Stationery,2,137.64,86.68,Neha Chauhan,Paid
+2025-11-15,Shampoo (200ml),Personal Care,5,53.03,42.26,Sai Mehta,Partial
+2025-11-15,Tea (250g),Beverages,7,120.88,101.09,Geeta Desai,Paid
+2025-11-16,Detergent (1kg),Household,7,71.61,55.79,Ishaan Menon,Paid
+2025-11-16,Snacks (Namkeen 200g),Snacks & Food,8,86.68,69.36,Vihaan Chauhan,Paid
+2025-11-16,Biscuits (Pack),Snacks & Food,4,40.08,32.17,Saanvi Mishra,Paid
+2025-11-16,Soft Drinks (1L),Beverages,4,54.17,40.24,Kabir Bansal,Paid
+2025-11-16,Cooking Oil (1L),Grocery Staples,3,343.81,299.32,Ananya Shah,Paid
+2025-11-16,Household Items (Misc),Household,3,197.18,158.29,Manoj Verma,Partial
+2025-11-16,Wheat Flour (5kg),Grocery Staples,4,229.59,207.99,Ananya Singh,Pending
+2025-11-16,Coffee (200g),Beverages,5,49.04,37.89,Amit Patel,Pending
+2025-11-16,Detergent (1kg),Household,3,70.53,54.95,Isha Verma,Paid
+2025-11-17,Shampoo (200ml),Personal Care,7,58.34,46.49,Vihaan Chauhan,Paid
+2025-11-17,Toothpaste (150g),Personal Care,6,39.55,30.6,Neha Iyer,Paid
+2025-11-17,Cooking Oil (1L),Grocery Staples,2,288.54,251.2,Aarav Chopra,Paid
+2025-11-17,Pulses (1kg),Grocery Staples,4,165.47,145.67,Isha Mehta,Paid
+2025-11-17,Milk (1L),Dairy,8,29.7,27.62,Deepak Reddy,Partial
+2025-11-17,Biscuits (Pack),Snacks & Food,3,41.3,33.15,Rajesh Iyer,Pending
+2025-11-18,Toothpaste (150g),Personal Care,3,38.74,29.98,Sunita Singh,Paid
+2025-11-18,Cooking Oil (1L),Grocery Staples,2,327.87,285.44,Nisha Pillai,Paid
+2025-11-19,Milk (1L),Dairy,3,30.64,28.49,Rajesh Menon,Paid
+2025-11-19,Biscuits (Pack),Snacks & Food,5,41.02,32.93,Ananya Mehta,Paid
+2025-11-19,Sugar (1kg),Grocery Staples,3,239.79,220.65,Sunita Kumar,Paid
+2025-11-20,Biscuits (Pack),Snacks & Food,4,39.68,31.85,Amit Singh,Paid
+2025-11-20,Tea (250g),Beverages,3,127.25,106.42,Neha Chauhan,Paid
+2025-11-20,Snacks (Namkeen 200g),Snacks & Food,12,83.85,67.09,Mahesh Kapoor,Pending
+2025-11-20,Tea (250g),Beverages,8,126.32,105.64,Ishaan Gupta,Partial
+2025-11-22,Wheat Flour (5kg),Grocery Staples,4,220.59,199.84,Anita Mishra,Paid
+2025-11-22,Milk (1L),Dairy,2,28.1,26.13,Sanjay Singh,Paid
+2025-11-22,Shampoo (200ml),Personal Care,10,56.45,44.98,Manoj Chauhan,Paid
+2025-11-22,Milk (1L),Dairy,6,27.81,25.86,Sai Shah,Paid
+2025-11-22,Cooking Oil (1L),Grocery Staples,6,268.85,234.06,Ananya Joshi,Paid
+2025-11-23,Wheat Flour (5kg),Grocery Staples,5,224.68,203.54,Anita Rao,Paid
+2025-11-23,Pulses (1kg),Grocery Staples,6,161.8,142.44,Pari Singh,Paid
+2025-11-23,Soft Drinks (1L),Beverages,6,53.11,39.45,Geeta Desai,Paid
+2025-11-24,Snacks (Namkeen 200g),Snacks & Food,6,85.91,68.74,Rajesh Joshi,Paid
+2025-11-24,Tea (250g),Beverages,4,118.41,99.03,Krishna Malhotra,Paid
+2025-11-24,Wheat Flour (5kg),Grocery Staples,5,193.4,175.21,Rakesh Joshi,Paid
+2025-11-25,Wheat Flour (5kg),Grocery Staples,1,233.48,211.52,Deepak Desai,Paid
+2025-11-25,Tea (250g),Beverages,4,124.83,104.4,Arjun Joshi,Partial
+2025-11-25,Detergent (1kg),Household,3,74.31,57.89,Sanjay Mehta,Partial
+2025-11-26,Wheat Flour (5kg),Grocery Staples,7,228.49,207.0,Sunita Iyer,Paid
+2025-11-26,Coffee (200g),Beverages,4,48.7,37.63,Ramesh Agarwal,Paid
+2025-11-26,Cooking Oil (1L),Grocery Staples,5,350.32,304.99,Ananya Kapoor,Paid
+2025-11-26,Milk (1L),Dairy,2,29.38,27.32,Reyansh Desai,Paid
+2025-11-27,Cooking Oil (1L),Grocery Staples,3,323.1,281.29,Kabir Chopra,Paid
+2025-11-27,Household Items (Misc),Household,4,191.33,153.59,Suresh Reddy,Partial
+2025-11-27,Milk (1L),Dairy,2,27.89,25.93,Sunita Pillai,Paid
+2025-11-27,Sugar (1kg),Grocery Staples,3,248.65,228.8,Sanjay Kumar,Partial
+2025-11-28,Cooking Oil (1L),Grocery Staples,3,317.62,276.52,Krishna Malhotra,Paid
+2025-11-28,Biscuits (Pack),Snacks & Food,2,40.39,32.42,Anita Chauhan,Partial
+2025-11-28,Stationery (Assorted),Stationery,2,140.79,88.67,Isha Sharma,Paid
+2025-11-29,Tea (250g),Beverages,5,119.32,99.79,Suresh Gupta,Paid
+2025-11-30,Milk (1L),Dairy,4,27.67,25.73,Amit Singh,Paid
+2025-11-30,Cooking Oil (1L),Grocery Staples,9,323.21,281.39,Reyansh Chauhan,Paid
+2025-11-30,Wheat Flour (5kg),Grocery Staples,6,217.45,196.99,Pooja Kumar,Partial
+2025-11-30,Coffee (200g),Beverages,5,45.31,35.01,Aarav Yadav,Paid
+2025-12-01,Wheat Flour (5kg),Grocery Staples,4,227.93,206.49,Arjun Reddy,Paid
+2025-12-01,Coffee (200g),Beverages,4,38.06,29.41,Anita Mishra,Paid
+2025-12-01,Shampoo (200ml),Personal Care,4,55.08,43.89,Nisha Chopra,Paid
+2025-12-01,Wheat Flour (5kg),Grocery Staples,2,227.29,205.91,Deepak Reddy,Paid
+2025-12-01,Snacks (Namkeen 200g),Snacks & Food,4,86.36,69.1,Mahesh Chopra,Partial
+2025-12-01,Wheat Flour (5kg),Grocery Staples,6,225.89,204.64,Geeta Kumar,Paid
+2025-12-01,Biscuits (Pack),Snacks & Food,7,43.55,34.96,Krishna Singh,Paid
+2025-12-01,Soft Drinks (1L),Beverages,6,56.57,42.02,Kiran Sharma,Pending
+2025-12-01,Soap (Pack of 4),Personal Care,2,90.78,70.53,Amit Chopra,Paid
+2025-12-02,Soap (Pack of 4),Personal Care,4,86.99,67.59,Riya Desai,Paid
+2025-12-02,Milk (1L),Dairy,3,27.77,25.82,Vikram Singh,Pending
+2025-12-03,Tea (250g),Beverages,9,122.19,102.19,Pooja Shah,Paid
+2025-12-03,Wheat Flour (5kg),Grocery Staples,4,225.56,204.34,Kavya Yadav,Paid
+2025-12-03,Soft Drinks (1L),Beverages,5,51.87,38.53,Pooja Singh,Paid
+2025-12-04,Snacks (Namkeen 200g),Snacks & Food,2,86.96,69.58,Ananya Chopra,Paid
+2025-12-04,Cooking Oil (1L),Grocery Staples,3,343.58,299.12,Riya Agarwal,Paid
+2025-12-04,Wheat Flour (5kg),Grocery Staples,2,232.87,210.96,Amit Singh,Paid
+2025-12-05,Biscuits (Pack),Snacks & Food,1,40.5,32.51,Krishna Yadav,Pending
+2025-12-05,Rice (5kg),Grocery Staples,7,302.87,274.7,Vihaan Shah,Paid
+2025-12-05,Sugar (1kg),Grocery Staples,3,217.52,200.16,Mahesh Kapoor,Paid
+2025-12-05,Detergent (1kg),Household,7,57.37,44.69,Myra Reddy,Paid
+2025-12-06,Tea (250g),Beverages,2,126.86,106.09,Isha Verma,Paid
+2025-12-06,Wheat Flour (5kg),Grocery Staples,5,230.77,209.06,Rajesh Sharma,Paid
+2025-12-06,Wheat Flour (5kg),Grocery Staples,5,222.66,201.71,Geeta Agarwal,Paid
+2025-12-06,Stationery (Assorted),Stationery,6,106.56,67.11,Krishna Yadav,Paid
+2025-12-06,Detergent (1kg),Household,8,66.46,51.78,Riya Singh,Paid
+2025-12-06,Rice (5kg),Grocery Staples,4,324.42,294.25,Deepak Reddy,Paid
+2025-12-06,Detergent (1kg),Household,4,53.83,41.94,Diya Gupta,Paid
+2025-12-06,Shampoo (200ml),Personal Care,5,59.41,47.34,Rajesh Malhotra,Paid
+2025-12-06,Rice (5kg),Grocery Staples,5,330.14,299.44,Meera Chauhan,Paid
+2025-12-07,Pulses (1kg),Grocery Staples,3,155.75,137.11,Diya Mishra,Paid
+2025-12-07,Cooking Oil (1L),Grocery Staples,3,303.22,263.98,Rajesh Iyer,Partial
+2025-12-07,Pulses (1kg),Grocery Staples,4,156.44,137.72,Saanvi Patel,Paid
+2025-12-07,Tea (250g),Beverages,6,120.77,101.0,Rakesh Nair,Paid
+2025-12-07,Biscuits (Pack),Snacks & Food,4,43.82,35.18,Rakesh Iyer,Paid
+2025-12-07,Cooking Oil (1L),Grocery Staples,2,325.77,283.62,Rajesh Joshi,Paid
+2025-12-08,Cooking Oil (1L),Grocery Staples,27,271.98,236.79,Mahesh Shah,Paid
+2025-12-08,Pulses (1kg),Grocery Staples,3,170.62,150.2,Geeta Desai,Paid
+2025-12-08,Detergent (1kg),Household,4,74.69,58.19,Pooja Mehta,Paid
+2025-12-08,Detergent (1kg),Household,19,70.01,54.54,Anita Malhotra,Paid
+2025-12-08,Milk (1L),Dairy,1,28.49,26.49,Manoj Reddy,Paid
+2025-12-08,Soft Drinks (1L),Beverages,31,52.9,39.29,Aarav Yadav,Paid
+2025-12-08,Soft Drinks (1L),Beverages,3,54.78,40.69,Geeta Bansal,Paid
+2025-12-08,Soft Drinks (1L),Beverages,1,56.95,42.3,Reyansh Chauhan,Paid
+2025-12-08,Wheat Flour (5kg),Grocery Staples,3,217.58,197.11,Pari Iyer,Paid
+2025-12-08,Household Items (Misc),Household,3,187.25,150.32,Kabir Bansal,Paid
+2025-12-08,Coffee (200g),Beverages,5,48.19,37.24,Rohan Kapoor,Pending
+2025-12-08,Pulses (1kg),Grocery Staples,2,166.23,146.34,Manoj Verma,Paid
+2025-12-08,Tea (250g),Beverages,3,105.72,88.42,Priya Gupta,Paid
+2025-12-08,Shampoo (200ml),Personal Care,2,54.9,43.75,Anika Shah,Paid
+2025-12-08,Shampoo (200ml),Personal Care,5,51.19,40.79,Aarav Chopra,Paid
+2025-12-08,Rice (5kg),Grocery Staples,3,317.32,287.81,Rakesh Joshi,Paid
+2025-12-09,Soap (Pack of 4),Personal Care,8,90.73,70.49,Priya Nair,Paid
+2025-12-09,Shampoo (200ml),Personal Care,4,54.35,43.31,Aadhya Shah,Paid
+2025-12-09,Milk (1L),Dairy,4,30.98,28.81,Sanjay Sharma,Paid
+2025-12-10,Biscuits (Pack),Snacks & Food,5,41.46,33.28,Diya Kumar,Pending
+2025-12-10,Pulses (1kg),Grocery Staples,3,157.24,138.42,Anika Iyer,Paid
+2025-12-10,Snacks (Namkeen 200g),Snacks & Food,3,79.94,63.96,Arjun Reddy,Paid
+2025-12-10,Coffee (200g),Beverages,5,44.07,34.05,Deepak Reddy,Pending
+2025-12-10,Toothpaste (150g),Personal Care,4,43.22,33.44,Manoj Reddy,Paid
+2025-12-10,Soap (Pack of 4),Personal Care,2,92.05,71.52,Neha Singh,Paid
+2025-12-10,Toothpaste (150g),Personal Care,2,44.38,34.34,Vihaan Chauhan,Paid
+2025-12-11,Household Items (Misc),Household,5,184.12,147.8,Anika Kumar,Paid
+2025-12-11,Coffee (200g),Beverages,5,45.23,34.95,Ramesh Singh,Partial
+2025-12-11,Coffee (200g),Beverages,8,45.77,35.37,Diya Kapoor,Paid
+2025-12-11,Tea (250g),Beverages,5,125.94,105.33,Vihaan Nair,Paid
+2025-12-11,Coffee (200g),Beverages,2,46.9,36.24,Manoj Sharma,Pending
+2025-12-11,Sugar (1kg),Grocery Staples,4,256.57,236.09,Diya Yadav,Paid
+2025-12-11,Rice (5kg),Grocery Staples,2,301.34,273.31,Reyansh Patel,Paid
+2025-12-11,Wheat Flour (5kg),Grocery Staples,4,208.03,188.46,Kiran Chopra,Paid
+2025-12-11,Milk (1L),Dairy,4,29.43,27.36,Sanjay Gupta,Partial
+2025-12-11,Soft Drinks (1L),Beverages,5,54.21,40.27,Ramesh Gupta,Paid
+2025-12-11,Rice (5kg),Grocery Staples,2,299.21,271.38,Mahesh Shah,Paid
+2025-12-11,Stationery (Assorted),Stationery,5,139.78,88.03,Saanvi Kapoor,Paid
+2025-12-12,Coffee (200g),Beverages,3,48.57,37.53,Vihaan Bansal,Paid
+2025-12-12,Toothpaste (150g),Personal Care,6,46.5,35.98,Ramesh Agarwal,Paid
+2025-12-12,Rice (5kg),Grocery Staples,5,305.32,276.92,Suresh Chopra,Paid
+2025-12-12,Coffee (200g),Beverages,6,46.11,35.63,Reyansh Desai,Paid
+2025-12-13,Wheat Flour (5kg),Grocery Staples,4,211.19,191.32,Pooja Mishra,Paid
+2025-12-13,Cooking Oil (1L),Grocery Staples,5,341.83,297.6,Nisha Pillai,Partial
+2025-12-14,Household Items (Misc),Household,3,190.76,153.14,Sunita Kumar,Paid
+2025-12-14,Coffee (200g),Beverages,5,47.41,36.63,Sai Mehta,Paid
+2025-12-14,Tea (250g),Beverages,6,119.66,100.07,Anita Rao,Paid
+2025-12-14,Tea (250g),Beverages,3,128.95,107.84,Pooja Shah,Paid
+2025-12-15,Household Items (Misc),Household,4,201.09,161.43,Anita Bansal,Paid
+2025-12-15,Coffee (200g),Beverages,6,46.03,35.57,Vikram Gupta,Paid
+2025-12-15,Pulses (1kg),Grocery Staples,3,170.65,150.23,Ramesh Agarwal,Paid
+2025-12-15,Pulses (1kg),Grocery Staples,4,168.26,148.12,Aadhya Menon,Paid
+2025-12-15,Snacks (Namkeen 200g),Snacks & Food,2,81.3,65.05,Sanjay Gupta,Partial
+2025-12-15,Soft Drinks (1L),Beverages,6,56.59,42.03,Aarav Agarwal,Paid
+2025-12-16,Sugar (1kg),Grocery Staples,2,207.17,190.63,Kabir Bansal,Paid
+2025-12-16,Wheat Flour (5kg),Grocery Staples,4,215.45,195.18,Anika Desai,Partial
+2025-12-16,Sugar (1kg),Grocery Staples,4,247.61,227.84,Aarav Menon,Paid
+2025-12-16,Rice (5kg),Grocery Staples,13,328.72,298.15,Anita Malhotra,Paid
+2025-12-16,Sugar (1kg),Grocery Staples,2,258.32,237.7,Ananya Nair,Pending
+2025-12-16,Snacks (Namkeen 200g),Snacks & Food,3,86.51,69.22,Meera Chauhan,Paid
+2025-12-16,Soft Drinks (1L),Beverages,8,54.53,40.5,Geeta Chopra,Paid
+2025-12-16,Rice (5kg),Grocery Staples,1,296.65,269.06,Anika Kumar,Paid
+2025-12-16,Milk (1L),Dairy,3,28.18,26.2,Pari Iyer,Paid
+2025-12-16,Sugar (1kg),Grocery Staples,4,268.54,247.1,Mahesh Gupta,Paid
+2025-12-16,Toothpaste (150g),Personal Care,10,44.02,34.06,Pooja Mehta,Paid
+2025-12-16,Cooking Oil (1L),Grocery Staples,16,352.54,306.92,Sai Malhotra,Paid
+2025-12-16,Stationery (Assorted),Stationery,14,128.71,81.06,Saanvi Kapoor,Paid
+2025-12-16,Rice (5kg),Grocery Staples,5,331.67,300.82,Kiran Kapoor,Paid
+2025-12-16,Stationery (Assorted),Stationery,6,134.01,84.4,Anika Shah,Pending
+2025-12-16,Coffee (200g),Beverages,4,44.78,34.6,Geeta Kumar,Paid
+2025-12-16,Milk (1L),Dairy,2,29.63,27.55,Anika Rao,Paid
+2025-12-16,Coffee (200g),Beverages,1,46.96,36.29,Kiran Sharma,Partial
+2025-12-16,Stationery (Assorted),Stationery,12,129.93,81.83,Saanvi Sharma,Paid
+2025-12-16,Detergent (1kg),Household,6,71.71,55.87,Reyansh Chauhan,Paid
+2025-12-16,Wheat Flour (5kg),Grocery Staples,2,219.6,198.94,Rakesh Iyer,Paid
+2025-12-17,Shampoo (200ml),Personal Care,2,55.46,44.19,Vihaan Rao,Paid
+2025-12-17,Detergent (1kg),Household,1,66.83,52.06,Riya Desai,Paid
+2025-12-17,Rice (5kg),Grocery Staples,3,315.45,286.11,Rohan Kapoor,Paid
+2025-12-17,Household Items (Misc),Household,5,184.91,148.44,Sai Kapoor,Paid
+2025-12-17,Household Items (Misc),Household,4,207.3,166.41,Anita Bansal,Paid
+2025-12-17,Coffee (200g),Beverages,3,36.13,27.92,Vikram Reddy,Paid
+2025-12-18,Pulses (1kg),Grocery Staples,3,155.82,137.17,Sunita Singh,Paid
+2025-12-18,Cooking Oil (1L),Grocery Staples,5,315.6,274.76,Ananya Singh,Paid
+2025-12-18,Snacks (Namkeen 200g),Snacks & Food,3,81.27,65.03,Isha Verma,Paid
+2025-12-18,Sugar (1kg),Grocery Staples,3,252.17,232.04,Amit Patel,Pending
+2025-12-18,Soft Drinks (1L),Beverages,7,51.75,38.44,Vikram Gupta,Paid
+2025-12-18,Cooking Oil (1L),Grocery Staples,1,351.08,305.65,Riya Chopra,Paid
+2025-12-19,Shampoo (200ml),Personal Care,4,59.46,47.38,Aarav Yadav,Paid
+2025-12-19,Pulses (1kg),Grocery Staples,7,165.34,145.55,Pari Pillai,Paid
+2025-12-19,Wheat Flour (5kg),Grocery Staples,3,221.71,200.85,Vihaan Chopra,Partial
+2025-12-19,Pulses (1kg),Grocery Staples,3,157.02,138.23,Diya Kumar,Paid
+2025-12-19,Tea (250g),Beverages,3,109.35,91.45,Sai Mehta,Pending
+2025-12-19,Rice (5kg),Grocery Staples,6,301.87,273.79,Diya Kumar,Paid
+2025-12-19,Cooking Oil (1L),Grocery Staples,5,329.83,287.15,Saanvi Gupta,Pending
+2025-12-19,Biscuits (Pack),Snacks & Food,7,40.71,32.68,Pooja Iyer,Paid
+2025-12-19,Milk (1L),Dairy,5,30.78,28.62,Priya Nair,Partial
+2025-12-19,Household Items (Misc),Household,4,206.78,166.0,Krishna Malhotra,Partial
+2025-12-19,Rice (5kg),Grocery Staples,4,318.97,289.3,Pari Menon,Paid
+2025-12-20,Coffee (200g),Beverages,5,49.06,37.91,Kavya Agarwal,Paid
+2025-12-20,Pulses (1kg),Grocery Staples,3,147.17,129.56,Pari Kapoor,Paid
+2025-12-20,Tea (250g),Beverages,5,116.74,97.63,Kavya Chauhan,Paid
+2025-12-20,Coffee (200g),Beverages,3,44.03,34.02,Anita Malhotra,Pending
+2025-12-20,Rice (5kg),Grocery Staples,7,331.65,300.8,Mahesh Gupta,Paid
+2025-12-20,Shampoo (200ml),Personal Care,3,53.6,42.71,Kiran Mehta,Pending
+2025-12-21,Biscuits (Pack),Snacks & Food,5,42.96,34.49,Ananya Mehta,Paid
+2025-12-21,Soap (Pack of 4),Personal Care,2,83.58,64.94,Vikram Verma,Pending
+2025-12-21,Cooking Oil (1L),Grocery Staples,2,336.29,292.77,Pari Desai,Partial
+2025-12-21,Sugar (1kg),Grocery Staples,5,258.93,238.26,Sunita Kumar,Paid
+2025-12-21,Tea (250g),Beverages,4,127.26,106.43,Mahesh Shah,Paid
+2025-12-21,Snacks (Namkeen 200g),Snacks & Food,5,81.8,65.45,Kavya Chauhan,Paid
+2025-12-21,Soft Drinks (1L),Beverages,4,52.08,38.68,Aarav Mishra,Pending
+2025-12-21,Biscuits (Pack),Snacks & Food,3,39.73,31.89,Deepak Reddy,Paid
+2025-12-22,Coffee (200g),Beverages,5,47.63,36.8,Kabir Bansal,Paid
+2025-12-22,Detergent (1kg),Household,5,70.84,55.19,Sanjay Rao,Partial
+2025-12-22,Biscuits (Pack),Snacks & Food,6,42.22,33.89,Mahesh Shah,Paid
+2025-12-22,Rice (5kg),Grocery Staples,5,309.62,280.82,Amit Patel,Partial
+2025-12-23,Snacks (Namkeen 200g),Snacks & Food,3,80.98,64.8,Ananya Desai,Paid
+2025-12-23,Household Items (Misc),Household,7,192.05,154.17,Arjun Joshi,Paid
+2025-12-23,Milk (1L),Dairy,6,29.51,27.44,Riya Desai,Paid
+2025-12-23,Snacks (Namkeen 200g),Snacks & Food,4,88.68,70.96,Rajesh Joshi,Partial
+2025-12-24,Soap (Pack of 4),Personal Care,4,82.91,64.42,Kavya Yadav,Paid
+2025-12-24,Detergent (1kg),Household,5,71.57,55.76,Aarav Agarwal,Paid
+2025-12-24,Shampoo (200ml),Personal Care,3,53.38,42.53,Reyansh Desai,Paid
+2025-12-24,Wheat Flour (5kg),Grocery Staples,2,224.75,203.61,Aarav Yadav,Paid
+2025-12-25,Coffee (200g),Beverages,4,44.88,34.68,Neha Kapoor,Paid
+2025-12-25,Milk (1L),Dairy,3,30.32,28.19,Amit Patel,Paid
+2025-12-25,Sugar (1kg),Grocery Staples,8,259.33,238.63,Diya Desai,Partial
+2025-12-25,Cooking Oil (1L),Grocery Staples,4,338.69,294.86,Reyansh Patel,Paid
+2025-12-25,Rice (5kg),Grocery Staples,4,299.01,271.2,Pari Menon,Paid
+2025-12-25,Household Items (Misc),Household,4,202.01,162.17,Ananya Joshi,Paid
+2025-12-26,Snacks (Namkeen 200g),Snacks & Food,4,87.23,69.8,Sai Chauhan,Pending
+2025-12-26,Stationery (Assorted),Stationery,2,126.71,79.8,Anika Kumar,Pending
+2025-12-26,Toothpaste (150g),Personal Care,4,47.32,36.62,Sanjay Kumar,Pending
+2025-12-26,Soap (Pack of 4),Personal Care,8,91.84,71.36,Anika Kumar,Paid
+2025-12-26,Rice (5kg),Grocery Staples,3,303.3,275.09,Kavya Yadav,Paid
+2025-12-26,Shampoo (200ml),Personal Care,3,58.08,46.28,Sunita Singh,Paid
+2025-12-27,Shampoo (200ml),Personal Care,3,58.4,46.53,Deepak Chauhan,Paid
+2025-12-27,Soap (Pack of 4),Personal Care,4,88.19,68.52,Ananya Mehta,Paid
+2025-12-27,Shampoo (200ml),Personal Care,5,58.93,46.96,Priya Gupta,Paid
+2025-12-27,Toothpaste (150g),Personal Care,6,45.93,35.54,Vihaan Shah,Paid
+2025-12-27,Shampoo (200ml),Personal Care,2,57.75,46.02,Suresh Gupta,Paid
+2025-12-27,Wheat Flour (5kg),Grocery Staples,4,225.02,203.85,Rajesh Menon,Paid
+2025-12-27,Soap (Pack of 4),Personal Care,3,91.31,70.94,Ananya Nair,Paid
+2025-12-27,Sugar (1kg),Grocery Staples,4,254.14,233.85,Nisha Kapoor,Paid
+2025-12-28,Coffee (200g),Beverages,2,48.83,37.73,Arjun Reddy,Pending
+2025-12-28,Stationery (Assorted),Stationery,1,115.34,72.64,Anika Iyer,Paid
+2025-12-28,Soft Drinks (1L),Beverages,2,54.97,40.83,Geeta Agarwal,Paid
+2025-12-28,Shampoo (200ml),Personal Care,4,57.54,45.85,Reyansh Desai,Paid
+2025-12-28,Wheat Flour (5kg),Grocery Staples,4,211.17,191.31,Pooja Kumar,Paid
+2025-12-28,Pulses (1kg),Grocery Staples,3,157.8,138.91,Ramesh Agarwal,Paid
+2025-12-28,Detergent (1kg),Household,4,67.16,52.32,Ramesh Mehta,Pending
+2025-12-30,Milk (1L),Dairy,3,27.88,25.92,Ramesh Gupta,Pending
+2025-12-30,Household Items (Misc),Household,1,191.27,153.54,Aadhya Malhotra,Paid
+2025-12-30,Pulses (1kg),Grocery Staples,4,164.42,144.74,Kavya Kapoor,Paid
+2025-12-30,Pulses (1kg),Grocery Staples,4,158.31,139.36,Manoj Reddy,Pending
+2025-12-30,Soap (Pack of 4),Personal Care,2,88.67,68.89,Krishna Yadav,Paid
+2025-12-30,Snacks (Namkeen 200g),Snacks & Food,4,83.13,66.52,Vivaan Bansal,Paid
+2025-12-30,Snacks (Namkeen 200g),Snacks & Food,3,84.93,67.96,Neha Chauhan,Paid
+2025-12-31,Rice (5kg),Grocery Staples,5,316.63,287.18,Deepak Desai,Paid
+2025-12-31,Soft Drinks (1L),Beverages,4,54.87,40.76,Aditya Verma,Partial
+2025-12-31,Soft Drinks (1L),Beverages,9,52.05,38.66,Diya Yadav,Paid
+2025-12-31,Biscuits (Pack),Snacks & Food,8,40.0,32.11,Vikram Reddy,Paid
+2025-12-31,Rice (5kg),Grocery Staples,9,302.29,274.18,Anika Iyer,Paid
+2025-12-31,Milk (1L),Dairy,3,28.13,26.16,Aarav Menon,Pending
+2025-12-31,Milk (1L),Dairy,3,28.52,26.52,Manoj Reddy,Pending
+2026-01-01,Coffee (200g),Beverages,3,46.27,35.75,Sanjay Gupta,Paid
+2026-01-01,Biscuits (Pack),Snacks & Food,3,43.27,34.73,Rohan Gupta,Paid
+2026-01-01,Pulses (1kg),Grocery Staples,3,170.46,150.06,Rajesh Menon,Paid
+2026-01-01,Rice (5kg),Grocery Staples,4,303.3,275.09,Saanvi Mishra,Pending
+2026-01-01,Cooking Oil (1L),Grocery Staples,2,316.75,275.76,Krishna Nair,Paid
+2026-01-02,Wheat Flour (5kg),Grocery Staples,3,223.36,202.35,Neha Iyer,Paid
+2026-01-02,Snacks (Namkeen 200g),Snacks & Food,7,80.81,64.66,Pooja Iyer,Paid
+2026-01-02,Wheat Flour (5kg),Grocery Staples,5,217.18,196.75,Sanjay Gupta,Pending
+2026-01-04,Pulses (1kg),Grocery Staples,2,136.73,120.37,Rajesh Menon,Paid
+2026-01-04,Sugar (1kg),Grocery Staples,3,248.17,228.36,Vihaan Rao,Paid
+2026-01-04,Cooking Oil (1L),Grocery Staples,7,321.73,280.1,Krishna Singh,Paid
+2026-01-04,Pulses (1kg),Grocery Staples,2,158.97,139.94,Vivaan Gupta,Paid
+2026-01-06,Soap (Pack of 4),Personal Care,6,92.73,72.05,Kiran Nair,Paid
+2026-01-06,Rice (5kg),Grocery Staples,5,316.34,286.92,Nisha Chopra,Paid
+2026-01-06,Biscuits (Pack),Snacks & Food,3,43.42,34.85,Rajesh Iyer,Pending
+2026-01-06,Wheat Flour (5kg),Grocery Staples,4,219.23,198.61,Reyansh Menon,Paid
+2026-01-06,Snacks (Namkeen 200g),Snacks & Food,1,83.41,66.74,Ananya Desai,Paid
+2026-01-06,Shampoo (200ml),Personal Care,2,55.57,44.28,Priya Nair,Paid
+2026-01-06,Soap (Pack of 4),Personal Care,4,84.47,65.63,Suresh Gupta,Paid
+2026-01-06,Coffee (200g),Beverages,5,45.6,35.24,Rohan Sharma,Paid
+2026-01-06,Rice (5kg),Grocery Staples,5,312.29,283.25,Anita Mishra,Paid
+2026-01-07,Tea (250g),Beverages,4,119.57,100.0,Sai Mehta,Paid
+2026-01-07,Household Items (Misc),Household,3,165.97,133.23,Deepak Desai,Paid
+2026-01-07,Rice (5kg),Grocery Staples,2,313.83,284.64,Neha Iyer,Paid
+2026-01-07,Soap (Pack of 4),Personal Care,2,84.62,65.75,Ramesh Agarwal,Paid
+2026-01-07,Tea (250g),Beverages,8,115.62,96.69,Reyansh Chauhan,Partial
+2026-01-07,Wheat Flour (5kg),Grocery Staples,4,228.11,206.65,Anika Rao,Paid
+2026-01-08,Soap (Pack of 4),Personal Care,5,84.06,65.31,Kabir Chopra,Paid
+2026-01-08,Coffee (200g),Beverages,3,47.22,36.49,Reyansh Desai,Paid
+2026-01-08,Detergent (1kg),Household,5,71.35,55.59,Rakesh Nair,Paid
+2026-01-08,Tea (250g),Beverages,6,120.6,100.86,Isha Joshi,Paid
+2026-01-08,Milk (1L),Dairy,6,30.07,27.96,Geeta Desai,Paid
+2026-01-09,Household Items (Misc),Household,5,192.82,154.79,Arjun Gupta,Paid
+2026-01-09,Sugar (1kg),Grocery Staples,6,244.38,224.87,Isha Verma,Paid
+2026-01-09,Cooking Oil (1L),Grocery Staples,3,350.75,305.36,Manoj Verma,Paid
+2026-01-09,Pulses (1kg),Grocery Staples,5,156.03,137.36,Anita Desai,Paid
+2026-01-09,Cooking Oil (1L),Grocery Staples,4,315.52,274.69,Suresh Agarwal,Paid
+2026-01-09,Rice (5kg),Grocery Staples,4,325.07,294.84,Ramesh Gupta,Paid
+2026-01-09,Household Items (Misc),Household,4,200.64,161.07,Sunita Chopra,Paid
+2026-01-10,Milk (1L),Dairy,5,29.62,27.54,Reyansh Malhotra,Partial
+2026-01-10,Detergent (1kg),Household,3,73.33,57.13,Vivaan Kumar,Pending
+2026-01-10,Sugar (1kg),Grocery Staples,5,246.82,227.12,Diya Gupta,Paid
+2026-01-10,Soap (Pack of 4),Personal Care,5,84.78,65.87,Nisha Pillai,Partial
+2026-01-10,Household Items (Misc),Household,4,193.82,155.59,Vihaan Shah,Pending
+2026-01-11,Stationery (Assorted),Stationery,4,129.31,81.44,Diya Chauhan,Paid
+2026-01-11,Pulses (1kg),Grocery Staples,5,164.91,145.17,Ishaan Menon,Partial
+2026-01-11,Rice (5kg),Grocery Staples,3,318.65,289.01,Rakesh Bansal,Paid
+2026-01-11,Coffee (200g),Beverages,4,47.95,37.05,Amit Pillai,Paid
+2026-01-11,Cooking Oil (1L),Grocery Staples,2,329.21,286.61,Aadhya Shah,Paid
+2026-01-11,Sugar (1kg),Grocery Staples,2,268.34,246.92,Rohan Sharma,Paid
+2026-01-11,Wheat Flour (5kg),Grocery Staples,6,222.59,201.65,Sanjay Kumar,Paid
+2026-01-11,Soft Drinks (1L),Beverages,4,56.07,41.65,Priya Nair,Paid
+2026-01-11,Tea (250g),Beverages,4,126.83,106.07,Geeta Bansal,Partial
+2026-01-11,Tea (250g),Beverages,7,124.44,104.07,Kavya Kapoor,Paid
+2026-01-11,Biscuits (Pack),Snacks & Food,7,41.44,33.27,Sanjay Rao,Paid
+2026-01-12,Sugar (1kg),Grocery Staples,1,241.0,221.76,Aarav Mishra,Paid
+2026-01-12,Sugar (1kg),Grocery Staples,3,243.03,223.63,Diya Mishra,Paid
+2026-01-12,Soap (Pack of 4),Personal Care,3,85.11,66.13,Rajesh Iyer,Paid
+2026-01-12,Detergent (1kg),Household,3,68.51,53.37,Ananya Shah,Paid
+2026-01-12,Milk (1L),Dairy,4,29.77,27.68,Sunita Singh,Pending
+2026-01-12,Biscuits (Pack),Snacks & Food,4,43.19,34.67,Riya Chopra,Pending
+2026-01-12,Cooking Oil (1L),Grocery Staples,2,329.07,286.49,Nisha Patel,Paid
+2026-01-12,Milk (1L),Dairy,6,28.61,26.6,Pari Pillai,Pending
+2026-01-12,Tea (250g),Beverages,3,119.21,99.7,Pari Yadav,Paid
+2026-01-13,Tea (250g),Beverages,3,124.33,103.98,Ananya Sharma,Paid
+2026-01-13,Household Items (Misc),Household,5,198.35,159.23,Suresh Agarwal,Paid
+2026-01-13,Coffee (200g),Beverages,4,44.19,34.15,Ananya Singh,Paid
+2026-01-13,Soft Drinks (1L),Beverages,4,52.87,39.27,Kiran Sharma,Paid
+2026-01-13,Soft Drinks (1L),Beverages,3,55.31,41.08,Neha Chauhan,Paid
+2026-01-13,Detergent (1kg),Household,4,72.71,56.65,Neha Reddy,Paid
+2026-01-14,Sugar (1kg),Grocery Staples,5,261.03,240.19,Amit Agarwal,Paid
+2026-01-14,Biscuits (Pack),Snacks & Food,3,43.19,34.67,Isha Verma,Paid
+2026-01-14,Wheat Flour (5kg),Grocery Staples,4,209.67,189.95,Rakesh Joshi,Pending
+2026-01-15,Rice (5kg),Grocery Staples,6,318.74,289.1,Ananya Rao,Paid
+2026-01-15,Pulses (1kg),Grocery Staples,5,164.84,145.11,Deepak Reddy,Paid
+2026-01-15,Tea (250g),Beverages,2,119.97,100.33,Rajesh Sharma,Paid
+2026-01-15,Coffee (200g),Beverages,5,47.88,37.0,Krishna Malhotra,Paid
+2026-01-15,Shampoo (200ml),Personal Care,3,54.27,43.24,Neha Reddy,Paid
+2026-01-15,Tea (250g),Beverages,5,127.28,106.45,Diya Kumar,Paid
+2026-01-16,Wheat Flour (5kg),Grocery Staples,3,232.69,210.8,Geeta Desai,Paid
+2026-01-16,Soft Drinks (1L),Beverages,5,51.44,38.21,Sai Mehta,Paid
+2026-01-16,Cooking Oil (1L),Grocery Staples,8,317.67,276.56,Isha Verma,Paid
+2026-01-16,Tea (250g),Beverages,5,117.3,98.1,Nisha Patel,Paid
+2026-01-17,Pulses (1kg),Grocery Staples,2,163.77,144.17,Geeta Kumar,Paid
+2026-01-17,Soft Drinks (1L),Beverages,3,55.8,41.45,Manoj Verma,Paid
+2026-01-17,Pulses (1kg),Grocery Staples,2,166.7,146.75,Amit Chopra,Paid
+2026-01-17,Toothpaste (150g),Personal Care,4,47.62,36.85,Rakesh Iyer,Paid
+2026-01-17,Rice (5kg),Grocery Staples,3,304.32,276.02,Nisha Kapoor,Paid
+2026-01-18,Shampoo (200ml),Personal Care,6,58.97,46.99,Isha Sharma,Paid
+2026-01-18,Cooking Oil (1L),Grocery Staples,5,325.91,283.74,Manoj Sharma,Paid
+2026-01-18,Snacks (Namkeen 200g),Snacks & Food,2,86.56,69.26,Pari Agarwal,Paid
+2026-01-18,Coffee (200g),Beverages,9,46.93,36.26,Ananya Rao,Paid
+2026-01-18,Soap (Pack of 4),Personal Care,5,87.43,67.93,Aadhya Menon,Paid
+2026-01-18,Wheat Flour (5kg),Grocery Staples,4,222.0,201.12,Neha Singh,Paid
+2026-01-18,Sugar (1kg),Grocery Staples,1,267.09,245.77,Reyansh Chopra,Paid
+2026-01-18,Toothpaste (150g),Personal Care,5,46.36,35.87,Geeta Agarwal,Paid
+2026-01-18,Rice (5kg),Grocery Staples,7,241.81,219.32,Ramesh Singh,Paid
+2026-01-18,Shampoo (200ml),Personal Care,5,59.08,47.08,Priya Gupta,Paid
+2026-01-18,Soft Drinks (1L),Beverages,1,51.82,38.49,Sanjay Sharma,Paid
+2026-01-18,Milk (1L),Dairy,6,23.18,21.55,Riya Desai,Paid
+2026-01-18,Biscuits (Pack),Snacks & Food,2,40.48,32.49,Rakesh Reddy,Paid
+2026-01-18,Wheat Flour (5kg),Grocery Staples,5,211.46,191.57,Sai Malhotra,Paid
+2026-01-19,Soft Drinks (1L),Beverages,3,53.25,39.55,Rohan Gupta,Paid
+2026-01-19,Detergent (1kg),Household,3,67.63,52.69,Kiran Sharma,Paid
+2026-01-19,Rice (5kg),Grocery Staples,6,310.63,281.74,Amit Agarwal,Paid
+2026-01-19,Toothpaste (150g),Personal Care,7,45.04,34.85,Anika Desai,Paid
+2026-01-19,Shampoo (200ml),Personal Care,3,58.03,46.24,Sanjay Mehta,Pending
+2026-01-20,Pulses (1kg),Grocery Staples,2,158.44,139.48,Neha Singh,Paid
+2026-01-20,Snacks (Namkeen 200g),Snacks & Food,5,85.16,68.14,Diya Kapoor,Pending
+2026-01-20,Tea (250g),Beverages,3,124.43,104.06,Vivaan Gupta,Partial
+2026-01-20,Household Items (Misc),Household,4,191.22,153.5,Isha Verma,Paid
+2026-01-20,Wheat Flour (5kg),Grocery Staples,3,218.23,197.7,Saanvi Kapoor,Paid
+2026-01-20,Cooking Oil (1L),Grocery Staples,4,332.41,289.4,Ananya Desai,Pending
+2026-01-21,Biscuits (Pack),Snacks & Food,5,41.47,33.29,Geeta Kumar,Paid
+2026-01-21,Rice (5kg),Grocery Staples,4,315.43,286.09,Vihaan Chopra,Partial
+2026-01-21,Milk (1L),Dairy,4,28.66,26.65,Kavya Kapoor,Paid
+2026-01-21,Sugar (1kg),Grocery Staples,5,248.04,228.24,Ramesh Agarwal,Partial
+2026-01-21,Wheat Flour (5kg),Grocery Staples,4,230.43,208.75,Aadhya Malhotra,Partial
+2026-01-21,Biscuits (Pack),Snacks & Food,1,41.23,33.1,Kavya Yadav,Paid
+2026-01-21,Soft Drinks (1L),Beverages,3,56.5,41.97,Pooja Verma,Paid
+2026-01-21,Soap (Pack of 4),Personal Care,2,85.31,66.28,Deepak Desai,Paid
+2026-01-21,Snacks (Namkeen 200g),Snacks & Food,4,67.45,53.97,Sunita Iyer,Paid
+2026-01-21,Pulses (1kg),Grocery Staples,6,165.29,145.51,Kiran Kumar,Pending
+2026-01-21,Coffee (200g),Beverages,5,49.38,38.16,Kabir Desai,Pending
+2026-01-22,Household Items (Misc),Household,1,203.83,163.63,Meera Chauhan,Paid
+2026-01-22,Pulses (1kg),Grocery Staples,4,165.74,145.9,Neha Kapoor,Paid
+2026-01-22,Soap (Pack of 4),Personal Care,5,90.38,70.22,Rohan Agarwal,Paid
+2026-01-22,Milk (1L),Dairy,3,30.72,28.56,Deepak Desai,Paid
+2026-01-22,Sugar (1kg),Grocery Staples,4,263.37,242.35,Nisha Kapoor,Paid
+2026-01-22,Coffee (200g),Beverages,4,47.55,36.74,Rohan Nair,Pending
+2026-01-23,Biscuits (Pack),Snacks & Food,5,40.78,32.74,Neha Chopra,Paid
+2026-01-23,Milk (1L),Dairy,4,30.08,27.97,Rohan Gupta,Paid
+2026-01-23,Household Items (Misc),Household,5,192.88,154.84,Sunita Nair,Paid
+2026-01-23,Sugar (1kg),Grocery Staples,4,221.87,204.16,Ishaan Gupta,Paid
+2026-01-24,Soap (Pack of 4),Personal Care,6,83.9,65.19,Ananya Desai,Paid
+2026-01-24,Toothpaste (150g),Personal Care,6,47.5,36.76,Priya Yadav,Paid
+2026-01-24,Milk (1L),Dairy,4,29.01,26.97,Sunita Iyer,Pending
+2026-01-24,Soft Drinks (1L),Beverages,2,43.15,32.05,Pari Kapoor,Paid
+2026-01-24,Shampoo (200ml),Personal Care,6,58.77,46.83,Anita Mishra,Paid
+2026-01-25,Shampoo (200ml),Personal Care,6,57.97,46.19,Vikram Verma,Paid
+2026-01-25,Wheat Flour (5kg),Grocery Staples,5,212.3,192.33,Arjun Gupta,Partial
+2026-01-25,Detergent (1kg),Household,2,71.93,56.04,Rakesh Nair,Paid
+2026-01-25,Wheat Flour (5kg),Grocery Staples,6,216.53,196.16,Pooja Mishra,Paid
+2026-01-25,Pulses (1kg),Grocery Staples,3,162.68,143.21,Riya Chopra,Paid
+2026-01-26,Milk (1L),Dairy,4,25.48,23.69,Vikram Gupta,Paid
+2026-01-26,Coffee (200g),Beverages,5,46.02,35.56,Riya Singh,Partial
+2026-01-26,Soft Drinks (1L),Beverages,3,56.38,41.88,Krishna Yadav,Paid
+2026-01-26,Milk (1L),Dairy,4,31.03,28.85,Anita Kumar,Paid
+2026-01-26,Snacks (Namkeen 200g),Snacks & Food,4,79.64,63.72,Diya Kumar,Partial
+2026-01-26,Detergent (1kg),Household,3,71.71,55.87,Vihaan Shah,Paid
+2026-01-26,Soap (Pack of 4),Personal Care,3,87.8,68.22,Ananya Chopra,Paid
+2026-01-26,Coffee (200g),Beverages,5,44.79,34.61,Pari Singh,Paid
+2026-01-27,Pulses (1kg),Grocery Staples,3,172.25,151.63,Kiran Kumar,Paid
+2026-01-27,Snacks (Namkeen 200g),Snacks & Food,3,89.29,71.44,Geeta Reddy,Paid
+2026-01-28,Cooking Oil (1L),Grocery Staples,6,342.92,298.55,Kiran Sharma,Paid
+2026-01-28,Sugar (1kg),Grocery Staples,5,232.19,213.65,Pari Kapoor,Paid
+2026-01-28,Rice (5kg),Grocery Staples,1,333.49,302.47,Riya Desai,Paid
+2026-01-29,Stationery (Assorted),Stationery,7,135.01,85.03,Ananya Shah,Paid
+2026-01-29,Tea (250g),Beverages,7,123.12,102.97,Sanjay Sharma,Pending
+2026-01-29,Shampoo (200ml),Personal Care,4,58.0,46.22,Vikram Verma,Paid
+2026-01-29,Soap (Pack of 4),Personal Care,3,91.3,70.94,Vikram Gupta,Paid
+2026-01-29,Milk (1L),Dairy,5,27.63,25.69,Reyansh Menon,Paid
+2026-01-29,Coffee (200g),Beverages,2,49.17,37.99,Rohan Agarwal,Paid
+2026-01-30,Pulses (1kg),Grocery Staples,3,167.14,147.14,Aarav Menon,Paid
+2026-01-30,Shampoo (200ml),Personal Care,3,58.35,46.49,Anita Mishra,Paid
+2026-01-30,Milk (1L),Dairy,6,28.03,26.06,Manoj Reddy,Partial
+2026-01-30,Tea (250g),Beverages,9,121.19,101.35,Anita Bansal,Paid
+2026-01-31,Cooking Oil (1L),Grocery Staples,3,325.38,283.28,Kiran Kapoor,Paid
+2026-01-31,Cooking Oil (1L),Grocery Staples,4,336.69,293.12,Ananya Kapoor,Paid
+2026-01-31,Snacks (Namkeen 200g),Snacks & Food,3,83.81,67.06,Kiran Kumar,Paid
+2026-01-31,Soft Drinks (1L),Beverages,4,56.79,42.18,Suresh Gupta,Pending
+2026-01-31,Tea (250g),Beverages,4,116.08,97.08,Sanjay Sharma,Paid
+2026-02-01,Milk (1L),Dairy,6,30.28,28.15,Anika Nair,Paid
+2026-02-01,Milk (1L),Dairy,19,23.52,21.87,Priya Nair,Paid
+2026-02-01,Shampoo (200ml),Personal Care,6,55.54,44.26,Pooja Shah,Paid
+2026-02-01,Coffee (200g),Beverages,4,44.98,34.76,Arjun Joshi,Paid
+2026-02-01,Tea (250g),Beverages,21,128.45,107.42,Nisha Pillai,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,3,264.8,243.66,Diya Kumar,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,14,259.03,238.35,Krishna Nair,Paid
+2026-02-01,Biscuits (Pack),Snacks & Food,35,40.81,32.76,Kabir Desai,Paid
+2026-02-01,Toothpaste (150g),Personal Care,4,43.33,33.53,Rajesh Menon,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,4,260.02,239.26,Rakesh Reddy,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,5,253.59,233.35,Rohan Gupta,Pending
+2026-02-01,Cooking Oil (1L),Grocery Staples,13,325.17,283.09,Ramesh Mehta,Paid
+2026-02-01,Coffee (200g),Beverages,11,43.95,33.96,Priya Nair,Paid
+2026-02-01,Wheat Flour (5kg),Grocery Staples,4,224.2,203.11,Riya Agarwal,Paid
+2026-02-01,Rice (5kg),Grocery Staples,24,309.98,281.15,Pari Pillai,Paid
+2026-02-01,Wheat Flour (5kg),Grocery Staples,6,232.4,210.54,Diya Chauhan,Pending
+2026-02-01,Soft Drinks (1L),Beverages,4,53.71,39.9,Vihaan Agarwal,Paid
+2026-02-01,Milk (1L),Dairy,21,29.02,26.98,Ananya Chopra,Paid
+2026-02-01,Soap (Pack of 4),Personal Care,2,85.53,66.45,Reyansh Mishra,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,3,244.7,225.17,Anika Kumar,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,6,266.52,245.24,Riya Singh,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,2,241.35,222.08,Pooja Shah,Paid
+2026-02-01,Cooking Oil (1L),Grocery Staples,3,348.2,303.14,Rakesh Bansal,Paid
+2026-02-01,Rice (5kg),Grocery Staples,10,325.88,295.57,Mahesh Kapoor,Partial
+2026-02-01,Soap (Pack of 4),Personal Care,4,91.43,71.04,Anika Shah,Paid
+2026-02-01,Sugar (1kg),Grocery Staples,3,267.11,245.79,Anita Chauhan,Paid
+2026-02-01,Biscuits (Pack),Snacks & Food,31,43.3,34.76,Aarav Yadav,Paid
+2026-02-01,Snacks (Namkeen 200g),Snacks & Food,4,81.38,65.12,Sanjay Mehta,Paid
+2026-02-01,Milk (1L),Dairy,4,29.59,27.51,Diya Kapoor,Paid
+2026-02-01,Wheat Flour (5kg),Grocery Staples,5,229.2,207.64,Sunita Singh,Partial
+2026-02-01,Biscuits (Pack),Snacks & Food,7,42.69,34.27,Suresh Gupta,Paid
+2026-02-02,Tea (250g),Beverages,4,116.19,97.17,Ananya Chopra,Partial
+2026-02-02,Soft Drinks (1L),Beverages,5,51.4,38.18,Ramesh Gupta,Paid
+2026-02-02,Detergent (1kg),Household,2,74.4,57.96,Vikram Singh,Paid
+2026-02-02,Rice (5kg),Grocery Staples,1,306.38,277.88,Aadhya Shah,Paid
+2026-02-02,Biscuits (Pack),Snacks & Food,2,41.48,33.3,Priya Mishra,Paid
+2026-02-03,Detergent (1kg),Household,5,71.53,55.73,Pooja Mishra,Paid
+2026-02-03,Pulses (1kg),Grocery Staples,4,161.2,141.91,Suresh Chopra,Partial
+2026-02-03,Tea (250g),Beverages,7,120.48,100.76,Pari Shah,Paid
+2026-02-04,Sugar (1kg),Grocery Staples,4,246.78,227.08,Manoj Verma,Pending
+2026-02-04,Wheat Flour (5kg),Grocery Staples,7,220.63,199.88,Ramesh Mehta,Paid
+2026-02-04,Biscuits (Pack),Snacks & Food,5,40.38,32.41,Anika Shah,Paid
+2026-02-05,Tea (250g),Beverages,2,118.08,98.75,Riya Reddy,Partial
+2026-02-05,Tea (250g),Beverages,5,120.39,100.68,Sanjay Sharma,Partial
+2026-02-05,Soft Drinks (1L),Beverages,3,55.43,41.17,Mahesh Kapoor,Paid
+2026-02-05,Biscuits (Pack),Snacks & Food,5,40.72,32.69,Kabir Bansal,Partial
+2026-02-05,Soap (Pack of 4),Personal Care,3,88.8,68.99,Kiran Sharma,Pending
+2026-02-05,Pulses (1kg),Grocery Staples,3,168.77,148.57,Reyansh Menon,Paid
+2026-02-05,Cooking Oil (1L),Grocery Staples,2,353.65,307.89,Amit Agarwal,Paid
+2026-02-05,Milk (1L),Dairy,4,27.9,25.94,Sai Shah,Partial
+2026-02-06,Tea (250g),Beverages,5,115.12,96.28,Nisha Chauhan,Paid
+2026-02-06,Shampoo (200ml),Personal Care,4,56.82,45.28,Krishna Singh,Partial
+2026-02-06,Milk (1L),Dairy,3,28.2,26.22,Vikram Verma,Paid
+2026-02-06,Sugar (1kg),Grocery Staples,6,249.46,229.55,Isha Verma,Paid
+2026-02-06,Wheat Flour (5kg),Grocery Staples,6,211.5,191.6,Sanjay Rao,Paid
+2026-02-07,Pulses (1kg),Grocery Staples,4,167.23,147.22,Vivaan Kumar,Paid
+2026-02-07,Soap (Pack of 4),Personal Care,3,86.31,67.06,Vikram Reddy,Paid
+2026-02-07,Biscuits (Pack),Snacks & Food,3,43.82,35.18,Anika Kumar,Paid
+2026-02-08,Snacks (Namkeen 200g),Snacks & Food,4,80.21,64.18,Pooja Singh,Paid
+2026-02-08,Cooking Oil (1L),Grocery Staples,5,338.23,294.46,Aditya Verma,Paid
+2026-02-08,Rice (5kg),Grocery Staples,5,330.57,299.83,Kiran Kapoor,Pending
+2026-02-08,Cooking Oil (1L),Grocery Staples,5,322.34,280.63,Kavya Kapoor,Paid
+2026-02-08,Pulses (1kg),Grocery Staples,3,155.71,137.07,Aarav Mishra,Paid
+2026-02-08,Shampoo (200ml),Personal Care,4,58.64,46.73,Diya Kumar,Paid
+2026-02-08,Cooking Oil (1L),Grocery Staples,5,330.96,288.13,Sanjay Gupta,Paid
+2026-02-08,Rice (5kg),Grocery Staples,6,316.81,287.34,Vihaan Chauhan,Pending
+2026-02-09,Detergent (1kg),Household,2,74.43,57.99,Sai Malhotra,Pending
+2026-02-09,Snacks (Namkeen 200g),Snacks & Food,6,89.2,71.37,Vivaan Singh,Paid
+2026-02-09,Household Items (Misc),Household,5,199.56,160.2,Riya Desai,Paid
+2026-02-09,Pulses (1kg),Grocery Staples,1,161.51,142.18,Krishna Singh,Paid
+2026-02-09,Soap (Pack of 4),Personal Care,3,83.57,64.93,Ananya Rao,Paid
+2026-02-09,Wheat Flour (5kg),Grocery Staples,8,232.24,210.39,Isha Verma,Paid
+2026-02-09,Soft Drinks (1L),Beverages,4,54.76,40.68,Deepak Desai,Paid
+2026-02-09,Toothpaste (150g),Personal Care,2,44.97,34.8,Geeta Desai,Paid
+2026-02-09,Detergent (1kg),Household,4,71.11,55.4,Kavya Kapoor,Paid
+2026-02-09,Milk (1L),Dairy,4,28.94,26.91,Reyansh Chopra,Paid
+2026-02-10,Toothpaste (150g),Personal Care,4,43.41,33.59,Manoj Chauhan,Pending
+2026-02-11,Biscuits (Pack),Snacks & Food,4,39.75,31.91,Geeta Reddy,Pending
+2026-02-11,Detergent (1kg),Household,3,72.33,56.35,Sunita Chopra,Partial
+2026-02-11,Shampoo (200ml),Personal Care,3,54.54,43.46,Geeta Chopra,Paid
+2026-02-11,Rice (5kg),Grocery Staples,6,308.26,279.59,Rajesh Menon,Paid
+2026-02-11,Toothpaste (150g),Personal Care,4,46.39,35.9,Reyansh Desai,Pending
+2026-02-11,Pulses (1kg),Grocery Staples,3,158.2,139.27,Sai Kapoor,Paid
+2026-02-11,Soap (Pack of 4),Personal Care,6,90.77,70.52,Kavya Yadav,Paid
+2026-02-12,Detergent (1kg),Household,5,69.51,54.15,Kavya Shah,Paid
+2026-02-12,Wheat Flour (5kg),Grocery Staples,5,227.5,206.1,Aadhya Mishra,Paid
+2026-02-12,Stationery (Assorted),Stationery,3,135.72,85.47,Priya Gupta,Paid
+2026-02-12,Shampoo (200ml),Personal Care,3,57.33,45.68,Anita Kumar,Paid
+2026-02-12,Cooking Oil (1L),Grocery Staples,4,344.68,300.08,Geeta Agarwal,Paid
+2026-02-13,Snacks (Namkeen 200g),Snacks & Food,4,80.49,64.4,Suresh Reddy,Paid
+2026-02-13,Stationery (Assorted),Stationery,4,126.06,79.39,Reyansh Menon,Paid
+2026-02-13,Pulses (1kg),Grocery Staples,2,172.0,151.41,Kiran Kumar,Paid
+2026-02-13,Cooking Oil (1L),Grocery Staples,3,335.19,291.82,Sai Shah,Partial
+2026-02-13,Wheat Flour (5kg),Grocery Staples,4,224.42,203.31,Manoj Reddy,Paid
+2026-02-14,Snacks (Namkeen 200g),Snacks & Food,2,87.27,69.83,Riya Nair,Paid
+2026-02-14,Rice (5kg),Grocery Staples,2,327.59,297.12,Aadhya Menon,Paid
+2026-02-14,Toothpaste (150g),Personal Care,3,45.19,34.97,Aadhya Desai,Paid
+2026-02-14,Cooking Oil (1L),Grocery Staples,3,329.26,286.65,Rakesh Iyer,Paid
+2026-02-14,Pulses (1kg),Grocery Staples,3,167.5,147.45,Anita Bansal,Paid
+2026-02-14,Rice (5kg),Grocery Staples,7,283.66,257.28,Nisha Patel,Paid
+2026-02-14,Tea (250g),Beverages,4,117.62,98.37,Amit Pillai,Paid
+2026-02-14,Toothpaste (150g),Personal Care,4,40.45,31.3,Nisha Chauhan,Paid
+2026-02-15,Cooking Oil (1L),Grocery Staples,4,339.4,295.48,Saanvi Mishra,Paid
+2026-02-15,Wheat Flour (5kg),Grocery Staples,5,209.79,190.05,Amit Sharma,Pending
+2026-02-15,Sugar (1kg),Grocery Staples,4,256.28,235.82,Riya Agarwal,Paid
+2026-02-15,Detergent (1kg),Household,5,73.94,57.6,Ananya Kapoor,Paid
+2026-02-15,Tea (250g),Beverages,2,116.95,97.81,Deepak Reddy,Paid
+2026-02-15,Toothpaste (150g),Personal Care,11,47.47,36.73,Arjun Reddy,Paid
+2026-02-15,Shampoo (200ml),Personal Care,5,58.93,46.96,Arjun Reddy,Paid
+2026-02-15,Tea (250g),Beverages,13,115.55,96.64,Sunita Kumar,Paid
+2026-02-15,Toothpaste (150g),Personal Care,23,45.77,35.42,Ramesh Agarwal,Paid
+2026-02-15,Household Items (Misc),Household,2,206.89,166.08,Arjun Reddy,Pending
+2026-02-15,Snacks (Namkeen 200g),Snacks & Food,2,80.08,64.07,Kabir Chopra,Paid
+2026-02-15,Household Items (Misc),Household,1,184.76,148.32,Ramesh Gupta,Pending
+2026-02-15,Soap (Pack of 4),Personal Care,4,84.22,65.44,Aadhya Menon,Paid
+2026-02-15,Snacks (Namkeen 200g),Snacks & Food,19,78.03,62.43,Mahesh Kapoor,Paid
+2026-02-15,Cooking Oil (1L),Grocery Staples,5,323.02,281.22,Aadhya Mishra,Paid
+2026-02-15,Tea (250g),Beverages,3,121.67,101.75,Ishaan Menon,Paid
+2026-02-15,Household Items (Misc),Household,2,201.97,162.13,Pooja Shah,Paid
+2026-02-15,Shampoo (200ml),Personal Care,4,59.5,47.41,Rakesh Joshi,Pending
+2026-02-15,Milk (1L),Dairy,15,24.11,22.42,Pari Agarwal,Paid
+2026-02-15,Rice (5kg),Grocery Staples,2,323.74,293.63,Pari Pillai,Paid
+2026-02-15,Stationery (Assorted),Stationery,3,132.72,83.58,Isha Joshi,Paid
+2026-02-15,Soap (Pack of 4),Personal Care,3,88.28,68.59,Rohan Kapoor,Paid
+2026-02-15,Household Items (Misc),Household,6,193.56,155.38,Krishna Shah,Paid
+2026-02-15,Snacks (Namkeen 200g),Snacks & Food,7,84.8,67.85,Saanvi Mishra,Pending
+2026-02-15,Cooking Oil (1L),Grocery Staples,8,321.11,279.56,Vihaan Bansal,Paid
+2026-02-15,Soap (Pack of 4),Personal Care,2,83.66,65.0,Kiran Chopra,Paid
+2026-02-15,Milk (1L),Dairy,6,28.57,26.56,Reyansh Desai,Paid
+2026-02-15,Shampoo (200ml),Personal Care,8,56.53,45.04,Rohan Nair,Partial
+2026-02-15,Tea (250g),Beverages,17,127.31,106.47,Reyansh Chopra,Paid
+2026-02-15,Pulses (1kg),Grocery Staples,4,154.71,136.19,Sanjay Gupta,Partial
+2026-02-15,Toothpaste (150g),Personal Care,3,47.07,36.42,Saanvi Mishra,Partial
+2026-02-15,Soft Drinks (1L),Beverages,19,56.5,41.97,Priya Mishra,Paid
+2026-02-16,Pulses (1kg),Grocery Staples,2,162.56,143.1,Ananya Chopra,Paid
+2026-02-16,Sugar (1kg),Grocery Staples,4,263.1,242.1,Nisha Patel,Paid
+2026-02-16,Sugar (1kg),Grocery Staples,5,256.41,235.94,Vikram Reddy,Paid
+2026-02-16,Shampoo (200ml),Personal Care,6,57.92,46.15,Ananya Singh,Paid
+2026-02-16,Coffee (200g),Beverages,8,48.59,37.55,Geeta Mehta,Paid
+2026-02-17,Rice (5kg),Grocery Staples,3,322.68,292.67,Pari Yadav,Paid
+2026-02-17,Milk (1L),Dairy,2,28.32,26.33,Kiran Kumar,Paid
+2026-02-17,Tea (250g),Beverages,6,116.0,97.01,Deepak Chauhan,Paid
+2026-02-17,Sugar (1kg),Grocery Staples,6,250.56,230.56,Sunita Singh,Paid
+2026-02-17,Pulses (1kg),Grocery Staples,1,156.77,138.01,Kiran Sharma,Paid
+2026-02-17,Milk (1L),Dairy,3,31.02,28.84,Saanvi Kapoor,Paid
+2026-02-18,Soft Drinks (1L),Beverages,3,52.3,38.85,Aadhya Desai,Paid
+2026-02-18,Milk (1L),Dairy,1,29.09,27.05,Diya Kapoor,Paid
+2026-02-18,Coffee (200g),Beverages,3,45.23,34.95,Saanvi Patel,Paid
+2026-02-18,Rice (5kg),Grocery Staples,5,324.52,294.34,Kiran Mehta,Paid
+2026-02-18,Rice (5kg),Grocery Staples,4,327.61,297.14,Rajesh Menon,Pending
+2026-02-18,Snacks (Namkeen 200g),Snacks & Food,6,88.62,70.91,Kavya Yadav,Paid
+2026-02-18,Sugar (1kg),Grocery Staples,5,249.54,229.62,Vihaan Bansal,Paid
+2026-02-18,Soap (Pack of 4),Personal Care,4,90.6,70.39,Reyansh Desai,Partial
+2026-02-18,Wheat Flour (5kg),Grocery Staples,4,225.72,204.49,Sunita Singh,Partial
+2026-02-18,Household Items (Misc),Household,4,185.89,149.23,Vivaan Patel,Paid
+2026-02-18,Pulses (1kg),Grocery Staples,4,171.56,151.03,Priya Mishra,Paid
+2026-02-19,Cooking Oil (1L),Grocery Staples,4,331.22,288.36,Aadhya Mishra,Paid
+2026-02-19,Biscuits (Pack),Snacks & Food,5,39.29,31.54,Nisha Chopra,Paid
+2026-02-19,Sugar (1kg),Grocery Staples,5,255.54,235.14,Kiran Sharma,Paid
+2026-02-19,Wheat Flour (5kg),Grocery Staples,3,225.0,203.83,Pooja Mishra,Paid
+2026-02-19,Snacks (Namkeen 200g),Snacks & Food,6,72.47,57.99,Ramesh Gupta,Paid
+2026-02-19,Rice (5kg),Grocery Staples,6,328.01,297.5,Arjun Gupta,Pending
+2026-02-19,Soft Drinks (1L),Beverages,6,53.61,39.82,Pooja Mishra,Paid
+2026-02-20,Soap (Pack of 4),Personal Care,3,92.6,71.95,Vivaan Singh,Paid
+2026-02-20,Cooking Oil (1L),Grocery Staples,7,334.12,290.89,Kabir Bansal,Paid
+2026-02-20,Detergent (1kg),Household,9,71.12,55.41,Aadhya Shah,Paid
+2026-02-20,Soap (Pack of 4),Personal Care,4,88.84,69.02,Kabir Desai,Paid
+2026-02-20,Milk (1L),Dairy,5,30.54,28.4,Rajesh Sharma,Paid
+2026-02-20,Biscuits (Pack),Snacks & Food,3,40.24,32.3,Manoj Chauhan,Pending
+2026-02-20,Soft Drinks (1L),Beverages,5,52.69,39.14,Krishna Nair,Paid
+2026-02-20,Cooking Oil (1L),Grocery Staples,4,338.09,294.34,Krishna Malhotra,Paid
+2026-02-20,Sugar (1kg),Grocery Staples,5,248.74,228.88,Diya Mishra,Paid
+2026-02-21,Cooking Oil (1L),Grocery Staples,4,354.71,308.81,Neha Singh,Paid
+2026-02-21,Rice (5kg),Grocery Staples,7,299.49,271.64,Vivaan Patel,Partial
+2026-02-21,Snacks (Namkeen 200g),Snacks & Food,9,86.99,69.6,Ananya Desai,Paid
+2026-02-21,Wheat Flour (5kg),Grocery Staples,5,232.89,210.98,Anita Kumar,Paid
+2026-02-21,Biscuits (Pack),Snacks & Food,2,40.15,32.23,Deepak Chauhan,Paid
+2026-02-22,Soft Drinks (1L),Beverages,2,51.9,38.55,Saanvi Joshi,Pending
+2026-02-22,Sugar (1kg),Grocery Staples,6,254.63,234.3,Rohan Kapoor,Paid
+2026-02-22,Stationery (Assorted),Stationery,5,140.38,88.41,Reyansh Chopra,Paid
+2026-02-22,Cooking Oil (1L),Grocery Staples,3,352.43,306.83,Sanjay Kumar,Paid
+2026-02-22,Snacks (Namkeen 200g),Snacks & Food,3,84.69,67.76,Reyansh Malhotra,Paid
+2026-02-22,Snacks (Namkeen 200g),Snacks & Food,3,85.04,68.04,Ananya Kapoor,Paid
+2026-02-22,Coffee (200g),Beverages,3,41.49,32.06,Pari Kapoor,Paid
+2026-02-22,Shampoo (200ml),Personal Care,7,53.41,42.56,Amit Pillai,Paid
+2026-02-22,Milk (1L),Dairy,3,29.75,27.66,Rohan Agarwal,Paid
+2026-02-23,Milk (1L),Dairy,6,29.3,27.24,Rajesh Joshi,Paid
+2026-02-23,Rice (5kg),Grocery Staples,6,299.06,271.25,Reyansh Mishra,Paid
+2026-02-23,Sugar (1kg),Grocery Staples,5,249.14,229.25,Riya Pillai,Paid
+2026-02-23,Biscuits (Pack),Snacks & Food,3,43.27,34.73,Vihaan Rao,Pending
+2026-02-23,Wheat Flour (5kg),Grocery Staples,3,229.9,208.27,Vihaan Nair,Pending
+2026-02-24,Milk (1L),Dairy,4,28.91,26.88,Suresh Agarwal,Paid
+2026-02-24,Milk (1L),Dairy,6,31.01,28.83,Pooja Mehta,Paid
+2026-02-24,Soap (Pack of 4),Personal Care,2,86.66,67.33,Geeta Bansal,Partial
+2026-02-24,Pulses (1kg),Grocery Staples,3,141.0,124.12,Vihaan Nair,Paid
+2026-02-24,Shampoo (200ml),Personal Care,4,53.38,42.53,Vihaan Chauhan,Paid
+2026-02-24,Rice (5kg),Grocery Staples,3,300.73,272.76,Aadhya Desai,Partial
+2026-02-25,Soft Drinks (1L),Beverages,2,53.07,39.42,Meera Chauhan,Paid
+2026-02-25,Stationery (Assorted),Stationery,4,132.84,83.66,Ananya Nair,Partial
+2026-02-25,Pulses (1kg),Grocery Staples,2,160.8,141.56,Reyansh Desai,Paid
+2026-02-25,Rice (5kg),Grocery Staples,5,303.2,275.0,Reyansh Patel,Pending
+2026-02-25,Soap (Pack of 4),Personal Care,4,91.82,71.34,Neha Iyer,Paid
+2026-02-25,Snacks (Namkeen 200g),Snacks & Food,2,83.84,67.08,Pooja Mishra,Pending
+2026-02-26,Sugar (1kg),Grocery Staples,2,257.99,237.4,Rohan Kapoor,Paid
+2026-02-26,Shampoo (200ml),Personal Care,2,56.67,45.16,Rohan Kapoor,Paid
+2026-02-26,Detergent (1kg),Household,4,67.97,52.95,Diya Chauhan,Paid
+2026-02-26,Tea (250g),Beverages,2,117.52,98.28,Rajesh Joshi,Paid
+2026-02-27,Pulses (1kg),Grocery Staples,1,154.56,136.06,Saanvi Mehta,Paid
+2026-02-27,Soap (Pack of 4),Personal Care,3,90.11,70.01,Rohan Gupta,Pending
+2026-02-28,Rice (5kg),Grocery Staples,6,311.49,282.52,Rakesh Joshi,Partial
+2026-02-28,Soft Drinks (1L),Beverages,6,54.32,40.35,Vikram Singh,Paid
+2026-02-28,Household Items (Misc),Household,2,207.09,166.24,Vikram Reddy,Paid
+2026-02-28,Cooking Oil (1L),Grocery Staples,3,337.69,293.99,Amit Pillai,Paid
+2026-02-28,Tea (250g),Beverages,3,116.67,97.57,Aarav Chopra,Paid
+2026-02-28,Soft Drinks (1L),Beverages,3,52.34,38.88,Suresh Chopra,Paid
+2026-03-01,Tea (250g),Beverages,3,126.45,105.75,Aadhya Desai,Paid
+2026-03-01,Snacks (Namkeen 200g),Snacks & Food,4,82.91,66.34,Reyansh Malhotra,Paid
+2026-03-01,Soft Drinks (1L),Beverages,7,51.41,38.19,Aarav Menon,Paid
+2026-03-01,Shampoo (200ml),Personal Care,6,56.38,44.93,Pari Menon,Pending
+2026-03-01,Sugar (1kg),Grocery Staples,3,248.1,228.29,Diya Kumar,Pending
+2026-03-01,Cooking Oil (1L),Grocery Staples,1,336.92,293.32,Pooja Singh,Partial
+2026-03-01,Soap (Pack of 4),Personal Care,2,82.77,64.31,Pooja Singh,Paid
+2026-03-02,Toothpaste (150g),Personal Care,4,46.37,35.88,Geeta Chopra,Pending
+2026-03-02,Sugar (1kg),Grocery Staples,1,257.37,236.82,Saanvi Mehta,Partial
+2026-03-02,Detergent (1kg),Household,3,70.56,54.97,Pari Shah,Paid
+2026-03-02,Coffee (200g),Beverages,2,46.38,35.84,Vihaan Chauhan,Paid
+2026-03-02,Tea (250g),Beverages,3,123.41,103.21,Aarav Agarwal,Paid
+2026-03-03,Pulses (1kg),Grocery Staples,7,153.66,135.27,Amit Sharma,Paid
+2026-03-03,Pulses (1kg),Grocery Staples,3,160.66,141.43,Neha Chopra,Paid
+2026-03-03,Soft Drinks (1L),Beverages,2,56.06,41.64,Anita Mishra,Paid
+2026-03-03,Cooking Oil (1L),Grocery Staples,3,331.36,288.48,Neha Chauhan,Paid
+2026-03-03,Cooking Oil (1L),Grocery Staples,5,353.08,307.39,Rohan Sharma,Paid
+2026-03-04,Household Items (Misc),Household,7,199.68,160.3,Reyansh Chopra,Paid
+2026-03-04,Rice (5kg),Grocery Staples,5,315.27,285.95,Sunita Iyer,Partial
+2026-03-04,Shampoo (200ml),Personal Care,4,46.78,37.28,Ananya Yadav,Paid
+2026-03-04,Stationery (Assorted),Stationery,3,139.25,87.7,Ramesh Agarwal,Partial
+2026-03-04,Tea (250g),Beverages,4,128.37,107.36,Pari Gupta,Paid
+2026-03-05,Milk (1L),Dairy,4,29.82,27.73,Neha Iyer,Paid
+2026-03-05,Wheat Flour (5kg),Grocery Staples,3,211.03,191.18,Priya Gupta,Paid
+2026-03-05,Sugar (1kg),Grocery Staples,5,267.81,246.43,Kiran Nair,Partial
+2026-03-05,Household Items (Misc),Household,4,192.84,154.81,Mahesh Shah,Partial
+2026-03-05,Biscuits (Pack),Snacks & Food,2,41.48,33.3,Saanvi Joshi,Paid
+2026-03-05,Wheat Flour (5kg),Grocery Staples,1,211.39,191.5,Kavya Kapoor,Paid
+2026-03-05,Tea (250g),Beverages,4,127.2,106.38,Arjun Joshi,Paid
+2026-03-06,Detergent (1kg),Household,3,69.16,53.88,Sunita Kumar,Paid
+2026-03-06,Soap (Pack of 4),Personal Care,1,87.42,67.92,Vihaan Nair,Paid
+2026-03-06,Tea (250g),Beverages,4,119.32,99.79,Mahesh Shah,Paid
+2026-03-07,Sugar (1kg),Grocery Staples,6,259.04,238.36,Neha Kapoor,Paid
+2026-03-07,Rice (5kg),Grocery Staples,3,299.73,271.85,Geeta Bansal,Paid
+2026-03-07,Pulses (1kg),Grocery Staples,3,148.1,130.38,Geeta Reddy,Pending
+2026-03-07,Snacks (Namkeen 200g),Snacks & Food,5,87.2,69.77,Vikram Gupta,Paid
+2026-03-07,Rice (5kg),Grocery Staples,4,270.9,245.7,Aarav Mishra,Paid
+2026-03-07,Soap (Pack of 4),Personal Care,6,90.86,70.59,Rakesh Joshi,Paid
+2026-03-07,Biscuits (Pack),Snacks & Food,4,43.04,34.55,Pari Singh,Paid
+2026-03-07,Tea (250g),Beverages,1,120.21,100.53,Manoj Chauhan,Paid
+2026-03-07,Pulses (1kg),Grocery Staples,1,142.93,125.82,Isha Bansal,Partial
+2026-03-07,Toothpaste (150g),Personal Care,5,47.87,37.04,Saanvi Kapoor,Partial
+2026-03-08,Toothpaste (150g),Personal Care,4,43.75,33.85,Pari Gupta,Paid
+2026-03-08,Shampoo (200ml),Personal Care,5,51.56,41.08,Riya Pillai,Pending
+2026-03-08,Milk (1L),Dairy,5,29.27,27.22,Amit Singh,Paid
+2026-03-08,Shampoo (200ml),Personal Care,5,55.85,44.5,Rajesh Sharma,Paid
+2026-03-08,Soft Drinks (1L),Beverages,2,52.15,38.74,Aadhya Mishra,Paid
+2026-03-08,Biscuits (Pack),Snacks & Food,6,44.22,35.5,Krishna Singh,Paid
+2026-03-08,Biscuits (Pack),Snacks & Food,4,33.39,26.8,Sunita Iyer,Pending
+2026-03-09,Milk (1L),Dairy,5,29.64,27.56,Vikram Gupta,Paid
+2026-03-09,Detergent (1kg),Household,4,71.06,55.36,Arjun Joshi,Paid
+2026-03-10,Toothpaste (150g),Personal Care,11,44.9,34.74,Amit Patel,Pending
+2026-03-10,Biscuits (Pack),Snacks & Food,1,40.5,32.51,Rohan Agarwal,Paid
+2026-03-10,Rice (5kg),Grocery Staples,20,327.28,296.84,Priya Mishra,Paid
+2026-03-10,Biscuits (Pack),Snacks & Food,2,42.46,34.08,Anika Rao,Pending
+2026-03-10,Milk (1L),Dairy,3,28.05,26.08,Vihaan Bansal,Paid
+2026-03-10,Sugar (1kg),Grocery Staples,25,206.81,190.3,Vivaan Patel,Paid
+2026-03-10,Cooking Oil (1L),Grocery Staples,3,332.48,289.46,Manoj Verma,Paid
+2026-03-10,Rice (5kg),Grocery Staples,4,320.07,290.3,Aadhya Desai,Partial
+2026-03-10,Coffee (200g),Beverages,4,45.56,35.21,Saanvi Mishra,Paid
+2026-03-10,Sugar (1kg),Grocery Staples,4,252.63,232.46,Riya Agarwal,Paid
+2026-03-10,Tea (250g),Beverages,2,123.5,103.28,Reyansh Patel,Pending
+2026-03-10,Tea (250g),Beverages,3,117.27,98.07,Aarav Chopra,Pending
+2026-03-10,Tea (250g),Beverages,5,115.33,96.45,Saanvi Patel,Paid
+2026-03-10,Snacks (Namkeen 200g),Snacks & Food,6,80.7,64.57,Ramesh Gupta,Pending
+2026-03-10,Pulses (1kg),Grocery Staples,14,167.05,147.06,Priya Nair,Paid
+2026-03-10,Biscuits (Pack),Snacks & Food,4,35.44,28.45,Diya Kapoor,Paid
+2026-03-10,Rice (5kg),Grocery Staples,4,321.1,291.24,Anika Kumar,Paid
+2026-03-10,Milk (1L),Dairy,3,29.81,27.72,Kavya Yadav,Paid
+2026-03-10,Cooking Oil (1L),Grocery Staples,6,329.44,286.81,Sai Kapoor,Pending
+2026-03-10,Snacks (Namkeen 200g),Snacks & Food,5,83.39,66.72,Rohan Kapoor,Partial
+2026-03-10,Tea (250g),Beverages,5,115.42,96.53,Rakesh Iyer,Paid
+2026-03-10,Detergent (1kg),Household,4,69.19,53.9,Sunita Singh,Paid
+2026-03-10,Toothpaste (150g),Personal Care,3,44.82,34.68,Reyansh Chauhan,Paid
+2026-03-10,Soap (Pack of 4),Personal Care,3,88.82,69.01,Krishna Yadav,Paid
+2026-03-10,Coffee (200g),Beverages,3,48.35,37.36,Anita Rao,Pending
+2026-03-10,Household Items (Misc),Household,2,203.01,162.97,Neha Chopra,Partial
+2026-03-10,Toothpaste (150g),Personal Care,4,43.64,33.77,Aarav Yadav,Partial
+2026-03-10,Toothpaste (150g),Personal Care,27,45.17,34.95,Pooja Shah,Paid
+2026-03-10,Cooking Oil (1L),Grocery Staples,3,327.42,285.05,Riya Agarwal,Paid
+2026-03-10,Pulses (1kg),Grocery Staples,36,167.09,147.09,Ananya Yadav,Paid
+2026-03-10,Detergent (1kg),Household,25,67.65,52.7,Kavya Chauhan,Pending
+2026-03-10,Sugar (1kg),Grocery Staples,3,257.11,236.59,Manoj Reddy,Paid
+2026-03-10,Toothpaste (150g),Personal Care,5,44.12,34.14,Sai Kapoor,Pending
+2026-03-11,Toothpaste (150g),Personal Care,6,43.14,33.38,Kabir Chopra,Paid
+2026-03-11,Cooking Oil (1L),Grocery Staples,6,338.02,294.28,Riya Singh,Paid
+2026-03-11,Pulses (1kg),Grocery Staples,1,163.36,143.81,Pooja Verma,Paid
+2026-03-11,Cooking Oil (1L),Grocery Staples,8,267.98,233.3,Arjun Gupta,Partial
+2026-03-11,Sugar (1kg),Grocery Staples,6,252.26,232.12,Sanjay Mehta,Pending
+2026-03-11,Toothpaste (150g),Personal Care,4,45.34,35.08,Rohan Kapoor,Paid
+2026-03-11,Cooking Oil (1L),Grocery Staples,6,341.38,297.21,Vivaan Bansal,Paid
+2026-03-11,Detergent (1kg),Household,5,71.83,55.96,Vihaan Chauhan,Paid
+2026-03-11,Biscuits (Pack),Snacks & Food,6,39.97,32.09,Anika Desai,Paid
+2026-03-11,Sugar (1kg),Grocery Staples,3,268.25,246.84,Kiran Kapoor,Partial
+2026-03-11,Detergent (1kg),Household,3,70.87,55.21,Pooja Verma,Paid
+2026-03-12,Biscuits (Pack),Snacks & Food,4,42.15,33.84,Saanvi Joshi,Paid
+2026-03-12,Shampoo (200ml),Personal Care,5,53.67,42.77,Pari Menon,Paid
+2026-03-12,Cooking Oil (1L),Grocery Staples,6,332.73,289.67,Kiran Kumar,Paid
+2026-03-12,Soap (Pack of 4),Personal Care,3,85.88,66.73,Pooja Iyer,Paid
+2026-03-12,Toothpaste (150g),Personal Care,5,45.98,35.58,Krishna Singh,Paid
+2026-03-13,Toothpaste (150g),Personal Care,3,44.16,34.17,Aadhya Malhotra,Paid
+2026-03-13,Soap (Pack of 4),Personal Care,3,92.65,71.99,Nisha Kapoor,Paid
+2026-03-13,Sugar (1kg),Grocery Staples,5,253.25,233.03,Anita Malhotra,Pending
+2026-03-13,Sugar (1kg),Grocery Staples,2,254.01,233.73,Rohan Agarwal,Paid
+2026-03-13,Household Items (Misc),Household,4,195.29,156.77,Amit Patel,Paid
+2026-03-13,Cooking Oil (1L),Grocery Staples,3,328.0,285.56,Pooja Mishra,Paid
+2026-03-13,Detergent (1kg),Household,8,74.32,57.9,Pooja Shah,Paid
+2026-03-13,Biscuits (Pack),Snacks & Food,3,42.49,34.11,Diya Yadav,Partial
+2026-03-13,Milk (1L),Dairy,5,28.78,26.76,Pooja Mehta,Pending
+2026-03-13,Snacks (Namkeen 200g),Snacks & Food,9,83.22,66.59,Aarav Mishra,Paid
+2026-03-14,Soft Drinks (1L),Beverages,6,57.53,42.73,Pooja Joshi,Paid
+2026-03-14,Coffee (200g),Beverages,4,45.09,34.84,Vihaan Agarwal,Paid
+2026-03-14,Sugar (1kg),Grocery Staples,6,241.75,222.45,Anita Desai,Pending
+2026-03-14,Detergent (1kg),Household,4,69.4,54.07,Vihaan Agarwal,Partial
+2026-03-14,Shampoo (200ml),Personal Care,7,53.79,42.86,Aarav Agarwal,Partial
+2026-03-14,Biscuits (Pack),Snacks & Food,3,41.81,33.56,Isha Joshi,Partial
+2026-03-14,Toothpaste (150g),Personal Care,1,43.85,33.93,Anika Rao,Pending
+2026-03-14,Soft Drinks (1L),Beverages,7,57.48,42.7,Anita Mishra,Pending
+2026-03-14,Milk (1L),Dairy,6,28.67,26.66,Kavya Chauhan,Paid
+2026-03-14,Wheat Flour (5kg),Grocery Staples,4,216.72,196.33,Neha Chauhan,Partial
+2026-03-14,Wheat Flour (5kg),Grocery Staples,3,218.03,197.52,Aarav Mishra,Paid
+2026-03-14,Milk (1L),Dairy,3,29.03,26.99,Pari Kapoor,Paid
+2026-03-14,Milk (1L),Dairy,5,28.62,26.61,Aadhya Mishra,Paid
+2026-03-14,Shampoo (200ml),Personal Care,6,55.09,43.9,Geeta Reddy,Paid
+2026-03-15,Coffee (200g),Beverages,5,48.67,37.61,Pooja Shah,Paid
+2026-03-15,Coffee (200g),Beverages,3,45.88,35.45,Rajesh Joshi,Paid
+2026-03-15,Cooking Oil (1L),Grocery Staples,5,330.04,287.33,Riya Chopra,Partial
+2026-03-15,Pulses (1kg),Grocery Staples,3,160.36,141.17,Rajesh Joshi,Paid
+2026-03-16,Cooking Oil (1L),Grocery Staples,1,342.92,298.55,Geeta Desai,Paid
+2026-03-16,Soap (Pack of 4),Personal Care,3,83.88,65.17,Aadhya Shah,Partial
+2026-03-16,Household Items (Misc),Household,3,188.72,151.5,Saanvi Mehta,Partial
+2026-03-16,Detergent (1kg),Household,3,64.71,50.41,Geeta Kumar,Pending
+2026-03-16,Milk (1L),Dairy,5,29.55,27.48,Reyansh Chopra,Paid
+2026-03-16,Snacks (Namkeen 200g),Snacks & Food,4,88.16,70.54,Suresh Gupta,Paid
+2026-03-16,Wheat Flour (5kg),Grocery Staples,3,224.54,203.42,Ananya Nair,Paid
+2026-03-16,Cooking Oil (1L),Grocery Staples,3,319.36,278.04,Rajesh Sharma,Paid
+2026-03-16,Soft Drinks (1L),Beverages,4,55.57,41.28,Pari Kapoor,Paid
+2026-03-16,Cooking Oil (1L),Grocery Staples,5,319.11,277.82,Kiran Kapoor,Paid
+2026-03-17,Stationery (Assorted),Stationery,6,126.01,79.36,Kiran Mehta,Pending
+2026-03-17,Wheat Flour (5kg),Grocery Staples,4,220.3,199.58,Ramesh Shah,Paid
+2026-03-17,Coffee (200g),Beverages,3,48.23,37.27,Aarav Chopra,Paid
+2026-03-17,Tea (250g),Beverages,5,121.48,101.6,Vihaan Chopra,Paid
+2026-03-17,Soap (Pack of 4),Personal Care,4,82.94,64.44,Anita Desai,Paid
+2026-03-17,Tea (250g),Beverages,3,116.32,97.28,Aarav Chopra,Paid
+2026-03-18,Detergent (1kg),Household,8,69.5,54.14,Rakesh Reddy,Partial
+2026-03-18,Milk (1L),Dairy,4,30.5,28.36,Amit Singh,Paid
+2026-03-18,Biscuits (Pack),Snacks & Food,2,42.03,33.74,Sai Malhotra,Paid
+2026-03-18,Rice (5kg),Grocery Staples,5,322.57,292.57,Myra Reddy,Paid
+2026-03-18,Rice (5kg),Grocery Staples,5,327.77,297.29,Geeta Kumar,Paid
+2026-03-18,Sugar (1kg),Grocery Staples,3,252.7,232.53,Suresh Reddy,Paid
+2026-03-19,Coffee (200g),Beverages,3,44.08,34.06,Mahesh Chopra,Partial
+2026-03-19,Cooking Oil (1L),Grocery Staples,6,319.73,278.36,Myra Reddy,Paid
+2026-03-19,Detergent (1kg),Household,3,67.88,52.88,Neha Iyer,Paid
+2026-03-19,Milk (1L),Dairy,3,28.57,26.56,Isha Sharma,Paid
+2026-03-19,Pulses (1kg),Grocery Staples,3,158.35,139.4,Suresh Agarwal,Paid
+2026-03-19,Coffee (200g),Beverages,7,47.79,36.93,Vikram Gupta,Paid
+2026-03-20,Cooking Oil (1L),Grocery Staples,9,318.46,277.25,Rajesh Malhotra,Paid
+2026-03-20,Wheat Flour (5kg),Grocery Staples,3,209.11,189.44,Sanjay Mehta,Paid
+2026-03-20,Rice (5kg),Grocery Staples,4,323.65,293.55,Ramesh Singh,Paid
+2026-03-20,Household Items (Misc),Household,2,191.94,154.08,Isha Joshi,Paid
+2026-03-20,Toothpaste (150g),Personal Care,5,43.92,33.99,Vivaan Singh,Paid
+2026-03-20,Rice (5kg),Grocery Staples,1,276.7,250.97,Ananya Sharma,Paid
+2026-03-21,Wheat Flour (5kg),Grocery Staples,6,170.62,154.57,Vihaan Bansal,Paid
+2026-03-21,Pulses (1kg),Grocery Staples,4,163.59,144.01,Diya Gupta,Paid
+2026-03-21,Cooking Oil (1L),Grocery Staples,1,343.4,298.96,Nisha Patel,Partial
+2026-03-21,Biscuits (Pack),Snacks & Food,5,41.19,33.06,Anika Desai,Paid
+2026-03-21,Household Items (Misc),Household,4,191.57,153.79,Mahesh Gupta,Paid
+2026-03-21,Stationery (Assorted),Stationery,3,132.02,83.14,Isha Verma,Paid
+2026-03-21,Milk (1L),Dairy,5,30.3,28.17,Nisha Pillai,Paid
+2026-03-21,Shampoo (200ml),Personal Care,5,53.7,42.79,Riya Chopra,Paid
+2026-03-21,Household Items (Misc),Household,4,192.92,154.87,Suresh Reddy,Paid
+2026-03-21,Household Items (Misc),Household,5,197.94,158.9,Nisha Yadav,Pending
+2026-03-22,Snacks (Namkeen 200g),Snacks & Food,4,87.84,70.28,Sunita Pillai,Paid
+2026-03-22,Sugar (1kg),Grocery Staples,4,258.37,237.75,Anika Rao,Partial
+2026-03-22,Toothpaste (150g),Personal Care,3,43.71,33.82,Priya Gupta,Partial
+2026-03-22,Soap (Pack of 4),Personal Care,4,86.8,67.44,Anita Kumar,Paid
+2026-03-22,Sugar (1kg),Grocery Staples,3,268.37,246.95,Priya Nair,Paid
+2026-03-22,Rice (5kg),Grocery Staples,4,299.37,271.53,Rohan Nair,Paid
+2026-03-22,Pulses (1kg),Grocery Staples,5,158.11,139.19,Geeta Kumar,Paid
+2026-03-23,Soft Drinks (1L),Beverages,4,56.41,41.9,Pooja Singh,Paid
+2026-03-23,Snacks (Namkeen 200g),Snacks & Food,4,81.24,65.0,Riya Nair,Paid
+2026-03-23,Biscuits (Pack),Snacks & Food,4,42.04,33.75,Ishaan Yadav,Pending
+2026-03-23,Coffee (200g),Beverages,7,45.54,35.19,Manoj Reddy,Paid
+2026-03-23,Soft Drinks (1L),Beverages,5,46.61,34.62,Geeta Reddy,Pending
+2026-03-23,Milk (1L),Dairy,3,30.48,28.34,Saanvi Kapoor,Paid
+2026-03-23,Cooking Oil (1L),Grocery Staples,5,345.47,300.77,Riya Nair,Pending
+2026-03-24,Coffee (200g),Beverages,2,47.51,36.71,Geeta Agarwal,Pending
+2026-03-24,Household Items (Misc),Household,4,191.66,153.86,Rohan Kapoor,Paid
+2026-03-24,Rice (5kg),Grocery Staples,4,313.53,284.37,Anika Kumar,Paid
+2026-03-24,Detergent (1kg),Household,7,74.14,57.76,Geeta Chopra,Paid
+2026-03-24,Cooking Oil (1L),Grocery Staples,4,327.9,285.47,Ishaan Gupta,Paid
+2026-03-24,Milk (1L),Dairy,23,28.73,26.71,Ramesh Shah,Paid
+2026-03-24,Toothpaste (150g),Personal Care,12,42.6,32.96,Sanjay Kumar,Paid
+2026-03-24,Pulses (1kg),Grocery Staples,1,160.51,141.3,Pari Yadav,Paid
+2026-03-24,Snacks (Namkeen 200g),Snacks & Food,3,79.48,63.59,Vikram Singh,Paid
+2026-03-24,Soap (Pack of 4),Personal Care,21,84.26,65.47,Ananya Chopra,Paid
+2026-03-24,Shampoo (200ml),Personal Care,6,57.54,45.85,Isha Joshi,Partial
+2026-03-24,Soft Drinks (1L),Beverages,2,56.09,41.66,Pari Shah,Paid
+2026-03-24,Toothpaste (150g),Personal Care,9,46.09,35.66,Vihaan Kapoor,Paid
+2026-03-24,Sugar (1kg),Grocery Staples,6,255.81,235.39,Ananya Rao,Paid
+2026-03-24,Biscuits (Pack),Snacks & Food,15,41.49,33.31,Priya Mishra,Paid
+2026-03-24,Milk (1L),Dairy,4,28.36,26.37,Kabir Bansal,Pending
+2026-03-24,Detergent (1kg),Household,9,69.54,54.18,Manoj Reddy,Paid
+2026-03-24,Soap (Pack of 4),Personal Care,14,82.45,64.06,Kiran Kumar,Pending
+2026-03-25,Soft Drinks (1L),Beverages,2,52.35,38.89,Sunita Pillai,Paid
+2026-03-25,Pulses (1kg),Grocery Staples,3,158.43,139.47,Geeta Kumar,Paid
+2026-03-25,Sugar (1kg),Grocery Staples,7,259.9,239.15,Suresh Agarwal,Partial
+2026-03-25,Detergent (1kg),Household,7,73.18,57.01,Manoj Reddy,Paid
+2026-03-25,Shampoo (200ml),Personal Care,4,57.83,46.08,Ananya Joshi,Pending
+2026-03-25,Snacks (Namkeen 200g),Snacks & Food,5,88.48,70.8,Isha Joshi,Paid
+2026-03-25,Snacks (Namkeen 200g),Snacks & Food,5,80.84,64.68,Manoj Chauhan,Partial
+2026-03-26,Toothpaste (150g),Personal Care,3,43.87,33.95,Pari Agarwal,Paid
+2026-03-26,Toothpaste (150g),Personal Care,2,43.76,33.86,Ramesh Shah,Paid
+2026-03-26,Wheat Flour (5kg),Grocery Staples,4,219.46,198.82,Suresh Reddy,Paid
+2026-03-26,Pulses (1kg),Grocery Staples,6,155.54,136.92,Geeta Chopra,Paid
+2026-03-26,Detergent (1kg),Household,5,66.94,52.15,Rakesh Iyer,Paid
+2026-03-26,Sugar (1kg),Grocery Staples,4,245.34,225.76,Manoj Reddy,Pending
+2026-03-26,Rice (5kg),Grocery Staples,4,286.24,259.62,Ananya Joshi,Paid
+2026-03-27,Soft Drinks (1L),Beverages,3,52.62,39.09,Vihaan Chauhan,Pending
+2026-03-27,Soft Drinks (1L),Beverages,2,54.83,40.73,Krishna Nair,Partial
+2026-03-27,Rice (5kg),Grocery Staples,5,300.96,272.97,Neha Iyer,Paid
+2026-03-27,Wheat Flour (5kg),Grocery Staples,5,218.67,198.1,Vihaan Nair,Paid
+2026-03-27,Shampoo (200ml),Personal Care,4,58.36,46.5,Kavya Kapoor,Paid
+2026-03-28,Stationery (Assorted),Stationery,8,127.15,80.08,Geeta Bansal,Paid
+2026-03-28,Soft Drinks (1L),Beverages,4,52.9,39.29,Kiran Mehta,Paid
+2026-03-28,Household Items (Misc),Household,5,198.71,159.52,Sanjay Kumar,Paid
+2026-03-28,Pulses (1kg),Grocery Staples,4,153.76,135.36,Saanvi Gupta,Paid
+2026-03-28,Tea (250g),Beverages,4,124.86,104.42,Reyansh Chopra,Partial
+2026-03-28,Detergent (1kg),Household,3,68.98,53.74,Geeta Reddy,Paid
+2026-03-29,Toothpaste (150g),Personal Care,1,43.6,33.74,Anita Mishra,Paid
+2026-03-29,Shampoo (200ml),Personal Care,4,53.69,42.78,Geeta Agarwal,Paid
+2026-03-29,Shampoo (200ml),Personal Care,5,53.46,42.6,Pari Singh,Paid
+2026-03-29,Milk (1L),Dairy,4,28.68,26.67,Rajesh Joshi,Partial
+2026-03-29,Snacks (Namkeen 200g),Snacks & Food,3,85.72,68.59,Rakesh Iyer,Paid
+2026-03-29,Wheat Flour (5kg),Grocery Staples,7,209.33,189.64,Kavya Kapoor,Paid
+2026-03-29,Toothpaste (150g),Personal Care,6,47.16,36.49,Kavya Shah,Pending
+2026-03-29,Rice (5kg),Grocery Staples,2,321.9,291.96,Ananya Desai,Paid
+2026-03-29,Stationery (Assorted),Stationery,12,136.18,85.76,Vihaan Agarwal,Pending
+2026-03-29,Snacks (Namkeen 200g),Snacks & Food,2,84.47,67.59,Rohan Sharma,Partial
+2026-03-29,Soap (Pack of 4),Personal Care,5,85.0,66.04,Rajesh Sharma,Paid
+2026-03-29,Soap (Pack of 4),Personal Care,2,87.97,68.35,Neha Kapoor,Paid
+2026-03-29,Rice (5kg),Grocery Staples,1,330.6,299.85,Anita Bansal,Paid
+2026-03-29,Soft Drinks (1L),Beverages,9,54.35,40.37,Suresh Singh,Paid
+2026-03-29,Household Items (Misc),Household,3,188.52,151.34,Diya Gupta,Paid
+2026-03-29,Soap (Pack of 4),Personal Care,4,82.84,64.36,Sunita Nair,Pending
+2026-03-29,Milk (1L),Dairy,24,28.71,26.7,Riya Reddy,Paid
+2026-03-29,Household Items (Misc),Household,5,194.94,156.49,Mahesh Kapoor,Paid
+2026-03-29,Cooking Oil (1L),Grocery Staples,6,334.88,291.55,Ananya Shah,Paid
+2026-03-29,Tea (250g),Beverages,2,116.99,97.84,Ananya Sharma,Paid
+2026-03-29,Snacks (Namkeen 200g),Snacks & Food,9,86.4,69.13,Riya Desai,Paid
+2026-03-29,Coffee (200g),Beverages,23,49.15,37.98,Rohan Agarwal,Paid
+2026-03-29,Household Items (Misc),Household,5,196.22,157.52,Anika Desai,Paid
+2026-03-29,Biscuits (Pack),Snacks & Food,6,40.08,32.17,Manoj Reddy,Paid
+2026-03-29,Cooking Oil (1L),Grocery Staples,2,315.91,275.03,Anika Desai,Paid
+2026-03-29,Toothpaste (150g),Personal Care,4,44.83,34.69,Aadhya Menon,Paid
+2026-03-29,Toothpaste (150g),Personal Care,8,44.47,34.41,Mahesh Shah,Paid
+2026-03-29,Wheat Flour (5kg),Grocery Staples,7,222.72,201.77,Isha Mehta,Paid
+2026-03-29,Soap (Pack of 4),Personal Care,5,90.63,70.42,Neha Singh,Paid
+2026-03-29,Pulses (1kg),Grocery Staples,1,134.92,118.77,Aarav Yadav,Pending
+2026-03-29,Stationery (Assorted),Stationery,15,132.3,83.32,Neha Iyer,Paid
+2026-03-29,Detergent (1kg),Household,3,71.88,56.0,Diya Mishra,Paid
+2026-03-29,Detergent (1kg),Household,6,70.25,54.73,Arjun Gupta,Paid
+2026-03-29,Detergent (1kg),Household,14,69.43,54.09,Aadhya Malhotra,Paid
+2026-03-29,Shampoo (200ml),Personal Care,1,54.44,43.38,Pari Gupta,Paid
+2026-03-29,Biscuits (Pack),Snacks & Food,3,44.06,35.37,Krishna Nair,Paid
+2026-03-29,Soap (Pack of 4),Personal Care,13,84.31,65.51,Rohan Nair,Paid
+2026-03-29,Milk (1L),Dairy,11,29.12,27.08,Geeta Agarwal,Pending
+2026-03-29,Biscuits (Pack),Snacks & Food,15,39.45,31.67,Krishna Malhotra,Paid
+2026-03-29,Shampoo (200ml),Personal Care,2,56.45,44.98,Kabir Desai,Paid
+2026-03-29,Milk (1L),Dairy,3,28.36,26.37,Vihaan Agarwal,Paid
+2026-03-29,Biscuits (Pack),Snacks & Food,4,41.1,32.99,Anita Kumar,Paid
+2026-03-30,Wheat Flour (5kg),Grocery Staples,5,217.39,196.94,Sai Shah,Paid
+2026-03-30,Snacks (Namkeen 200g),Snacks & Food,5,81.99,65.6,Riya Agarwal,Paid
+2026-03-30,Tea (250g),Beverages,6,128.81,107.73,Sanjay Mehta,Partial
+2026-03-30,Sugar (1kg),Grocery Staples,5,252.42,232.27,Manoj Verma,Paid
+2026-03-30,Soft Drinks (1L),Beverages,8,54.65,40.59,Neha Kapoor,Paid
+2026-03-30,Shampoo (200ml),Personal Care,2,59.15,47.13,Ramesh Gupta,Paid
+2026-03-30,Snacks (Namkeen 200g),Snacks & Food,4,88.57,70.87,Amit Pillai,Paid
+2026-03-31,Pulses (1kg),Grocery Staples,4,167.85,147.76,Kabir Desai,Paid
+2026-03-31,Rice (5kg),Grocery Staples,4,326.15,295.82,Reyansh Desai,Paid
+2026-03-31,Milk (1L),Dairy,3,27.99,26.03,Vivaan Singh,Pending
+2026-03-31,Wheat Flour (5kg),Grocery Staples,5,224.65,203.52,Deepak Reddy,Paid
+2026-03-31,Biscuits (Pack),Snacks & Food,2,42.73,34.3,Arjun Joshi,Paid
+2026-03-31,Coffee (200g),Beverages,4,48.85,37.75,Vihaan Nair,Paid
+2026-03-31,Soap (Pack of 4),Personal Care,3,84.87,65.94,Aarav Yadav,Paid
+2026-03-31,Wheat Flour (5kg),Grocery Staples,2,219.32,198.69,Reyansh Patel,Paid
+2026-03-31,Biscuits (Pack),Snacks & Food,7,43.9,35.24,Pooja Kumar,Paid
+2026-03-31,Soap (Pack of 4),Personal Care,3,89.46,69.51,Aarav Menon,Paid
+2026-03-31,Soap (Pack of 4),Personal Care,3,84.84,65.92,Anika Shah,Paid
+2026-03-31,Shampoo (200ml),Personal Care,2,55.68,44.37,Anita Bansal,Partial
+2026-04-01,Milk (1L),Dairy,7,27.86,25.9,Nisha Patel,Pending
+2026-04-01,Cooking Oil (1L),Grocery Staples,4,323.7,281.81,Diya Kapoor,Paid
+2026-04-01,Milk (1L),Dairy,4,27.98,26.02,Riya Nair,Paid
+2026-04-01,Tea (250g),Beverages,5,120.28,100.59,Geeta Bansal,Paid
+2026-04-01,Snacks (Namkeen 200g),Snacks & Food,3,80.77,64.63,Rajesh Iyer,Paid
+2026-04-02,Coffee (200g),Beverages,5,48.15,37.21,Mahesh Gupta,Pending
+2026-04-02,Toothpaste (150g),Personal Care,3,44.0,34.05,Sanjay Mehta,Paid
+2026-04-03,Cooking Oil (1L),Grocery Staples,7,341.02,296.89,Priya Gupta,Paid
+2026-04-03,Tea (250g),Beverages,3,128.27,107.27,Vivaan Bansal,Paid
+2026-04-03,Rice (5kg),Grocery Staples,5,320.68,290.85,Krishna Yadav,Paid
+2026-04-03,Rice (5kg),Grocery Staples,3,302.3,274.18,Pari Gupta,Paid
+2026-04-03,Stationery (Assorted),Stationery,3,134.19,84.51,Geeta Mehta,Paid
+2026-04-03,Toothpaste (150g),Personal Care,4,42.76,33.09,Riya Reddy,Partial
+2026-04-03,Snacks (Namkeen 200g),Snacks & Food,6,79.79,63.84,Kiran Sharma,Pending
+2026-04-04,Toothpaste (150g),Personal Care,4,44.5,34.43,Pari Iyer,Paid
+2026-04-04,Soap (Pack of 4),Personal Care,6,85.77,66.64,Suresh Singh,Pending
+2026-04-04,Pulses (1kg),Grocery Staples,5,155.75,137.11,Reyansh Chopra,Paid
+2026-04-04,Shampoo (200ml),Personal Care,5,58.3,46.46,Pooja Mehta,Paid
+2026-04-04,Pulses (1kg),Grocery Staples,5,159.1,140.06,Reyansh Malhotra,Paid
+2026-04-04,Biscuits (Pack),Snacks & Food,3,43.85,35.2,Ramesh Singh,Paid
+2026-04-05,Pulses (1kg),Grocery Staples,6,168.37,148.22,Diya Kumar,Paid
+2026-04-05,Soft Drinks (1L),Beverages,3,53.06,39.41,Geeta Agarwal,Partial
+2026-04-05,Pulses (1kg),Grocery Staples,6,158.6,139.62,Riya Reddy,Paid
+2026-04-05,Shampoo (200ml),Personal Care,2,56.93,45.36,Sanjay Mehta,Paid
+2026-04-05,Detergent (1kg),Household,4,59.49,46.35,Pari Singh,Paid
+2026-04-05,Wheat Flour (5kg),Grocery Staples,4,226.88,205.54,Myra Reddy,Paid
+2026-04-05,Soft Drinks (1L),Beverages,5,54.12,40.2,Neha Reddy,Pending
+2026-04-05,Biscuits (Pack),Snacks & Food,6,41.15,33.03,Anika Desai,Paid
+2026-04-06,Coffee (200g),Beverages,4,46.03,35.57,Meera Chauhan,Paid
+2026-04-06,Rice (5kg),Grocery Staples,3,310.27,281.41,Anika Desai,Paid
+2026-04-06,Wheat Flour (5kg),Grocery Staples,6,207.19,187.7,Ananya Nair,Paid
+2026-04-06,Shampoo (200ml),Personal Care,4,59.49,47.4,Pari Singh,Pending
+2026-04-06,Cooking Oil (1L),Grocery Staples,2,330.85,288.04,Ananya Desai,Paid
+2026-04-06,Tea (250g),Beverages,5,122.41,102.37,Vivaan Kumar,Pending
+2026-04-07,Sugar (1kg),Grocery Staples,7,238.67,219.62,Aadhya Menon,Paid
+2026-04-07,Soft Drinks (1L),Beverages,4,56.12,41.69,Saanvi Kapoor,Paid
+2026-04-07,Toothpaste (150g),Personal Care,2,44.65,34.55,Krishna Nair,Pending
+2026-04-07,Tea (250g),Beverages,6,114.87,96.07,Geeta Kumar,Paid
+2026-04-08,Wheat Flour (5kg),Grocery Staples,5,229.16,207.6,Neha Iyer,Paid
+2026-04-08,Milk (1L),Dairy,4,30.8,28.64,Amit Chopra,Pending
+2026-04-08,Tea (250g),Beverages,3,121.87,101.92,Riya Chopra,Paid
+2026-04-09,Shampoo (200ml),Personal Care,3,51.02,40.65,Vikram Reddy,Pending
+2026-04-09,Tea (250g),Beverages,5,123.97,103.68,Pooja Mishra,Paid
+2026-04-09,Sugar (1kg),Grocery Staples,3,263.33,242.31,Sunita Iyer,Paid
+2026-04-10,Tea (250g),Beverages,4,117.78,98.5,Anika Desai,Paid
+2026-04-10,Cooking Oil (1L),Grocery Staples,4,319.23,277.92,Sunita Nair,Paid
+2026-04-10,Household Items (Misc),Household,2,173.24,139.07,Pari Gupta,Paid
+2026-04-10,Coffee (200g),Beverages,7,46.21,35.71,Saanvi Sharma,Partial
+2026-04-10,Biscuits (Pack),Snacks & Food,5,42.28,33.94,Myra Reddy,Paid
+2026-04-10,Biscuits (Pack),Snacks & Food,30,40.12,32.21,Vivaan Singh,Paid
+2026-04-10,Wheat Flour (5kg),Grocery Staples,2,215.34,195.08,Isha Bansal,Partial
+2026-04-10,Sugar (1kg),Grocery Staples,2,264.93,243.78,Mahesh Shah,Paid
+2026-04-10,Rice (5kg),Grocery Staples,1,313.96,284.76,Manoj Chauhan,Paid
+2026-04-10,Cooking Oil (1L),Grocery Staples,4,324.5,282.51,Vikram Gupta,Paid
+2026-04-10,Snacks (Namkeen 200g),Snacks & Food,41,88.45,70.77,Aadhya Menon,Paid
+2026-04-10,Stationery (Assorted),Stationery,26,135.57,85.38,Aadhya Malhotra,Paid
+2026-04-10,Soft Drinks (1L),Beverages,27,55.65,41.34,Saanvi Joshi,Paid
+2026-04-10,Soap (Pack of 4),Personal Care,3,82.55,64.14,Sunita Singh,Paid
+2026-04-10,Cooking Oil (1L),Grocery Staples,6,316.32,275.39,Suresh Singh,Paid
+2026-04-10,Coffee (200g),Beverages,3,46.41,35.86,Reyansh Malhotra,Paid
+2026-04-10,Wheat Flour (5kg),Grocery Staples,2,209.62,189.9,Kabir Desai,Pending
+2026-04-10,Toothpaste (150g),Personal Care,29,45.87,35.49,Aditya Verma,Paid
+2026-04-10,Rice (5kg),Grocery Staples,3,307.73,279.11,Priya Yadav,Paid
+2026-04-10,Snacks (Namkeen 200g),Snacks & Food,1,79.68,63.75,Nisha Chopra,Partial
+2026-04-10,Sugar (1kg),Grocery Staples,19,260.74,239.93,Anika Rao,Paid
+2026-04-11,Milk (1L),Dairy,3,28.0,26.03,Amit Singh,Paid
+2026-04-11,Soap (Pack of 4),Personal Care,3,83.2,64.64,Isha Sharma,Paid
+2026-04-11,Toothpaste (150g),Personal Care,3,43.81,33.9,Pooja Singh,Paid
+2026-04-11,Sugar (1kg),Grocery Staples,7,254.48,234.17,Aarav Agarwal,Paid
+2026-04-11,Stationery (Assorted),Stationery,5,140.49,88.48,Priya Gupta,Paid
+2026-04-11,Wheat Flour (5kg),Grocery Staples,4,227.65,206.23,Anika Desai,Partial
+2026-04-11,Wheat Flour (5kg),Grocery Staples,5,230.46,208.78,Riya Singh,Paid
+2026-04-11,Toothpaste (150g),Personal Care,2,45.7,35.36,Rajesh Malhotra,Paid
+2026-04-12,Sugar (1kg),Grocery Staples,2,257.95,237.36,Aarav Chopra,Paid
+2026-04-12,Coffee (200g),Beverages,4,47.48,36.69,Vihaan Chauhan,Paid
+2026-04-12,Tea (250g),Beverages,4,127.1,106.3,Vikram Reddy,Pending
+2026-04-12,Tea (250g),Beverages,3,123.4,103.2,Aadhya Menon,Paid
+2026-04-12,Detergent (1kg),Household,2,69.04,53.79,Pooja Verma,Paid
+2026-04-13,Household Items (Misc),Household,6,192.38,154.44,Ananya Kapoor,Paid
+2026-04-13,Wheat Flour (5kg),Grocery Staples,4,226.52,205.21,Sanjay Gupta,Partial
+2026-04-13,Biscuits (Pack),Snacks & Food,4,41.51,33.32,Deepak Reddy,Partial
+2026-04-13,Cooking Oil (1L),Grocery Staples,5,326.14,283.94,Sai Shah,Pending
+2026-04-13,Rice (5kg),Grocery Staples,5,332.99,302.02,Deepak Desai,Paid
+2026-04-13,Wheat Flour (5kg),Grocery Staples,4,228.06,206.61,Ananya Rao,Pending
+2026-04-13,Pulses (1kg),Grocery Staples,7,154.65,136.14,Ramesh Agarwal,Paid
+2026-04-14,Snacks (Namkeen 200g),Snacks & Food,5,85.91,68.74,Pooja Mehta,Paid
+2026-04-14,Rice (5kg),Grocery Staples,3,312.37,283.32,Nisha Kapoor,Partial
+2026-04-14,Tea (250g),Beverages,5,118.72,99.29,Riya Singh,Partial
+2026-04-14,Rice (5kg),Grocery Staples,4,323.17,293.11,Neha Chauhan,Paid
+2026-04-14,Shampoo (200ml),Personal Care,5,55.05,43.87,Suresh Agarwal,Paid
+2026-04-14,Rice (5kg),Grocery Staples,2,306.23,277.75,Amit Pillai,Paid
+2026-04-14,Coffee (200g),Beverages,4,44.69,34.53,Anita Malhotra,Pending
+2026-04-14,Sugar (1kg),Grocery Staples,4,243.31,223.89,Suresh Agarwal,Paid
+2026-04-14,Wheat Flour (5kg),Grocery Staples,6,223.2,202.2,Diya Yadav,Paid
+2026-04-15,Rice (5kg),Grocery Staples,1,303.08,274.89,Anika Iyer,Paid
+2026-04-15,Pulses (1kg),Grocery Staples,3,156.72,137.96,Ananya Yadav,Paid
+2026-04-15,Wheat Flour (5kg),Grocery Staples,3,212.86,192.84,Mahesh Shah,Paid
+2026-04-15,Rice (5kg),Grocery Staples,2,329.31,298.68,Sai Mehta,Pending
+2026-04-15,Rice (5kg),Grocery Staples,2,313.95,284.75,Kiran Sharma,Paid
+2026-04-15,Stationery (Assorted),Stationery,3,131.3,82.69,Saanvi Sharma,Paid
+2026-04-15,Soft Drinks (1L),Beverages,6,52.9,39.29,Amit Agarwal,Partial
+2026-04-15,Snacks (Namkeen 200g),Snacks & Food,8,83.67,66.95,Pooja Kumar,Paid
+2026-04-16,Pulses (1kg),Grocery Staples,3,170.38,149.99,Rakesh Nair,Paid
+2026-04-16,Soft Drinks (1L),Beverages,5,53.14,39.47,Saanvi Gupta,Partial
+2026-04-16,Tea (250g),Beverages,5,123.21,103.04,Ananya Nair,Paid
+2026-04-16,Tea (250g),Beverages,1,128.75,107.68,Vivaan Bansal,Paid
+2026-04-16,Biscuits (Pack),Snacks & Food,5,40.4,32.43,Aditya Mishra,Paid
+2026-04-16,Snacks (Namkeen 200g),Snacks & Food,3,79.89,63.92,Vihaan Agarwal,Paid
+2026-04-16,Biscuits (Pack),Snacks & Food,4,33.94,27.24,Reyansh Chauhan,Paid
+2026-04-16,Soap (Pack of 4),Personal Care,8,89.46,69.51,Saanvi Mehta,Paid
+2026-04-16,Soap (Pack of 4),Personal Care,2,86.01,66.83,Priya Nair,Paid
+2026-04-16,Rice (5kg),Grocery Staples,6,312.54,283.47,Aadhya Mishra,Paid
+2026-04-17,Soft Drinks (1L),Beverages,3,54.53,40.5,Geeta Bansal,Partial
+2026-04-17,Pulses (1kg),Grocery Staples,5,163.37,143.82,Reyansh Desai,Paid
+2026-04-17,Detergent (1kg),Household,6,67.58,52.65,Kiran Sharma,Paid
+2026-04-17,Sugar (1kg),Grocery Staples,4,261.9,240.99,Sunita Iyer,Paid
+2026-04-17,Stationery (Assorted),Stationery,6,139.51,87.86,Amit Chopra,Paid
+2026-04-17,Tea (250g),Beverages,5,119.39,99.85,Geeta Reddy,Partial
+2026-04-17,Coffee (200g),Beverages,3,46.37,35.83,Reyansh Mishra,Pending
+2026-04-18,Coffee (200g),Beverages,4,49.43,38.2,Arjun Gupta,Pending
+2026-04-18,Biscuits (Pack),Snacks & Food,7,42.14,33.83,Anika Nair,Paid
+2026-04-18,Soap (Pack of 4),Personal Care,2,75.71,58.82,Ananya Chopra,Paid
+2026-04-18,Milk (1L),Dairy,5,30.28,28.15,Geeta Reddy,Paid
+2026-04-18,Cooking Oil (1L),Grocery Staples,7,352.86,307.2,Deepak Chauhan,Pending
+2026-04-18,Pulses (1kg),Grocery Staples,3,153.89,135.47,Neha Iyer,Partial
+2026-04-18,Stationery (Assorted),Stationery,6,139.66,87.95,Anita Desai,Pending
+2026-04-18,Sugar (1kg),Grocery Staples,3,225.6,207.59,Anita Malhotra,Paid
+2026-04-19,Detergent (1kg),Household,9,73.83,57.52,Nisha Kapoor,Paid
+2026-04-19,Detergent (1kg),Household,5,72.39,56.4,Amit Patel,Paid
+2026-04-19,Shampoo (200ml),Personal Care,4,58.08,46.28,Nisha Kapoor,Partial
+2026-04-19,Pulses (1kg),Grocery Staples,9,169.98,149.64,Krishna Nair,Paid
+2026-04-19,Pulses (1kg),Grocery Staples,3,169.8,149.48,Manoj Reddy,Paid
+2026-04-19,Wheat Flour (5kg),Grocery Staples,4,209.87,190.13,Aditya Desai,Paid
+2026-04-19,Stationery (Assorted),Stationery,6,137.22,86.42,Priya Yadav,Paid
+2026-04-20,Tea (250g),Beverages,1,124.68,104.27,Ishaan Yadav,Paid
+2026-04-20,Soft Drinks (1L),Beverages,4,52.58,39.06,Nisha Kapoor,Pending
+2026-04-20,Sugar (1kg),Grocery Staples,2,266.29,245.03,Diya Yadav,Partial
+2026-04-20,Stationery (Assorted),Stationery,4,138.92,87.49,Priya Nair,Paid
+2026-04-20,Soft Drinks (1L),Beverages,3,52.78,39.2,Kiran Nair,Paid
+2026-04-21,Biscuits (Pack),Snacks & Food,9,43.73,35.1,Riya Patel,Paid
+2026-04-21,Cooking Oil (1L),Grocery Staples,7,341.33,297.16,Sai Mehta,Paid
+2026-04-21,Milk (1L),Dairy,10,27.69,25.75,Vihaan Rao,Paid
+2026-04-21,Shampoo (200ml),Personal Care,5,56.66,45.15,Sanjay Gupta,Paid
+2026-04-21,Biscuits (Pack),Snacks & Food,2,43.31,34.77,Reyansh Patel,Paid
+2026-04-21,Pulses (1kg),Grocery Staples,5,171.46,150.94,Aditya Mishra,Pending
+2026-04-21,Shampoo (200ml),Personal Care,3,59.04,47.04,Deepak Desai,Paid
+2026-04-22,Sugar (1kg),Grocery Staples,2,262.31,241.37,Anika Rao,Paid
+2026-04-22,Pulses (1kg),Grocery Staples,2,170.61,150.19,Vihaan Chopra,Paid
+2026-04-22,Household Items (Misc),Household,2,206.83,166.04,Sunita Singh,Paid
+2026-04-22,Toothpaste (150g),Personal Care,3,44.49,34.43,Geeta Desai,Paid
+2026-04-22,Milk (1L),Dairy,1,29.57,27.49,Geeta Chopra,Paid
+2026-04-22,Rice (5kg),Grocery Staples,4,327.38,296.93,Geeta Desai,Paid
+2026-04-22,Shampoo (200ml),Personal Care,1,54.57,43.48,Mahesh Shah,Partial
+2026-04-22,Milk (1L),Dairy,5,27.52,25.59,Rohan Agarwal,Paid
+2026-04-23,Coffee (200g),Beverages,4,44.87,34.67,Kiran Mehta,Paid
+2026-04-23,Pulses (1kg),Grocery Staples,6,160.71,141.48,Vikram Reddy,Paid
+2026-04-23,Biscuits (Pack),Snacks & Food,5,44.01,35.33,Sanjay Gupta,Partial
+2026-04-23,Coffee (200g),Beverages,4,37.73,29.15,Rajesh Joshi,Paid
+2026-04-23,Snacks (Namkeen 200g),Snacks & Food,6,84.77,67.83,Pari Iyer,Paid
+2026-04-23,Stationery (Assorted),Stationery,2,128.25,80.77,Vihaan Rao,Paid
+2026-04-23,Wheat Flour (5kg),Grocery Staples,4,218.41,197.86,Saanvi Mehta,Paid
+2026-04-23,Tea (250g),Beverages,1,119.35,99.81,Arjun Gupta,Partial
+2026-04-23,Household Items (Misc),Household,4,184.51,148.12,Ananya Chopra,Paid
+2026-04-23,Stationery (Assorted),Stationery,2,127.15,80.08,Deepak Reddy,Paid
+2026-04-23,Sugar (1kg),Grocery Staples,7,261.77,240.87,Sanjay Menon,Paid
+2026-04-23,Coffee (200g),Beverages,6,45.44,35.11,Kiran Nair,Paid
+2026-04-23,Soft Drinks (1L),Beverages,2,54.01,40.12,Suresh Reddy,Paid
+2026-04-23,Coffee (200g),Beverages,3,48.86,37.76,Suresh Singh,Paid
+2026-04-24,Soap (Pack of 4),Personal Care,3,69.83,54.25,Krishna Shah,Pending
+2026-04-24,Shampoo (200ml),Personal Care,5,55.78,44.45,Neha Iyer,Paid
+2026-04-24,Wheat Flour (5kg),Grocery Staples,5,217.61,197.14,Ishaan Menon,Pending
+2026-04-24,Cooking Oil (1L),Grocery Staples,4,343.53,299.08,Kavya Agarwal,Paid
+2026-04-24,Pulses (1kg),Grocery Staples,5,167.21,147.2,Vikram Reddy,Paid
+2026-04-24,Shampoo (200ml),Personal Care,4,54.45,43.39,Diya Kapoor,Paid
+2026-04-24,Sugar (1kg),Grocery Staples,2,261.5,240.63,Amit Agarwal,Paid
+2026-04-24,Milk (1L),Dairy,1,23.42,21.78,Anita Desai,Pending
+2026-04-25,Cooking Oil (1L),Grocery Staples,4,348.27,303.2,Aditya Verma,Pending
+2026-04-25,Pulses (1kg),Grocery Staples,4,165.98,146.12,Ramesh Shah,Paid
+2026-04-25,Milk (1L),Dairy,3,29.7,27.62,Nisha Yadav,Partial
+2026-04-25,Milk (1L),Dairy,5,30.92,28.75,Pooja Kumar,Paid
+2026-04-25,Pulses (1kg),Grocery Staples,7,159.33,140.26,Sunita Kumar,Paid
+2026-04-25,Wheat Flour (5kg),Grocery Staples,11,222.48,201.55,Anita Malhotra,Paid
+2026-04-25,Rice (5kg),Grocery Staples,2,250.3,227.02,Kavya Chauhan,Pending
+2026-04-25,Snacks (Namkeen 200g),Snacks & Food,2,77.67,62.15,Rohan Sharma,Partial
+2026-04-25,Stationery (Assorted),Stationery,4,137.64,86.68,Aditya Desai,Partial
+2026-04-26,Wheat Flour (5kg),Grocery Staples,5,214.39,194.22,Mahesh Chopra,Paid
+2026-04-26,Snacks (Namkeen 200g),Snacks & Food,6,83.97,67.19,Neha Chopra,Paid
+2026-04-26,Soft Drinks (1L),Beverages,7,56.2,41.75,Manoj Verma,Partial
+2026-04-26,Rice (5kg),Grocery Staples,3,308.75,280.03,Vihaan Shah,Paid
+2026-04-26,Soap (Pack of 4),Personal Care,6,86.69,67.35,Vihaan Rao,Paid
+2026-04-26,Shampoo (200ml),Personal Care,1,56.15,44.74,Suresh Singh,Pending
+2026-04-26,Detergent (1kg),Household,7,67.81,52.83,Saanvi Joshi,Paid
+2026-04-27,Wheat Flour (5kg),Grocery Staples,4,233.33,211.38,Vihaan Agarwal,Pending
+2026-04-27,Soft Drinks (1L),Beverages,2,51.44,38.21,Anika Rao,Paid
+2026-04-27,Coffee (200g),Beverages,3,44.95,34.73,Kavya Kapoor,Paid
+2026-04-27,Shampoo (200ml),Personal Care,7,53.85,42.91,Priya Gupta,Pending
+2026-04-27,Household Items (Misc),Household,5,205.95,165.33,Pari Menon,Pending
+2026-04-27,Coffee (200g),Beverages,3,46.9,36.24,Reyansh Desai,Paid
+2026-04-27,Pulses (1kg),Grocery Staples,5,160.17,141.0,Geeta Chopra,Paid
+2026-04-27,Rice (5kg),Grocery Staples,1,316.47,287.04,Krishna Singh,Pending
+2026-04-27,Sugar (1kg),Grocery Staples,4,260.14,239.37,Rajesh Menon,Partial
+2026-04-28,Shampoo (200ml),Personal Care,8,56.4,44.94,Pari Gupta,Partial
+2026-04-28,Milk (1L),Dairy,7,28.19,26.21,Isha Sharma,Paid
+2026-04-28,Tea (250g),Beverages,2,122.17,102.17,Rohan Nair,Paid
+2026-04-28,Soft Drinks (1L),Beverages,4,52.6,39.07,Neha Iyer,Pending
+2026-04-28,Wheat Flour (5kg),Grocery Staples,2,227.33,205.94,Aditya Mishra,Paid
+2026-04-28,Biscuits (Pack),Snacks & Food,8,43.3,34.76,Pooja Mehta,Pending
+2026-04-29,Soap (Pack of 4),Personal Care,4,85.39,66.34,Sai Mehta,Paid
+2026-04-29,Milk (1L),Dairy,1,28.45,26.45,Neha Singh,Paid
+2026-04-29,Coffee (200g),Beverages,3,48.1,37.17,Reyansh Rao,Paid
+2026-04-29,Milk (1L),Dairy,3,29.2,27.15,Pari Menon,Pending
+2026-04-29,Coffee (200g),Beverages,4,47.02,36.33,Ananya Rao,Paid
+2026-04-29,Rice (5kg),Grocery Staples,3,298.84,271.05,Riya Pillai,Paid
+2026-04-30,Soap (Pack of 4),Personal Care,4,85.32,66.29,Sunita Nair,Paid
+2026-04-30,Soap (Pack of 4),Personal Care,2,85.66,66.55,Geeta Mehta,Paid
+2026-04-30,Rice (5kg),Grocery Staples,8,316.89,287.42,Myra Reddy,Pending
+2026-04-30,Rice (5kg),Grocery Staples,4,325.3,295.05,Pooja Singh,Pending
+2026-04-30,Household Items (Misc),Household,4,195.14,156.65,Ramesh Agarwal,Paid
+2026-05-01,Wheat Flour (5kg),Grocery Staples,3,216.94,196.53,Pari Agarwal,Paid
+2026-05-01,Snacks (Namkeen 200g),Snacks & Food,3,82.02,65.63,Anika Rao,Pending
+2026-05-01,Sugar (1kg),Grocery Staples,4,263.03,242.03,Anita Rao,Paid
+2026-05-01,Snacks (Namkeen 200g),Snacks & Food,4,84.16,67.34,Diya Chauhan,Paid
+2026-05-02,Biscuits (Pack),Snacks & Food,4,43.81,35.17,Kavya Agarwal,Paid
+2026-05-02,Toothpaste (150g),Personal Care,5,44.87,34.72,Aadhya Mishra,Paid
+2026-05-02,Household Items (Misc),Household,2,191.04,153.36,Vikram Reddy,Partial
+2026-05-02,Soft Drinks (1L),Beverages,8,56.12,41.69,Aadhya Desai,Paid
+2026-05-02,Biscuits (Pack),Snacks & Food,1,43.69,35.07,Reyansh Patel,Paid
+2026-05-03,Household Items (Misc),Household,4,198.03,158.97,Rajesh Iyer,Pending
+2026-05-03,Soft Drinks (1L),Beverages,4,52.46,38.97,Anika Desai,Paid
+2026-05-03,Toothpaste (150g),Personal Care,4,46.8,36.21,Riya Desai,Pending
+2026-05-03,Milk (1L),Dairy,5,30.17,28.05,Ananya Joshi,Paid
+2026-05-03,Household Items (Misc),Household,3,195.53,156.96,Pooja Mishra,Paid
+2026-05-03,Tea (250g),Beverages,3,126.04,105.41,Aadhya Mishra,Paid
+2026-05-03,Milk (1L),Dairy,12,27.84,25.89,Riya Pillai,Partial
+2026-05-03,Soft Drinks (1L),Beverages,4,52.5,39.0,Amit Patel,Paid
+2026-05-03,Rice (5kg),Grocery Staples,7,329.98,299.29,Aadhya Malhotra,Paid
+2026-05-03,Tea (250g),Beverages,4,125.46,104.92,Sanjay Gupta,Paid
+2026-05-03,Pulses (1kg),Grocery Staples,7,165.9,146.04,Deepak Reddy,Paid
+2026-05-03,Shampoo (200ml),Personal Care,4,53.15,42.35,Diya Kumar,Pending
+2026-05-04,Wheat Flour (5kg),Grocery Staples,4,231.49,209.71,Rakesh Iyer,Paid
+2026-05-04,Biscuits (Pack),Snacks & Food,4,43.43,34.86,Aadhya Malhotra,Pending
+2026-05-04,Soft Drinks (1L),Beverages,2,55.02,40.87,Vivaan Kumar,Paid
+2026-05-04,Soft Drinks (1L),Beverages,2,49.13,36.49,Meera Chauhan,Partial
+2026-05-04,Milk (1L),Dairy,1,28.61,26.6,Ananya Rao,Pending
+2026-05-05,Shampoo (200ml),Personal Care,2,55.46,44.19,Kabir Bansal,Paid
+2026-05-05,Snacks (Namkeen 200g),Snacks & Food,3,83.46,66.78,Vihaan Gupta,Paid
+2026-05-05,Biscuits (Pack),Snacks & Food,6,40.34,32.38,Ananya Rao,Paid
+2026-05-05,Cooking Oil (1L),Grocery Staples,4,318.24,277.06,Kavya Kapoor,Paid
+2026-05-05,Biscuits (Pack),Snacks & Food,5,39.71,31.88,Priya Yadav,Paid
+2026-05-05,Shampoo (200ml),Personal Care,5,58.07,46.27,Diya Mishra,Paid
+2026-05-05,Cooking Oil (1L),Grocery Staples,4,341.46,297.28,Mahesh Shah,Paid
+2026-05-05,Shampoo (200ml),Personal Care,3,57.41,45.75,Pari Iyer,Paid
+2026-05-05,Shampoo (200ml),Personal Care,28,54.91,43.75,Sai Kapoor,Paid
+2026-05-05,Shampoo (200ml),Personal Care,10,54.02,43.04,Geeta Chopra,Paid
+2026-05-05,Cooking Oil (1L),Grocery Staples,12,327.73,285.32,Amit Singh,Paid
+2026-05-05,Rice (5kg),Grocery Staples,3,300.27,272.34,Aadhya Mishra,Paid
+2026-05-05,Toothpaste (150g),Personal Care,29,47.23,36.55,Ananya Chopra,Paid
+2026-05-05,Toothpaste (150g),Personal Care,3,44.73,34.61,Pooja Shah,Paid
+2026-05-05,Sugar (1kg),Grocery Staples,2,240.55,221.35,Myra Reddy,Paid
+2026-05-05,Sugar (1kg),Grocery Staples,6,258.61,237.97,Sanjay Singh,Paid
+2026-05-05,Shampoo (200ml),Personal Care,3,53.39,42.54,Reyansh Menon,Paid
+2026-05-05,Milk (1L),Dairy,3,28.62,26.61,Krishna Yadav,Paid
+2026-05-05,Biscuits (Pack),Snacks & Food,4,35.31,28.34,Diya Gupta,Paid
+2026-05-05,Cooking Oil (1L),Grocery Staples,18,336.25,292.74,Kabir Bansal,Paid
+2026-05-05,Wheat Flour (5kg),Grocery Staples,6,182.18,165.04,Ananya Yadav,Pending
+2026-05-05,Toothpaste (150g),Personal Care,3,45.61,35.29,Ananya Kapoor,Paid
+2026-05-06,Pulses (1kg),Grocery Staples,3,171.02,150.55,Mahesh Chopra,Paid
+2026-05-06,Biscuits (Pack),Snacks & Food,4,39.84,31.98,Anika Kumar,Pending
+2026-05-06,Pulses (1kg),Grocery Staples,3,172.24,151.63,Sai Shah,Paid
+2026-05-06,Soft Drinks (1L),Beverages,3,57.2,42.49,Reyansh Mishra,Paid
+2026-05-06,Toothpaste (150g),Personal Care,4,46.59,36.05,Geeta Reddy,Paid
+2026-05-07,Soft Drinks (1L),Beverages,2,53.92,40.05,Nisha Patel,Pending
+2026-05-07,Snacks (Namkeen 200g),Snacks & Food,3,88.82,71.07,Vihaan Kapoor,Paid
+2026-05-07,Milk (1L),Dairy,6,29.68,27.6,Vihaan Shah,Partial
+2026-05-08,Milk (1L),Dairy,5,30.25,28.13,Ananya Singh,Paid
+2026-05-08,Detergent (1kg),Household,1,66.93,52.14,Anita Desai,Paid
+2026-05-08,Sugar (1kg),Grocery Staples,6,250.38,230.39,Ananya Mehta,Paid
+2026-05-08,Wheat Flour (5kg),Grocery Staples,2,212.73,192.72,Arjun Reddy,Paid
+2026-05-08,Biscuits (Pack),Snacks & Food,2,40.98,32.9,Sai Chauhan,Pending
+2026-05-09,Stationery (Assorted),Stationery,4,127.96,80.59,Kabir Bansal,Paid
+2026-05-09,Stationery (Assorted),Stationery,4,131.12,82.58,Riya Agarwal,Paid
+2026-05-09,Wheat Flour (5kg),Grocery Staples,4,223.54,202.51,Suresh Reddy,Paid
+2026-05-09,Pulses (1kg),Grocery Staples,4,172.1,151.5,Aadhya Malhotra,Paid
+2026-05-09,Rice (5kg),Grocery Staples,3,318.65,289.01,Ramesh Agarwal,Pending
+2026-05-09,Sugar (1kg),Grocery Staples,7,254.99,234.63,Diya Mishra,Paid
+2026-05-09,Household Items (Misc),Household,3,174.16,139.81,Rakesh Joshi,Paid
+2026-05-09,Detergent (1kg),Household,2,72.55,56.52,Saanvi Mishra,Paid
+2026-05-09,Milk (1L),Dairy,4,28.48,26.48,Vihaan Nair,Paid
+2026-05-10,Pulses (1kg),Grocery Staples,2,156.11,137.43,Pari Menon,Paid
+2026-05-10,Soft Drinks (1L),Beverages,4,44.68,33.19,Anika Iyer,Paid
+2026-05-10,Rice (5kg),Grocery Staples,3,317.44,287.92,Saanvi Sharma,Paid
+2026-05-10,Cooking Oil (1L),Grocery Staples,1,331.75,288.82,Saanvi Mishra,Paid
+2026-05-10,Milk (1L),Dairy,4,28.23,26.25,Amit Agarwal,Paid
+2026-05-10,Rice (5kg),Grocery Staples,5,317.14,287.64,Anika Shah,Pending
+2026-05-11,Coffee (200g),Beverages,4,41.29,31.91,Anita Chauhan,Paid
+2026-05-11,Biscuits (Pack),Snacks & Food,2,43.01,34.53,Rajesh Menon,Paid
+2026-05-11,Toothpaste (150g),Personal Care,6,46.22,35.77,Reyansh Desai,Paid
+2026-05-11,Stationery (Assorted),Stationery,3,129.03,81.26,Vivaan Singh,Paid
+2026-05-11,Cooking Oil (1L),Grocery Staples,4,309.63,269.56,Riya Reddy,Pending
+2026-05-11,Wheat Flour (5kg),Grocery Staples,4,214.49,194.31,Ramesh Singh,Paid
+2026-05-12,Milk (1L),Dairy,4,30.8,28.64,Anita Kumar,Partial
+2026-05-12,Pulses (1kg),Grocery Staples,5,153.44,135.08,Mahesh Kapoor,Pending
+2026-05-12,Soft Drinks (1L),Beverages,1,55.75,41.41,Pooja Singh,Pending
+2026-05-12,Shampoo (200ml),Personal Care,6,59.39,47.32,Mahesh Shah,Paid
+2026-05-12,Detergent (1kg),Household,4,73.21,57.04,Vikram Reddy,Paid
+2026-05-12,Shampoo (200ml),Personal Care,4,57.11,45.51,Ananya Nair,Paid
+2026-05-13,Soap (Pack of 4),Personal Care,5,85.27,66.25,Rajesh Sharma,Paid
+2026-05-13,Household Items (Misc),Household,2,195.51,156.95,Ishaan Gupta,Paid
+2026-05-13,Coffee (200g),Beverages,4,48.6,37.55,Sai Kapoor,Paid
+2026-05-13,Soft Drinks (1L),Beverages,1,52.75,39.18,Geeta Kumar,Paid
+2026-05-13,Coffee (200g),Beverages,5,48.25,37.28,Anita Malhotra,Paid
+2026-05-13,Soap (Pack of 4),Personal Care,8,82.46,64.07,Ishaan Menon,Paid
+2026-05-14,Soap (Pack of 4),Personal Care,5,90.53,70.34,Vihaan Nair,Pending
+2026-05-14,Soap (Pack of 4),Personal Care,4,83.58,64.94,Pari Desai,Paid
+2026-05-14,Household Items (Misc),Household,4,206.7,165.93,Vihaan Shah,Partial
+2026-05-14,Tea (250g),Beverages,6,118.92,99.45,Anika Nair,Partial
+2026-05-14,Shampoo (200ml),Personal Care,7,53.59,42.7,Sanjay Menon,Paid
+2026-05-14,Rice (5kg),Grocery Staples,3,311.32,282.37,Krishna Nair,Partial
+2026-05-14,Snacks (Namkeen 200g),Snacks & Food,3,88.51,70.82,Sunita Nair,Paid
+2026-05-14,Pulses (1kg),Grocery Staples,4,169.56,149.27,Ananya Chopra,Paid
+2026-05-15,Soft Drinks (1L),Beverages,4,52.24,38.8,Ananya Sharma,Paid
+2026-05-15,Cooking Oil (1L),Grocery Staples,6,330.55,287.78,Mahesh Chopra,Paid
+2026-05-15,Cooking Oil (1L),Grocery Staples,3,312.56,272.11,Riya Singh,Pending
+2026-05-15,Detergent (1kg),Household,4,72.25,56.29,Priya Gupta,Paid
+2026-05-15,Rice (5kg),Grocery Staples,3,330.49,299.75,Pari Yadav,Paid
+2026-05-15,Sugar (1kg),Grocery Staples,2,259.49,238.78,Riya Singh,Paid
+2026-05-15,Shampoo (200ml),Personal Care,4,56.84,45.29,Geeta Desai,Paid
+2026-05-16,Rice (5kg),Grocery Staples,6,319.68,289.95,Nisha Patel,Paid
+2026-05-16,Stationery (Assorted),Stationery,3,125.67,79.14,Aarav Agarwal,Paid
+2026-05-16,Soap (Pack of 4),Personal Care,4,88.5,68.76,Ishaan Yadav,Paid
+2026-05-16,Biscuits (Pack),Snacks & Food,5,44.01,35.33,Rakesh Nair,Paid
+2026-05-16,Wheat Flour (5kg),Grocery Staples,4,232.43,210.57,Aadhya Desai,Paid
+2026-05-16,Sugar (1kg),Grocery Staples,1,254.17,233.88,Rakesh Joshi,Paid
+2026-05-16,Soap (Pack of 4),Personal Care,12,92.89,72.17,Suresh Singh,Paid
+2026-05-16,Household Items (Misc),Household,2,189.86,152.41,Anika Desai,Partial
+2026-05-16,Soft Drinks (1L),Beverages,7,52.59,39.06,Riya Pillai,Partial
+2026-05-16,Soap (Pack of 4),Personal Care,6,86.87,67.49,Vihaan Chauhan,Paid
+2026-05-17,Rice (5kg),Grocery Staples,4,312.61,283.54,Kiran Kapoor,Paid
+2026-05-17,Rice (5kg),Grocery Staples,6,304.25,275.95,Ananya Joshi,Paid
+2026-05-17,Pulses (1kg),Grocery Staples,2,158.32,139.37,Mahesh Gupta,Paid
+2026-05-17,Tea (250g),Beverages,5,115.54,96.63,Geeta Reddy,Paid
+2026-05-17,Sugar (1kg),Grocery Staples,7,242.78,223.4,Aadhya Malhotra,Paid
+2026-05-17,Stationery (Assorted),Stationery,3,139.99,88.16,Isha Joshi,Paid
+2026-05-18,Household Items (Misc),Household,5,192.33,154.4,Arjun Gupta,Paid
+2026-05-18,Tea (250g),Beverages,3,117.27,98.07,Vihaan Gupta,Paid
+2026-05-18,Sugar (1kg),Grocery Staples,2,241.54,222.26,Reyansh Desai,Paid
+2026-05-18,Detergent (1kg),Household,4,68.59,53.44,Reyansh Rao,Paid
+2026-05-18,Cooking Oil (1L),Grocery Staples,6,318.87,277.61,Rajesh Malhotra,Paid
+2026-05-18,Milk (1L),Dairy,7,30.12,28.01,Riya Nair,Paid
+2026-05-19,Stationery (Assorted),Stationery,4,137.61,86.66,Rakesh Nair,Paid
+2026-05-19,Soft Drinks (1L),Beverages,6,53.36,39.64,Amit Mehta,Paid
+2026-05-19,Soft Drinks (1L),Beverages,6,46.64,34.64,Sanjay Singh,Paid
+2026-05-19,Detergent (1kg),Household,5,70.11,54.62,Ramesh Shah,Pending
+2026-05-19,Cooking Oil (1L),Grocery Staples,3,332.56,289.53,Krishna Malhotra,Partial
+2026-05-19,Soft Drinks (1L),Beverages,1,57.11,42.42,Geeta Bansal,Paid
+2026-05-20,Soap (Pack of 4),Personal Care,2,87.26,67.8,Krishna Nair,Paid
+2026-05-20,Detergent (1kg),Household,3,73.28,57.09,Nisha Kapoor,Partial
+2026-05-20,Pulses (1kg),Grocery Staples,6,166.44,146.52,Anita Mishra,Paid
+2026-05-20,Cooking Oil (1L),Grocery Staples,2,353.13,307.44,Rakesh Iyer,Pending
+2026-05-20,Pulses (1kg),Grocery Staples,4,162.64,143.18,Vihaan Chopra,Paid
+2026-05-21,Milk (1L),Dairy,4,28.3,26.31,Amit Chopra,Pending
+2026-05-21,Shampoo (200ml),Personal Care,7,56.5,45.02,Vihaan Bansal,Paid
+2026-05-21,Biscuits (Pack),Snacks & Food,5,41.29,33.14,Anita Malhotra,Paid
+2026-05-21,Biscuits (Pack),Snacks & Food,2,42.4,34.04,Neha Iyer,Partial
+2026-05-21,Toothpaste (150g),Personal Care,4,46.58,36.04,Reyansh Desai,Paid
+2026-05-22,Rice (5kg),Grocery Staples,3,312.75,283.66,Sai Shah,Paid
+2026-05-22,Milk (1L),Dairy,5,30.01,27.9,Vihaan Bansal,Paid
+2026-05-22,Household Items (Misc),Household,1,195.25,156.74,Anita Malhotra,Paid
+2026-05-23,Tea (250g),Beverages,3,128.94,107.83,Manoj Verma,Paid
+2026-05-23,Sugar (1kg),Grocery Staples,6,249.49,229.57,Rohan Kapoor,Paid
+2026-05-23,Biscuits (Pack),Snacks & Food,6,41.95,33.67,Rakesh Iyer,Paid
+2026-05-23,Tea (250g),Beverages,5,125.5,104.96,Diya Kumar,Paid
+2026-05-23,Snacks (Namkeen 200g),Snacks & Food,6,83.82,67.07,Riya Chopra,Paid
+2026-05-23,Wheat Flour (5kg),Grocery Staples,4,187.41,169.78,Krishna Malhotra,Paid
+2026-05-23,Milk (1L),Dairy,5,29.22,27.17,Reyansh Chopra,Paid
+2026-05-23,Coffee (200g),Beverages,4,44.44,34.34,Geeta Reddy,Paid
+2026-05-23,Soap (Pack of 4),Personal Care,5,90.76,70.52,Geeta Mehta,Paid
+2026-05-23,Pulses (1kg),Grocery Staples,4,168.31,148.17,Anika Rao,Paid
+2026-05-24,Rice (5kg),Grocery Staples,2,317.15,287.65,Pari Pillai,Paid
+2026-05-24,Toothpaste (150g),Personal Care,3,47.89,37.06,Rakesh Iyer,Paid
+2026-05-24,Toothpaste (150g),Personal Care,3,44.07,34.1,Neha Chopra,Paid
+2026-05-24,Pulses (1kg),Grocery Staples,7,168.41,148.25,Isha Bansal,Paid
+2026-05-24,Coffee (200g),Beverages,2,46.72,36.1,Riya Singh,Paid
+2026-05-24,Biscuits (Pack),Snacks & Food,3,40.0,32.11,Saanvi Patel,Pending
+2026-05-24,Tea (250g),Beverages,6,115.94,96.96,Isha Joshi,Paid
+2026-05-24,Sugar (1kg),Grocery Staples,5,252.71,232.54,Reyansh Chopra,Paid
+2026-05-24,Sugar (1kg),Grocery Staples,2,238.6,219.55,Pooja Joshi,Paid
+2026-05-24,Stationery (Assorted),Stationery,3,135.98,85.64,Anika Iyer,Paid
+2026-05-24,Soap (Pack of 4),Personal Care,2,83.99,65.26,Pooja Kumar,Paid
+2026-05-24,Coffee (200g),Beverages,2,44.08,34.06,Rajesh Iyer,Partial
+2026-05-24,Rice (5kg),Grocery Staples,6,323.8,293.68,Pari Desai,Paid
+2026-05-24,Tea (250g),Beverages,4,119.17,99.66,Reyansh Patel,Paid
+2026-05-24,Snacks (Namkeen 200g),Snacks & Food,2,80.5,64.41,Ananya Mehta,Pending
+2026-05-24,Tea (250g),Beverages,8,119.36,99.82,Rakesh Bansal,Paid
+2026-05-24,Snacks (Namkeen 200g),Snacks & Food,3,79.47,63.59,Kiran Kumar,Paid
+2026-05-25,Cooking Oil (1L),Grocery Staples,4,337.93,294.2,Reyansh Chauhan,Paid
+2026-05-25,Soft Drinks (1L),Beverages,6,55.73,41.4,Sunita Singh,Pending
+2026-05-26,Wheat Flour (5kg),Grocery Staples,3,233.07,211.14,Isha Sharma,Paid
+2026-05-26,Soft Drinks (1L),Beverages,3,54.8,40.71,Pooja Mishra,Paid
+2026-05-26,Milk (1L),Dairy,5,30.38,28.25,Riya Chopra,Paid
+2026-05-26,Toothpaste (150g),Personal Care,4,47.71,36.92,Nisha Kapoor,Paid
+2026-05-26,Cooking Oil (1L),Grocery Staples,2,350.38,305.04,Sai Mehta,Partial
+2026-05-26,Tea (250g),Beverages,4,115.51,96.6,Pari Pillai,Paid
+2026-05-26,Snacks (Namkeen 200g),Snacks & Food,4,84.88,67.92,Aditya Desai,Paid
+2026-05-27,Toothpaste (150g),Personal Care,4,44.88,34.73,Mahesh Kapoor,Paid
+2026-05-27,Snacks (Namkeen 200g),Snacks & Food,10,84.42,67.55,Saanvi Mishra,Paid
+2026-05-27,Milk (1L),Dairy,3,29.79,27.7,Pari Menon,Paid
+2026-05-27,Biscuits (Pack),Snacks & Food,6,41.72,33.49,Suresh Gupta,Partial
+2026-05-27,Stationery (Assorted),Stationery,6,127.17,80.09,Rohan Gupta,Paid
+2026-05-27,Milk (1L),Dairy,2,29.89,27.79,Vihaan Chopra,Pending
+2026-05-28,Soft Drinks (1L),Beverages,1,55.02,40.87,Amit Agarwal,Paid
+2026-05-29,Soft Drinks (1L),Beverages,3,54.3,40.33,Ananya Yadav,Paid
+2026-05-29,Rice (5kg),Grocery Staples,8,321.31,291.43,Rohan Nair,Partial
+2026-05-29,Snacks (Namkeen 200g),Snacks & Food,3,82.47,65.99,Geeta Kumar,Paid
+2026-05-29,Rice (5kg),Grocery Staples,3,325.22,294.97,Kavya Chauhan,Pending
+2026-05-29,Household Items (Misc),Household,4,195.8,157.18,Rajesh Iyer,Paid
+2026-05-29,Snacks (Namkeen 200g),Snacks & Food,2,87.65,70.13,Aditya Verma,Paid
+2026-05-29,Coffee (200g),Beverages,2,48.2,37.25,Reyansh Patel,Paid
+2026-05-29,Sugar (1kg),Grocery Staples,4,234.7,215.96,Sai Mehta,Pending
+2026-05-29,Coffee (200g),Beverages,2,46.05,35.58,Sunita Nair,Paid
+2026-05-30,Biscuits (Pack),Snacks & Food,3,35.23,28.28,Vihaan Gupta,Paid
+2026-05-30,Milk (1L),Dairy,3,27.82,25.87,Vivaan Patel,Paid
+2026-05-30,Shampoo (200ml),Personal Care,4,58.35,46.49,Rakesh Bansal,Paid
+2026-05-30,Household Items (Misc),Household,6,190.68,153.07,Geeta Mehta,Pending
+2026-05-30,Shampoo (200ml),Personal Care,2,55.9,44.54,Ishaan Menon,Paid
+2026-05-30,Cooking Oil (1L),Grocery Staples,6,343.2,298.79,Krishna Yadav,Pending
+2026-05-31,Household Items (Misc),Household,7,198.26,159.16,Mahesh Kapoor,Pending
+2026-05-31,Detergent (1kg),Household,3,74.76,58.24,Vihaan Agarwal,Pending
+2026-05-31,Cooking Oil (1L),Grocery Staples,5,352.28,306.7,Geeta Mehta,Paid
+2026-05-31,Rice (5kg),Grocery Staples,5,316.72,287.26,Manoj Reddy,Paid
+2026-05-31,Milk (1L),Dairy,2,30.85,28.68,Pooja Iyer,Paid
+2026-05-31,Biscuits (Pack),Snacks & Food,5,41.66,33.44,Saanvi Gupta,Paid
+2026-05-31,Pulses (1kg),Grocery Staples,5,153.81,135.4,Sunita Nair,Paid
+2026-05-31,Milk (1L),Dairy,5,29.3,27.24,Aadhya Mishra,Partial
+2026-06-01,Snacks (Namkeen 200g),Snacks & Food,2,71.45,57.17,Anita Mishra,Partial
+2026-06-01,Pulses (1kg),Grocery Staples,2,164.83,145.1,Saanvi Mishra,Paid
+2026-06-01,Tea (250g),Beverages,2,125.36,104.84,Neha Kapoor,Paid
+2026-06-01,Coffee (200g),Beverages,1,48.31,37.33,Aarav Chopra,Partial
+2026-06-01,Wheat Flour (5kg),Grocery Staples,1,229.92,208.29,Saanvi Gupta,Paid
+2026-06-01,Pulses (1kg),Grocery Staples,5,167.0,147.01,Reyansh Chopra,Partial
+2026-06-02,Cooking Oil (1L),Grocery Staples,1,355.47,309.47,Vihaan Chauhan,Paid
+2026-06-02,Coffee (200g),Beverages,5,46.92,36.26,Amit Agarwal,Partial
+2026-06-02,Milk (1L),Dairy,4,28.83,26.81,Aadhya Desai,Partial
+2026-06-02,Shampoo (200ml),Personal Care,6,53.64,42.74,Rohan Kapoor,Pending
+2026-06-02,Stationery (Assorted),Stationery,2,126.27,79.52,Riya Chopra,Paid
+2026-06-02,Biscuits (Pack),Snacks & Food,3,41.86,33.6,Ramesh Shah,Paid
+2026-06-02,Rice (5kg),Grocery Staples,5,332.84,301.88,Sai Chauhan,Partial
+2026-06-03,Milk (1L),Dairy,5,27.88,25.92,Ramesh Singh,Paid
+2026-06-03,Soft Drinks (1L),Beverages,5,51.76,38.45,Pari Agarwal,Pending
+2026-06-03,Wheat Flour (5kg),Grocery Staples,9,223.69,202.65,Reyansh Mishra,Paid
+2026-06-03,Soap (Pack of 4),Personal Care,5,83.64,64.98,Vihaan Nair,Paid
+2026-06-03,Tea (250g),Beverages,3,119.6,100.02,Suresh Singh,Paid
+2026-06-04,Cooking Oil (1L),Grocery Staples,3,341.36,297.19,Rohan Agarwal,Pending
+2026-06-04,Biscuits (Pack),Snacks & Food,4,40.45,32.47,Arjun Reddy,Paid
+2026-06-04,Household Items (Misc),Household,7,205.44,164.92,Mahesh Kapoor,Paid
+2026-06-04,Tea (250g),Beverages,4,126.36,105.68,Rakesh Joshi,Paid
+2026-06-04,Pulses (1kg),Grocery Staples,7,161.31,142.0,Ramesh Mehta,Paid
+2026-06-04,Shampoo (200ml),Personal Care,1,56.49,45.01,Rakesh Bansal,Paid
+2026-06-05,Tea (250g),Beverages,6,126.23,105.57,Sai Malhotra,Paid
+2026-06-05,Tea (250g),Beverages,2,124.23,103.9,Amit Singh,Paid
+2026-06-05,Biscuits (Pack),Snacks & Food,3,39.24,31.5,Vikram Singh,Paid
+2026-06-05,Coffee (200g),Beverages,5,47.51,36.71,Anita Mishra,Partial
+2026-06-05,Stationery (Assorted),Stationery,4,125.23,78.87,Vihaan Nair,Paid
+2026-06-06,Coffee (200g),Beverages,6,37.76,29.18,Manoj Verma,Pending
+2026-06-06,Milk (1L),Dairy,6,30.0,27.89,Isha Agarwal,Paid
+2026-06-06,Stationery (Assorted),Stationery,3,125.45,79.01,Vivaan Gupta,Pending
+2026-06-06,Soft Drinks (1L),Beverages,3,51.73,38.42,Arjun Reddy,Pending
+2026-06-06,Rice (5kg),Grocery Staples,4,327.75,297.27,Ramesh Mehta,Paid
+2026-06-06,Biscuits (Pack),Snacks & Food,3,39.23,31.49,Pari Gupta,Paid
+2026-06-07,Sugar (1kg),Grocery Staples,1,241.68,222.39,Kavya Chauhan,Paid
+2026-06-07,Snacks (Namkeen 200g),Snacks & Food,6,82.19,65.76,Ishaan Gupta,Pending
+2026-06-07,Shampoo (200ml),Personal Care,5,56.28,44.85,Krishna Malhotra,Paid
+2026-06-07,Snacks (Namkeen 200g),Snacks & Food,3,89.3,71.45,Pooja Mishra,Paid
+2026-06-07,Milk (1L),Dairy,5,27.53,25.6,Arjun Joshi,Paid
+2026-06-07,Snacks (Namkeen 200g),Snacks & Food,5,81.9,65.53,Rohan Kapoor,Paid
+2026-06-07,Soap (Pack of 4),Personal Care,2,87.02,67.61,Reyansh Patel,Paid
+2026-06-07,Snacks (Namkeen 200g),Snacks & Food,3,74.89,59.92,Diya Mishra,Paid
+2026-06-07,Tea (250g),Beverages,3,117.02,97.87,Geeta Reddy,Paid
+2026-06-07,Coffee (200g),Beverages,2,44.67,34.52,Aditya Mishra,Paid
+2026-06-07,Soap (Pack of 4),Personal Care,4,90.84,70.58,Reyansh Chopra,Paid
+2026-06-08,Detergent (1kg),Household,4,68.56,53.41,Riya Pillai,Paid
+2026-06-08,Toothpaste (150g),Personal Care,5,43.69,33.81,Aadhya Malhotra,Paid
+2026-06-08,Biscuits (Pack),Snacks & Food,2,42.26,33.92,Sanjay Rao,Paid
+2026-06-08,Milk (1L),Dairy,6,27.61,25.67,Isha Bansal,Paid
+2026-06-08,Pulses (1kg),Grocery Staples,2,171.47,150.95,Sanjay Kumar,Paid
+2026-06-08,Stationery (Assorted),Stationery,4,126.89,79.91,Deepak Reddy,Paid
+2026-06-08,Detergent (1kg),Household,4,68.23,53.16,Pari Pillai,Paid
+2026-06-09,Soap (Pack of 4),Personal Care,2,90.36,70.21,Mahesh Kapoor,Paid
+2026-06-09,Sugar (1kg),Grocery Staples,4,254.49,234.17,Suresh Singh,Paid
+2026-06-09,Cooking Oil (1L),Grocery Staples,3,323.21,281.39,Saanvi Kapoor,Paid
+2026-06-09,Coffee (200g),Beverages,2,40.29,31.13,Anita Chauhan,Paid
+2026-06-09,Wheat Flour (5kg),Grocery Staples,4,228.48,206.99,Pari Singh,Paid
+2026-06-09,Soap (Pack of 4),Personal Care,6,87.36,67.88,Kabir Chopra,Paid
+2026-06-09,Coffee (200g),Beverages,3,44.94,34.73,Ananya Kapoor,Pending
+2026-06-09,Wheat Flour (5kg),Grocery Staples,3,222.02,201.13,Anita Malhotra,Paid
+2026-06-09,Milk (1L),Dairy,3,26.23,24.39,Diya Chauhan,Paid
+2026-06-09,Wheat Flour (5kg),Grocery Staples,4,208.92,189.27,Deepak Chauhan,Paid
+2026-06-09,Biscuits (Pack),Snacks & Food,5,40.48,32.49,Vihaan Nair,Paid
+2026-06-10,Sugar (1kg),Grocery Staples,6,242.56,223.2,Deepak Reddy,Paid
+2026-06-10,Soft Drinks (1L),Beverages,2,53.52,39.75,Meera Chauhan,Paid
+2026-06-10,Household Items (Misc),Household,4,189.13,151.83,Vihaan Agarwal,Paid
+2026-06-10,Sugar (1kg),Grocery Staples,2,242.3,222.96,Aarav Yadav,Paid
+2026-06-10,Soft Drinks (1L),Beverages,4,55.7,41.37,Geeta Kumar,Paid
+2026-06-10,Household Items (Misc),Household,6,198.17,159.08,Kiran Mehta,Paid
+2026-06-10,Pulses (1kg),Grocery Staples,1,169.12,148.88,Vihaan Chauhan,Paid
+2026-06-10,Stationery (Assorted),Stationery,8,134.08,84.44,Riya Chopra,Pending
+2026-06-10,Coffee (200g),Beverages,9,46.9,36.24,Ananya Shah,Paid
+2026-06-10,Sugar (1kg),Grocery Staples,1,249.18,229.29,Geeta Reddy,Paid
+2026-06-10,Pulses (1kg),Grocery Staples,5,167.0,147.01,Kabir Desai,Pending
+2026-06-10,Cooking Oil (1L),Grocery Staples,3,352.99,307.31,Deepak Reddy,Paid
+2026-06-10,Shampoo (200ml),Personal Care,6,54.11,43.12,Diya Mishra,Paid
+2026-06-10,Tea (250g),Beverages,5,128.17,107.19,Rohan Gupta,Paid
+2026-06-11,Biscuits (Pack),Snacks & Food,4,43.77,35.14,Kiran Chopra,Paid
+2026-06-11,Pulses (1kg),Grocery Staples,4,154.74,136.22,Pooja Shah,Paid
+2026-06-11,Coffee (200g),Beverages,3,44.88,34.68,Vihaan Bansal,Paid
+2026-06-11,Cooking Oil (1L),Grocery Staples,3,343.01,298.62,Kiran Sharma,Paid
+2026-06-11,Detergent (1kg),Household,3,70.05,54.57,Suresh Singh,Pending
+2026-06-11,Sugar (1kg),Grocery Staples,7,261.96,241.05,Aarav Agarwal,Paid
+2026-06-11,Soap (Pack of 4),Personal Care,5,84.48,65.64,Vihaan Chauhan,Paid
+2026-06-12,Soft Drinks (1L),Beverages,2,54.57,40.53,Manoj Sharma,Paid
+2026-06-12,Toothpaste (150g),Personal Care,2,44.51,34.44,Pari Pillai,Paid
+2026-06-12,Soft Drinks (1L),Beverages,3,55.52,41.24,Anita Kumar,Paid
+2026-06-12,Wheat Flour (5kg),Grocery Staples,2,225.87,204.62,Neha Chopra,Paid
+2026-06-12,Milk (1L),Dairy,6,29.62,27.54,Anika Iyer,Paid
+2026-06-12,Wheat Flour (5kg),Grocery Staples,3,208.96,189.3,Rakesh Reddy,Paid
+2026-06-12,Biscuits (Pack),Snacks & Food,6,39.23,31.49,Ishaan Menon,Partial
+2026-06-13,Toothpaste (150g),Personal Care,8,42.56,32.93,Aditya Verma,Paid
+2026-06-13,Soft Drinks (1L),Beverages,5,53.92,40.05,Pooja Verma,Paid
+2026-06-13,Coffee (200g),Beverages,4,48.99,37.86,Isha Agarwal,Partial
+2026-06-13,Sugar (1kg),Grocery Staples,5,253.19,232.98,Deepak Desai,Paid
+2026-06-13,Shampoo (200ml),Personal Care,6,58.59,46.69,Aadhya Shah,Paid
+2026-06-13,Stationery (Assorted),Stationery,8,128.8,81.11,Anita Malhotra,Partial
+2026-06-13,Biscuits (Pack),Snacks & Food,9,36.58,29.36,Meera Chauhan,Partial
+2026-06-13,Biscuits (Pack),Snacks & Food,3,43.83,35.18,Priya Mishra,Paid
+2026-06-13,Household Items (Misc),Household,3,184.43,148.05,Rakesh Iyer,Paid
+2026-06-13,Snacks (Namkeen 200g),Snacks & Food,2,85.43,68.36,Rajesh Sharma,Partial
+2026-06-14,Wheat Flour (5kg),Grocery Staples,6,222.89,201.92,Aadhya Malhotra,Paid
+2026-06-14,Household Items (Misc),Household,4,206.27,165.59,Krishna Nair,Paid
+2026-06-14,Milk (1L),Dairy,4,25.1,23.34,Isha Verma,Partial
+2026-06-14,Biscuits (Pack),Snacks & Food,2,40.58,32.58,Anika Rao,Paid
+2026-06-14,Soft Drinks (1L),Beverages,2,57.43,42.66,Riya Reddy,Paid
+2026-06-14,Sugar (1kg),Grocery Staples,4,240.58,221.38,Priya Gupta,Paid
+2026-06-14,Shampoo (200ml),Personal Care,6,57.9,46.14,Priya Gupta,Paid
+2026-06-14,Coffee (200g),Beverages,7,48.39,37.39,Neha Chauhan,Paid
+2026-06-14,Sugar (1kg),Grocery Staples,5,265.08,243.92,Isha Agarwal,Paid
+2026-06-14,Cooking Oil (1L),Grocery Staples,5,324.66,282.65,Arjun Gupta,Paid
+2026-06-15,Rice (5kg),Grocery Staples,5,306.87,278.33,Diya Yadav,Paid
+2026-06-15,Soft Drinks (1L),Beverages,5,54.68,40.62,Deepak Reddy,Paid
+2026-06-15,Stationery (Assorted),Stationery,5,127.94,80.57,Amit Singh,Partial
+2026-06-15,Wheat Flour (5kg),Grocery Staples,7,227.97,206.52,Riya Chopra,Paid
+2026-06-15,Tea (250g),Beverages,7,125.19,104.7,Geeta Kumar,Paid
+2026-06-15,Stationery (Assorted),Stationery,7,136.58,86.01,Nisha Patel,Paid
+2026-06-15,Household Items (Misc),Household,5,204.32,164.02,Rohan Gupta,Paid
+2026-06-15,Biscuits (Pack),Snacks & Food,3,41.91,33.64,Pooja Singh,Paid
+2026-06-15,Coffee (200g),Beverages,4,44.08,34.06,Ishaan Yadav,Paid
+2026-06-16,Household Items (Misc),Household,1,206.03,165.39,Pooja Iyer,Pending
+2026-06-16,Sugar (1kg),Grocery Staples,4,245.18,225.61,Deepak Desai,Paid
+2026-06-17,Rice (5kg),Grocery Staples,7,323.56,293.47,Aadhya Mishra,Paid
+2026-06-17,Coffee (200g),Beverages,4,44.11,34.08,Ananya Joshi,Paid
+2026-06-17,Milk (1L),Dairy,3,28.52,26.52,Pari Agarwal,Paid
+2026-06-17,Soft Drinks (1L),Beverages,6,54.81,40.71,Aadhya Mishra,Paid
+2026-06-17,Tea (250g),Beverages,4,120.74,100.98,Aditya Verma,Paid
+2026-06-17,Pulses (1kg),Grocery Staples,2,159.74,140.62,Kavya Shah,Paid
+2026-06-17,Tea (250g),Beverages,5,128.1,107.13,Priya Mishra,Paid
+2026-06-18,Cooking Oil (1L),Grocery Staples,5,323.7,281.81,Priya Gupta,Paid
+2026-06-18,Pulses (1kg),Grocery Staples,2,159.75,140.63,Rakesh Joshi,Paid
+2026-06-18,Stationery (Assorted),Stationery,5,118.46,74.6,Anita Bansal,Paid
+2026-06-18,Biscuits (Pack),Snacks & Food,3,40.61,32.6,Aarav Mishra,Paid
+2026-06-18,Soft Drinks (1L),Beverages,5,53.34,39.62,Isha Verma,Paid
+2026-06-18,Shampoo (200ml),Personal Care,3,54.81,43.67,Pooja Iyer,Pending
+2026-06-18,Biscuits (Pack),Snacks & Food,1,41.47,33.29,Riya Nair,Paid
+2026-06-18,Sugar (1kg),Grocery Staples,3,241.71,222.41,Aadhya Desai,Paid
+2026-06-18,Tea (250g),Beverages,1,128.81,107.73,Sunita Pillai,Paid
+2026-06-19,Soap (Pack of 4),Personal Care,3,87.21,67.76,Pooja Joshi,Paid
+2026-06-19,Snacks (Namkeen 200g),Snacks & Food,4,82.15,65.73,Arjun Gupta,Paid
+2026-06-19,Sugar (1kg),Grocery Staples,7,266.13,244.89,Suresh Reddy,Paid
+2026-06-19,Sugar (1kg),Grocery Staples,2,260.13,239.36,Ananya Sharma,Paid
+2026-06-19,Detergent (1kg),Household,1,71.73,55.88,Neha Singh,Paid
+2026-06-20,Soap (Pack of 4),Personal Care,6,83.44,64.83,Ananya Shah,Paid
+2026-06-20,Household Items (Misc),Household,3,198.76,159.56,Reyansh Mishra,Paid
+2026-06-20,Wheat Flour (5kg),Grocery Staples,2,221.93,201.05,Anita Malhotra,Paid
+2026-06-20,Coffee (200g),Beverages,9,45.78,35.38,Kiran Mehta,Paid
+2026-06-20,Pulses (1kg),Grocery Staples,3,162.55,143.1,Ananya Rao,Pending
+2026-06-20,Coffee (200g),Beverages,6,46.33,35.8,Vihaan Agarwal,Paid
+2026-06-20,Snacks (Namkeen 200g),Snacks & Food,5,83.14,66.52,Vihaan Agarwal,Paid
+2026-06-21,Soap (Pack of 4),Personal Care,6,83.38,64.78,Pari Pillai,Paid
+2026-06-21,Toothpaste (150g),Personal Care,6,44.25,34.24,Sunita Nair,Paid
+2026-06-21,Shampoo (200ml),Personal Care,3,59.52,47.43,Ananya Desai,Paid
+2026-06-21,Biscuits (Pack),Snacks & Food,3,41.23,33.1,Sai Shah,Partial
+2026-06-21,Milk (1L),Dairy,2,27.81,25.86,Vikram Reddy,Pending
+2026-06-22,Shampoo (200ml),Personal Care,6,57.55,45.86,Anika Kumar,Paid
+2026-06-22,Toothpaste (150g),Personal Care,2,44.76,34.64,Anita Kumar,Paid
+2026-06-22,Snacks (Namkeen 200g),Snacks & Food,6,82.12,65.71,Rakesh Reddy,Paid
+2026-06-22,Snacks (Namkeen 200g),Snacks & Food,4,80.27,64.23,Anita Malhotra,Paid
+2026-06-22,Pulses (1kg),Grocery Staples,1,125.48,110.46,Anita Malhotra,Paid
+2026-06-22,Tea (250g),Beverages,2,120.64,100.89,Reyansh Malhotra,Paid
+2026-06-22,Cooking Oil (1L),Grocery Staples,2,330.12,287.4,Amit Singh,Paid
+2026-06-22,Soft Drinks (1L),Beverages,9,51.65,38.37,Anika Shah,Paid
+2026-06-22,Soft Drinks (1L),Beverages,2,56.66,42.09,Aadhya Shah,Paid
+2026-06-22,Coffee (200g),Beverages,2,45.71,35.32,Rajesh Malhotra,Paid
+2026-06-23,Wheat Flour (5kg),Grocery Staples,5,225.68,204.45,Vivaan Gupta,Paid
+2026-06-23,Soap (Pack of 4),Personal Care,5,90.65,70.43,Amit Singh,Paid
+2026-06-23,Biscuits (Pack),Snacks & Food,4,39.72,31.88,Rajesh Sharma,Pending
+2026-06-23,Snacks (Namkeen 200g),Snacks & Food,5,84.99,68.0,Neha Chauhan,Paid
+2026-06-23,Detergent (1kg),Household,2,71.87,55.99,Anika Iyer,Paid
+2026-06-23,Milk (1L),Dairy,3,28.33,26.34,Kabir Bansal,Paid
+2026-06-23,Soap (Pack of 4),Personal Care,5,87.37,67.88,Vivaan Singh,Paid
+2026-06-23,Soap (Pack of 4),Personal Care,2,92.36,71.76,Pari Kapoor,Paid
+2026-06-23,Milk (1L),Dairy,2,30.32,28.19,Arjun Reddy,Paid
+2026-06-24,Detergent (1kg),Household,5,73.56,57.31,Suresh Reddy,Paid
+2026-06-24,Milk (1L),Dairy,1,30.76,28.6,Kavya Yadav,Paid
+2026-06-24,Soap (Pack of 4),Personal Care,2,85.8,66.66,Vihaan Kapoor,Partial
+2026-06-24,Coffee (200g),Beverages,2,48.96,37.83,Vihaan Chauhan,Paid
+2026-06-24,Tea (250g),Beverages,1,126.72,105.98,Saanvi Mishra,Paid
+2026-06-24,Soft Drinks (1L),Beverages,3,53.29,39.58,Pooja Singh,Paid
+2026-06-24,Pulses (1kg),Grocery Staples,6,161.78,142.42,Isha Bansal,Paid
+2026-06-25,Tea (250g),Beverages,2,122.84,102.73,Deepak Chauhan,Paid
+2026-06-25,Cooking Oil (1L),Grocery Staples,8,315.16,274.38,Riya Singh,Partial
+2026-06-25,Tea (250g),Beverages,5,96.04,80.32,Ananya Nair,Pending
+2026-06-25,Biscuits (Pack),Snacks & Food,3,43.01,34.53,Kavya Chauhan,Paid
+2026-06-26,Biscuits (Pack),Snacks & Food,7,42.16,33.84,Rohan Nair,Paid
+2026-06-26,Wheat Flour (5kg),Grocery Staples,4,190.6,172.67,Pari Shah,Paid
+2026-06-26,Household Items (Misc),Household,2,205.51,164.98,Anika Desai,Paid
+2026-06-26,Snacks (Namkeen 200g),Snacks & Food,6,86.52,69.23,Manoj Chauhan,Partial
+2026-06-26,Household Items (Misc),Household,3,202.72,162.74,Anita Desai,Paid
+2026-06-26,Coffee (200g),Beverages,2,43.89,33.91,Sanjay Singh,Paid
+2026-06-26,Wheat Flour (5kg),Grocery Staples,4,219.9,199.21,Diya Mishra,Paid
+2026-06-27,Milk (1L),Dairy,6,28.97,26.94,Amit Sharma,Paid
+2026-06-27,Detergent (1kg),Household,3,66.86,52.09,Riya Patel,Paid
+2026-06-27,Stationery (Assorted),Stationery,2,137.83,86.8,Neha Chopra,Paid
+2026-06-27,Coffee (200g),Beverages,3,49.06,37.91,Pooja Shah,Paid
+2026-06-27,Milk (1L),Dairy,7,29.64,27.56,Sanjay Menon,Pending
+2026-06-27,Pulses (1kg),Grocery Staples,2,172.93,152.23,Pari Kapoor,Paid
+2026-06-27,Coffee (200g),Beverages,5,48.5,37.48,Rajesh Sharma,Paid
+2026-06-27,Soap (Pack of 4),Personal Care,1,90.64,70.42,Sai Shah,Paid
+2026-06-28,Cooking Oil (1L),Grocery Staples,2,333.39,290.25,Rakesh Bansal,Paid
+2026-06-28,Cooking Oil (1L),Grocery Staples,4,350.33,305.0,Reyansh Desai,Paid
+2026-06-28,Detergent (1kg),Household,3,70.47,54.9,Priya Mishra,Paid
+2026-06-28,Snacks (Namkeen 200g),Snacks & Food,6,87.61,70.1,Arjun Reddy,Partial
+2026-06-28,Milk (1L),Dairy,4,28.5,26.5,Aadhya Menon,Paid
+2026-06-28,Soap (Pack of 4),Personal Care,4,88.59,68.83,Pooja Shah,Paid
+2026-06-28,Sugar (1kg),Grocery Staples,5,264.25,243.16,Kiran Kapoor,Paid
+2026-06-28,Detergent (1kg),Household,6,72.06,56.14,Geeta Chopra,Paid
+2026-06-28,Toothpaste (150g),Personal Care,5,45.58,35.27,Rohan Gupta,Paid
+2026-06-29,Biscuits (Pack),Snacks & Food,3,42.11,33.8,Geeta Desai,Pending
+2026-06-29,Soft Drinks (1L),Beverages,10,57.85,42.97,Anika Desai,Paid
+2026-06-29,Shampoo (200ml),Personal Care,4,53.48,42.61,Mahesh Shah,Pending
+2026-06-29,Tea (250g),Beverages,5,123.1,102.95,Kabir Chopra,Paid
+2026-06-29,Soft Drinks (1L),Beverages,1,54.41,40.42,Sanjay Mehta,Paid
+2026-06-30,Wheat Flour (5kg),Grocery Staples,3,224.56,203.44,Reyansh Malhotra,Paid
+2026-06-30,Soft Drinks (1L),Beverages,4,51.99,38.62,Vihaan Chopra,Paid
+2026-06-30,Sugar (1kg),Grocery Staples,3,218.55,201.1,Diya Kumar,Paid
+2026-06-30,Coffee (200g),Beverages,6,48.56,37.52,Ramesh Mehta,Paid
+2026-07-01,Detergent (1kg),Household,6,67.55,52.63,Amit Patel,Pending
+2026-07-01,Pulses (1kg),Grocery Staples,7,155.51,136.9,Riya Reddy,Paid
+2026-07-01,Pulses (1kg),Grocery Staples,4,171.03,150.56,Riya Chopra,Paid
+2026-07-01,Sugar (1kg),Grocery Staples,8,253.11,232.9,Sunita Pillai,Pending
+2026-07-01,Milk (1L),Dairy,6,29.2,27.15,Amit Mehta,Paid
+2026-07-01,Toothpaste (150g),Personal Care,6,42.55,32.93,Neha Reddy,Paid
+2026-07-01,Milk (1L),Dairy,4,30.74,28.58,Kavya Yadav,Paid
+2026-07-01,Pulses (1kg),Grocery Staples,4,138.82,122.21,Ananya Joshi,Paid
+2026-07-01,Milk (1L),Dairy,4,27.21,25.3,Diya Kumar,Paid
+2026-07-01,Toothpaste (150g),Personal Care,1,45.79,35.43,Aditya Mishra,Paid
+2026-07-02,Rice (5kg),Grocery Staples,5,308.54,279.84,Rajesh Malhotra,Paid
+2026-07-02,Milk (1L),Dairy,2,30.86,28.69,Riya Pillai,Paid
+2026-07-02,Wheat Flour (5kg),Grocery Staples,2,226.6,205.28,Riya Singh,Paid
+2026-07-02,Biscuits (Pack),Snacks & Food,4,42.12,33.81,Nisha Patel,Pending
+2026-07-02,Soap (Pack of 4),Personal Care,2,87.43,67.93,Riya Singh,Paid
+2026-07-02,Rice (5kg),Grocery Staples,5,302.37,274.25,Riya Patel,Partial
+2026-07-03,Detergent (1kg),Household,3,73.08,56.93,Aarav Agarwal,Paid
+2026-07-03,Pulses (1kg),Grocery Staples,4,158.27,139.33,Anita Kumar,Partial
+2026-07-03,Rice (5kg),Grocery Staples,6,304.57,276.24,Riya Nair,Partial
+2026-07-03,Household Items (Misc),Household,6,201.78,161.98,Sai Mehta,Paid
+2026-07-03,Detergent (1kg),Household,1,73.31,57.11,Kavya Yadav,Paid
+2026-07-03,Stationery (Assorted),Stationery,1,125.28,78.9,Riya Desai,Pending
+2026-07-03,Biscuits (Pack),Snacks & Food,3,43.47,34.89,Amit Sharma,Paid
+2026-07-03,Milk (1L),Dairy,7,30.6,28.45,Priya Gupta,Partial
+2026-07-04,Soap (Pack of 4),Personal Care,3,87.23,67.77,Riya Nair,Paid
+2026-07-04,Coffee (200g),Beverages,3,47.79,36.93,Isha Sharma,Paid
+2026-07-04,Milk (1L),Dairy,5,30.21,28.09,Pari Iyer,Pending
+2026-07-04,Wheat Flour (5kg),Grocery Staples,4,218.59,198.03,Priya Gupta,Paid
+2026-07-04,Household Items (Misc),Household,4,204.76,164.37,Pari Agarwal,Paid
+2026-07-04,Tea (250g),Beverages,3,128.6,107.55,Neha Iyer,Pending
+2026-07-04,Toothpaste (150g),Personal Care,2,46.02,35.61,Sunita Chopra,Paid
+2026-07-05,Shampoo (200ml),Personal Care,6,54.19,43.18,Kiran Chopra,Pending
+2026-07-05,Soft Drinks (1L),Beverages,5,51.82,38.49,Rakesh Joshi,Pending
+2026-07-05,Coffee (200g),Beverages,5,44.28,34.22,Kavya Shah,Pending
+2026-07-05,Wheat Flour (5kg),Grocery Staples,5,233.37,211.42,Saanvi Kapoor,Paid
+2026-07-05,Detergent (1kg),Household,3,68.98,53.74,Rohan Nair,Pending
+2026-07-05,Sugar (1kg),Grocery Staples,2,264.88,243.74,Krishna Nair,Partial
+2026-07-05,Biscuits (Pack),Snacks & Food,3,42.63,34.22,Kabir Bansal,Paid
+2026-07-05,Coffee (200g),Beverages,2,48.63,37.58,Ananya Kapoor,Partial
+2026-07-05,Coffee (200g),Beverages,1,44.95,34.73,Deepak Desai,Paid
+2026-07-06,Rice (5kg),Grocery Staples,5,281.75,255.55,Diya Mishra,Paid
+2026-07-06,Wheat Flour (5kg),Grocery Staples,3,226.64,205.32,Aditya Desai,Paid
+2026-07-06,Rice (5kg),Grocery Staples,1,330.11,299.41,Geeta Desai,Pending
+2026-07-06,Rice (5kg),Grocery Staples,9,314.12,284.91,Vihaan Nair,Pending
+2026-07-06,Wheat Flour (5kg),Grocery Staples,2,226.67,205.35,Pooja Iyer,Paid
+2026-07-06,Cooking Oil (1L),Grocery Staples,3,326.48,284.23,Saanvi Sharma,Paid
+2026-07-06,Coffee (200g),Beverages,3,44.07,34.05,Saanvi Mishra,Paid
+2026-07-06,Sugar (1kg),Grocery Staples,5,255.37,234.98,Riya Patel,Paid
+2026-07-06,Milk (1L),Dairy,2,30.77,28.61,Kabir Chopra,Paid
+2026-07-06,Tea (250g),Beverages,5,119.1,99.6,Geeta Agarwal,Paid
+2026-07-06,Detergent (1kg),Household,8,54.24,42.26,Sanjay Sharma,Pending
+2026-07-06,Shampoo (200ml),Personal Care,4,58.82,46.87,Krishna Singh,Paid
+2026-07-06,Rice (5kg),Grocery Staples,3,321.78,291.85,Reyansh Malhotra,Paid
+2026-07-07,Coffee (200g),Beverages,3,48.82,37.72,Isha Joshi,Partial
+2026-07-07,Pulses (1kg),Grocery Staples,4,136.78,120.41,Pari Iyer,Paid
+2026-07-07,Snacks (Namkeen 200g),Snacks & Food,4,85.7,68.57,Anita Mishra,Paid
+2026-07-07,Wheat Flour (5kg),Grocery Staples,3,219.64,198.98,Aadhya Menon,Paid
+2026-07-07,Soft Drinks (1L),Beverages,2,56.39,41.89,Nisha Yadav,Paid
+2026-07-07,Snacks (Namkeen 200g),Snacks & Food,2,81.35,65.09,Pari Desai,Paid
+2026-07-07,Shampoo (200ml),Personal Care,3,58.5,46.61,Ishaan Yadav,Paid
+2026-07-08,Detergent (1kg),Household,4,69.13,53.86,Amit Sharma,Paid
+2026-07-08,Snacks (Namkeen 200g),Snacks & Food,7,81.62,65.31,Nisha Patel,Paid
+2026-07-08,Toothpaste (150g),Personal Care,4,43.19,33.42,Ananya Shah,Paid
+2026-07-08,Rice (5kg),Grocery Staples,4,324.32,294.16,Rakesh Iyer,Paid
+2026-07-08,Shampoo (200ml),Personal Care,6,56.71,45.19,Vihaan Shah,Pending
+2026-07-08,Rice (5kg),Grocery Staples,3,302.89,274.72,Riya Pillai,Paid
+2026-07-08,Pulses (1kg),Grocery Staples,4,159.18,140.13,Suresh Singh,Paid
+2026-07-09,Household Items (Misc),Household,3,188.61,151.41,Ramesh Mehta,Paid
+2026-07-09,Snacks (Namkeen 200g),Snacks & Food,2,85.67,68.55,Anika Iyer,Paid
+2026-07-09,Wheat Flour (5kg),Grocery Staples,4,219.74,199.07,Deepak Desai,Paid
+2026-07-09,Pulses (1kg),Grocery Staples,4,160.83,141.58,Kiran Kumar,Paid
+2026-07-09,Snacks (Namkeen 200g),Snacks & Food,6,89.32,71.47,Kavya Agarwal,Pending
+2026-07-09,Toothpaste (150g),Personal Care,3,47.6,36.83,Krishna Singh,Partial
+2026-07-09,Biscuits (Pack),Snacks & Food,9,44.0,35.32,Anita Malhotra,Paid
+2026-07-09,Shampoo (200ml),Personal Care,2,58.06,46.26,Vivaan Bansal,Pending
+2026-07-10,Shampoo (200ml),Personal Care,3,59.43,47.36,Manoj Sharma,Paid
+2026-07-10,Rice (5kg),Grocery Staples,2,314.82,285.54,Suresh Singh,Paid
+2026-07-10,Cooking Oil (1L),Grocery Staples,7,337.36,293.71,Ramesh Gupta,Paid
+2026-07-10,Pulses (1kg),Grocery Staples,5,161.16,141.87,Ishaan Gupta,Paid
+2026-07-10,Rice (5kg),Grocery Staples,4,312.69,283.61,Isha Agarwal,Partial
+2026-07-10,Rice (5kg),Grocery Staples,4,331.88,301.01,Anita Rao,Paid
+2026-07-10,Biscuits (Pack),Snacks & Food,3,42.38,34.02,Nisha Kapoor,Paid
+2026-07-10,Shampoo (200ml),Personal Care,2,59.63,47.51,Priya Mishra,Partial
+2026-07-10,Soap (Pack of 4),Personal Care,1,83.65,64.99,Kavya Shah,Paid
+2026-07-10,Soap (Pack of 4),Personal Care,8,83.02,64.5,Nisha Chopra,Paid
+2026-07-10,Household Items (Misc),Household,6,200.71,161.12,Pooja Joshi,Paid
+2026-07-11,Biscuits (Pack),Snacks & Food,6,42.66,34.24,Aarav Yadav,Paid
+2026-07-11,Soap (Pack of 4),Personal Care,5,84.56,65.7,Riya Reddy,Paid
+2026-07-11,Stationery (Assorted),Stationery,6,125.79,79.22,Saanvi Joshi,Pending
+2026-07-11,Tea (250g),Beverages,7,100.64,84.17,Rakesh Joshi,Paid
+2026-07-11,Household Items (Misc),Household,3,192.12,154.23,Priya Mishra,Paid
+2026-07-11,Shampoo (200ml),Personal Care,4,54.81,43.67,Pooja Verma,Paid
+2026-07-11,Household Items (Misc),Household,2,186.78,149.94,Kiran Kapoor,Pending
+2026-07-11,Cooking Oil (1L),Grocery Staples,4,321.1,279.55,Reyansh Desai,Pending
+2026-07-11,Rice (5kg),Grocery Staples,4,330.38,299.65,Riya Desai,Paid
+2026-07-11,Soft Drinks (1L),Beverages,3,55.43,41.17,Mahesh Shah,Paid
+2026-07-11,Stationery (Assorted),Stationery,3,130.66,82.29,Nisha Chauhan,Paid
+2026-07-12,Toothpaste (150g),Personal Care,1,46.59,36.05,Ramesh Gupta,Paid
+2026-07-12,Rice (5kg),Grocery Staples,2,328.42,297.88,Vivaan Bansal,Partial
+2026-07-12,Pulses (1kg),Grocery Staples,5,171.7,151.15,Neha Chauhan,Partial
+2026-07-12,Tea (250g),Beverages,4,119.51,99.95,Priya Gupta,Paid
+2026-07-12,Household Items (Misc),Household,6,192.25,154.33,Reyansh Menon,Paid
+2026-07-12,Tea (250g),Beverages,3,124.32,103.97,Isha Mehta,Paid
+2026-07-12,Snacks (Namkeen 200g),Snacks & Food,1,84.44,67.56,Vivaan Kumar,Paid
+2026-07-12,Detergent (1kg),Household,3,67.02,52.21,Sai Shah,Paid
+2026-07-12,Coffee (200g),Beverages,5,48.68,37.62,Sai Shah,Pending
+2026-07-12,Tea (250g),Beverages,4,115.15,96.3,Mahesh Gupta,Paid
+2026-07-13,Shampoo (200ml),Personal Care,3,58.95,46.97,Pooja Verma,Paid
+2026-07-13,Soap (Pack of 4),Personal Care,6,87.51,67.99,Vihaan Nair,Paid
+2026-07-13,Shampoo (200ml),Personal Care,8,55.01,43.83,Sanjay Kumar,Partial
+2026-07-13,Soap (Pack of 4),Personal Care,7,82.69,64.25,Rohan Sharma,Paid
+2026-07-13,Household Items (Misc),Household,5,205.06,164.61,Diya Kapoor,Pending
+2026-07-13,Snacks (Namkeen 200g),Snacks & Food,7,85.61,68.5,Arjun Reddy,Paid
+2026-07-13,Shampoo (200ml),Personal Care,2,53.34,42.5,Ananya Sharma,Paid
+2026-07-13,Soft Drinks (1L),Beverages,2,57.38,42.62,Kavya Shah,Paid
+2026-07-13,Coffee (200g),Beverages,3,44.97,34.75,Pari Kapoor,Pending
+2026-07-13,Soap (Pack of 4),Personal Care,3,92.36,71.76,Ishaan Menon,Paid
+2026-07-13,Rice (5kg),Grocery Staples,2,304.01,275.74,Amit Pillai,Paid
+2026-07-14,Snacks (Namkeen 200g),Snacks & Food,6,82.79,66.24,Saanvi Kapoor,Paid
+2026-07-14,Sugar (1kg),Grocery Staples,5,247.27,227.53,Neha Chauhan,Partial
+2026-07-14,Shampoo (200ml),Personal Care,3,57.0,45.42,Nisha Pillai,Paid
+2026-07-14,Soft Drinks (1L),Beverages,5,53.84,39.99,Saanvi Mehta,Paid
+2026-07-14,Household Items (Misc),Household,5,202.73,162.74,Ishaan Yadav,Paid
+2026-07-15,Cooking Oil (1L),Grocery Staples,7,339.03,295.16,Vivaan Gupta,Partial
+2026-07-15,Sugar (1kg),Grocery Staples,3,240.26,221.08,Vihaan Nair,Paid
+2026-07-15,Cooking Oil (1L),Grocery Staples,2,354.49,308.62,Pari Shah,Paid
+2026-07-15,Milk (1L),Dairy,3,28.17,26.19,Sanjay Gupta,Paid
+2026-07-15,Soap (Pack of 4),Personal Care,6,83.75,65.07,Sanjay Menon,Paid
+2026-07-16,Tea (250g),Beverages,6,122.04,102.06,Rakesh Bansal,Paid
+2026-07-16,Biscuits (Pack),Snacks & Food,1,40.45,32.47,Kiran Nair,Paid
+2026-07-16,Pulses (1kg),Grocery Staples,4,171.35,150.84,Anita Rao,Paid
+2026-07-16,Milk (1L),Dairy,7,28.39,26.4,Rajesh Iyer,Paid
+2026-07-16,Detergent (1kg),Household,3,71.95,56.05,Rohan Agarwal,Pending
+2026-07-16,Snacks (Namkeen 200g),Snacks & Food,5,88.42,70.75,Amit Mehta,Pending
+2026-07-16,Toothpaste (150g),Personal Care,3,44.97,34.8,Rajesh Iyer,Pending
+2026-07-17,Soap (Pack of 4),Personal Care,7,92.0,71.48,Pooja Joshi,Paid
+2026-07-17,Shampoo (200ml),Personal Care,2,54.5,43.43,Rohan Gupta,Paid
+2026-07-17,Milk (1L),Dairy,6,30.42,28.29,Kiran Nair,Paid
+2026-07-17,Tea (250g),Beverages,5,126.08,105.44,Mahesh Chopra,Paid
+2026-07-17,Milk (1L),Dairy,4,28.41,26.42,Vikram Singh,Partial
+2026-07-18,Cooking Oil (1L),Grocery Staples,4,315.86,274.99,Pari Menon,Partial
+2026-07-18,Soap (Pack of 4),Personal Care,3,92.18,71.62,Isha Agarwal,Pending
+2026-07-18,Household Items (Misc),Household,5,184.47,148.09,Vihaan Agarwal,Paid
+2026-07-18,Soft Drinks (1L),Beverages,1,54.38,40.39,Vihaan Chauhan,Paid
+2026-07-18,Tea (250g),Beverages,3,127.28,106.45,Anita Mishra,Paid
+2026-07-18,Stationery (Assorted),Stationery,3,126.68,79.78,Ananya Singh,Paid
+2026-07-18,Rice (5kg),Grocery Staples,7,324.41,294.24,Geeta Reddy,Paid
+2026-07-18,Soap (Pack of 4),Personal Care,2,92.31,71.72,Sunita Pillai,Pending
+2026-07-19,Cooking Oil (1L),Grocery Staples,3,334.58,291.29,Amit Mehta,Paid
+2026-07-19,Rice (5kg),Grocery Staples,5,297.62,269.94,Deepak Desai,Partial
+2026-07-19,Soft Drinks (1L),Beverages,3,56.46,41.94,Anita Malhotra,Paid
+2026-07-19,Snacks (Namkeen 200g),Snacks & Food,3,83.96,67.18,Ishaan Gupta,Pending
+2026-07-19,Pulses (1kg),Grocery Staples,5,158.87,139.86,Sai Mehta,Paid
+2026-07-20,Stationery (Assorted),Stationery,5,137.06,86.32,Ananya Joshi,Paid
+2026-07-20,Cooking Oil (1L),Grocery Staples,7,319.66,278.3,Geeta Desai,Paid
+2026-07-20,Biscuits (Pack),Snacks & Food,6,39.34,31.58,Pari Desai,Paid
+2026-07-20,Wheat Flour (5kg),Grocery Staples,3,224.97,203.81,Anita Kumar,Pending
+2026-07-21,Biscuits (Pack),Snacks & Food,6,42.57,34.17,Saanvi Mishra,Pending
+2026-07-21,Wheat Flour (5kg),Grocery Staples,5,215.93,195.62,Rakesh Bansal,Pending
+2026-07-21,Soap (Pack of 4),Personal Care,9,88.13,68.47,Amit Mehta,Paid
+2026-07-21,Wheat Flour (5kg),Grocery Staples,6,231.98,210.16,Aarav Chopra,Pending
+2026-07-21,Stationery (Assorted),Stationery,3,125.32,78.92,Riya Nair,Paid
+2026-07-21,Snacks (Namkeen 200g),Snacks & Food,7,83.62,66.91,Nisha Chopra,Paid
+2026-07-21,Coffee (200g),Beverages,4,48.19,37.24,Diya Chauhan,Paid
+2026-07-22,Snacks (Namkeen 200g),Snacks & Food,4,85.55,68.45,Diya Desai,Pending
+2026-07-22,Sugar (1kg),Grocery Staples,4,265.74,244.53,Rajesh Iyer,Pending
+2026-07-22,Wheat Flour (5kg),Grocery Staples,8,214.0,193.87,Pooja Verma,Partial
+2026-07-22,Soft Drinks (1L),Beverages,4,55.4,41.15,Neha Singh,Paid
+2026-07-22,Biscuits (Pack),Snacks & Food,2,43.68,35.06,Rohan Agarwal,Paid
+2026-07-22,Soft Drinks (1L),Beverages,8,53.42,39.68,Sanjay Mehta,Paid
+2026-07-22,Soap (Pack of 4),Personal Care,8,91.96,71.45,Sunita Pillai,Paid
+2026-07-23,Cooking Oil (1L),Grocery Staples,7,335.33,291.94,Kiran Sharma,Paid
+2026-07-23,Soap (Pack of 4),Personal Care,4,86.68,67.35,Sunita Singh,Pending
+2026-07-23,Soap (Pack of 4),Personal Care,2,89.2,69.3,Diya Yadav,Paid
+2026-07-23,Cooking Oil (1L),Grocery Staples,3,318.0,276.85,Kabir Chopra,Paid
+2026-07-23,Sugar (1kg),Grocery Staples,4,238.59,219.54,Kiran Sharma,Paid
+2026-07-23,Biscuits (Pack),Snacks & Food,5,41.23,33.1,Isha Agarwal,Paid
+2026-07-23,Soap (Pack of 4),Personal Care,4,85.81,66.67,Aadhya Malhotra,Paid
+2026-07-23,Rice (5kg),Grocery Staples,5,328.76,298.18,Sunita Kumar,Paid
+2026-07-24,Household Items (Misc),Household,1,190.04,152.56,Riya Reddy,Paid
+2026-07-24,Soft Drinks (1L),Beverages,3,56.53,41.99,Anika Nair,Paid
+2026-07-24,Snacks (Namkeen 200g),Snacks & Food,6,79.45,63.57,Myra Reddy,Paid
+2026-07-24,Toothpaste (150g),Personal Care,4,47.34,36.63,Suresh Chopra,Paid
+2026-07-25,Stationery (Assorted),Stationery,2,139.78,88.03,Isha Verma,Partial
+2026-07-25,Wheat Flour (5kg),Grocery Staples,5,219.0,198.4,Kiran Mehta,Paid
+2026-07-25,Snacks (Namkeen 200g),Snacks & Food,3,83.84,67.08,Neha Chopra,Paid
+2026-07-25,Tea (250g),Beverages,3,128.78,107.7,Reyansh Rao,Partial
+2026-07-25,Shampoo (200ml),Personal Care,4,58.83,46.88,Sai Mehta,Paid
+2026-07-25,Wheat Flour (5kg),Grocery Staples,3,212.79,192.77,Deepak Desai,Partial
+2026-07-25,Toothpaste (150g),Personal Care,6,47.02,36.38,Ananya Kapoor,Paid
+2026-07-25,Milk (1L),Dairy,6,29.46,27.39,Sanjay Kumar,Pending
+2026-07-25,Pulses (1kg),Grocery Staples,4,159.12,140.08,Ishaan Menon,Paid
+2026-07-25,Shampoo (200ml),Personal Care,4,56.74,45.21,Mahesh Shah,Paid
+2026-07-26,Toothpaste (150g),Personal Care,3,46.76,36.18,Aadhya Menon,Paid
+2026-07-26,Sugar (1kg),Grocery Staples,2,262.68,241.71,Vivaan Bansal,Paid
+2026-07-26,Shampoo (200ml),Personal Care,4,53.62,42.73,Priya Mishra,Paid
+2026-07-26,Rice (5kg),Grocery Staples,3,302.51,274.37,Kiran Mehta,Pending
+2026-07-26,Wheat Flour (5kg),Grocery Staples,3,210.86,191.02,Riya Patel,Paid
+2026-07-26,Shampoo (200ml),Personal Care,4,54.96,43.79,Suresh Singh,Paid
+2026-07-26,Milk (1L),Dairy,3,30.95,28.78,Amit Sharma,Partial
+2026-07-26,Soft Drinks (1L),Beverages,2,57.2,42.49,Aditya Verma,Paid
+2026-07-27,Snacks (Namkeen 200g),Snacks & Food,4,82.89,66.32,Geeta Chopra,Paid
+2026-07-27,Toothpaste (150g),Personal Care,7,42.6,32.96,Kiran Mehta,Pending
+2026-07-27,Coffee (200g),Beverages,5,45.65,35.27,Rohan Gupta,Partial
+2026-07-27,Coffee (200g),Beverages,3,49.16,37.99,Aadhya Menon,Paid
+2026-07-27,Snacks (Namkeen 200g),Snacks & Food,5,79.49,63.6,Riya Agarwal,Paid
+2026-07-27,Milk (1L),Dairy,3,31.02,28.84,Diya Gupta,Paid
+2026-07-29,Toothpaste (150g),Personal Care,7,43.08,33.34,Sunita Kumar,Paid
+2026-07-29,Soft Drinks (1L),Beverages,5,52.85,39.26,Anita Kumar,Pending
+2026-07-29,Biscuits (Pack),Snacks & Food,4,43.88,35.22,Mahesh Shah,Paid
+2026-07-29,Sugar (1kg),Grocery Staples,5,215.24,198.06,Rakesh Joshi,Paid
+2026-07-30,Pulses (1kg),Grocery Staples,4,155.92,137.26,Sanjay Kumar,Paid
+2026-07-30,Soft Drinks (1L),Beverages,2,54.08,40.17,Pooja Iyer,Paid
+2026-07-30,Biscuits (Pack),Snacks & Food,4,43.02,34.53,Krishna Shah,Paid
+2026-07-30,Household Items (Misc),Household,2,193.88,155.64,Reyansh Menon,Paid
+2026-07-30,Tea (250g),Beverages,2,121.73,101.8,Amit Sharma,Paid
+2026-07-30,Coffee (200g),Beverages,6,48.33,37.35,Ramesh Singh,Pending
+2026-07-31,Toothpaste (150g),Personal Care,5,43.22,33.44,Ishaan Yadav,Paid
+2026-07-31,Rice (5kg),Grocery Staples,4,320.31,290.52,Saanvi Gupta,Paid
+2026-07-31,Biscuits (Pack),Snacks & Food,4,44.05,35.36,Kiran Mehta,Paid
+2026-07-31,Milk (1L),Dairy,1,30.6,28.45,Rajesh Menon,Paid
+2026-07-31,Tea (250g),Beverages,5,121.51,101.62,Priya Nair,Paid
+2026-07-31,Toothpaste (150g),Personal Care,4,45.83,35.46,Diya Chauhan,Partial
+2026-07-31,Household Items (Misc),Household,5,205.19,164.72,Kabir Bansal,Pending
+2026-08-01,Rice (5kg),Grocery Staples,2,330.25,299.53,Mahesh Kapoor,Pending
+2026-08-01,Shampoo (200ml),Personal Care,4,57.3,45.66,Anita Kumar,Partial
+2026-08-01,Biscuits (Pack),Snacks & Food,3,41.96,33.68,Vivaan Bansal,Paid
+2026-08-01,Coffee (200g),Beverages,3,48.93,37.81,Vikram Gupta,Paid
+2026-08-01,Sugar (1kg),Grocery Staples,3,262.75,241.78,Reyansh Chauhan,Paid
+2026-08-01,Cooking Oil (1L),Grocery Staples,2,330.84,288.03,Reyansh Chauhan,Pending
+2026-08-01,Rice (5kg),Grocery Staples,3,317.79,288.23,Sanjay Sharma,Paid
+2026-08-01,Milk (1L),Dairy,9,28.95,26.92,Suresh Reddy,Partial
+2026-08-01,Stationery (Assorted),Stationery,4,134.52,84.72,Geeta Chopra,Partial
+2026-08-01,Wheat Flour (5kg),Grocery Staples,2,226.41,205.11,Vivaan Gupta,Paid
+2026-08-01,Detergent (1kg),Household,3,70.62,55.02,Priya Yadav,Paid
+2026-08-02,Milk (1L),Dairy,4,30.44,28.3,Neha Reddy,Pending
+2026-08-02,Tea (250g),Beverages,5,127.85,106.92,Rohan Agarwal,Paid
+2026-08-02,Milk (1L),Dairy,3,28.36,26.37,Diya Yadav,Partial
+2026-08-02,Wheat Flour (5kg),Grocery Staples,3,225.19,204.01,Reyansh Malhotra,Paid
+2026-08-02,Biscuits (Pack),Snacks & Food,5,40.09,32.18,Neha Reddy,Paid
+2026-08-02,Snacks (Namkeen 200g),Snacks & Food,4,82.82,66.27,Kiran Kumar,Paid
+2026-08-02,Wheat Flour (5kg),Grocery Staples,7,216.41,196.05,Pari Pillai,Paid
+2026-08-02,Toothpaste (150g),Personal Care,10,46.73,36.16,Geeta Bansal,Partial
+2026-08-02,Sugar (1kg),Grocery Staples,4,257.68,237.11,Pari Menon,Paid
+2026-08-02,Rice (5kg),Grocery Staples,1,323.8,293.68,Pooja Mishra,Paid
+2026-08-03,Soap (Pack of 4),Personal Care,3,92.61,71.95,Neha Chauhan,Paid
+2026-08-03,Soap (Pack of 4),Personal Care,3,88.92,69.09,Pooja Joshi,Paid
+2026-08-03,Snacks (Namkeen 200g),Snacks & Food,5,86.36,69.1,Pooja Mishra,Paid
+2026-08-03,Pulses (1kg),Grocery Staples,3,162.83,143.34,Anita Desai,Partial
+2026-08-03,Soft Drinks (1L),Beverages,2,51.9,38.55,Pari Desai,Pending
+2026-08-04,Pulses (1kg),Grocery Staples,6,166.32,146.41,Neha Singh,Pending
+2026-08-04,Biscuits (Pack),Snacks & Food,2,43.9,35.24,Rakesh Joshi,Paid
+2026-08-04,Biscuits (Pack),Snacks & Food,2,40.16,32.24,Anika Desai,Paid
+2026-08-04,Pulses (1kg),Grocery Staples,4,168.63,148.45,Geeta Mehta,Paid
+2026-08-04,Detergent (1kg),Household,2,70.94,55.27,Geeta Mehta,Paid
+2026-08-05,Biscuits (Pack),Snacks & Food,3,41.41,33.24,Aadhya Menon,Paid
+2026-08-05,Household Items (Misc),Household,3,202.97,162.94,Rohan Gupta,Paid
+2026-08-05,Coffee (200g),Beverages,5,47.38,36.61,Rakesh Iyer,Paid
+2026-08-05,Biscuits (Pack),Snacks & Food,4,42.83,34.38,Geeta Agarwal,Paid
+2026-08-05,Household Items (Misc),Household,2,203.33,163.23,Anita Desai,Paid
+2026-08-05,Detergent (1kg),Household,6,70.56,54.97,Diya Kumar,Paid
+2026-08-05,Detergent (1kg),Household,3,73.73,57.44,Ananya Desai,Paid
+2026-08-06,Soap (Pack of 4),Personal Care,7,91.38,71.0,Sai Mehta,Paid
+2026-08-06,Coffee (200g),Beverages,4,46.69,36.08,Anita Rao,Paid
+2026-08-06,Detergent (1kg),Household,5,74.53,58.06,Pari Menon,Paid
+2026-08-06,Rice (5kg),Grocery Staples,3,274.58,249.04,Priya Gupta,Pending
+2026-08-06,Soft Drinks (1L),Beverages,7,57.39,42.63,Pari Kapoor,Partial
+2026-08-06,Milk (1L),Dairy,5,29.22,27.17,Diya Chauhan,Pending
+2026-08-07,Rice (5kg),Grocery Staples,5,296.39,268.82,Neha Chopra,Pending
+2026-08-07,Detergent (1kg),Household,8,68.24,53.16,Diya Kapoor,Pending
+2026-08-07,Soap (Pack of 4),Personal Care,4,83.94,65.22,Krishna Yadav,Paid
+2026-08-07,Wheat Flour (5kg),Grocery Staples,3,220.24,199.52,Saanvi Sharma,Pending
+2026-08-07,Snacks (Namkeen 200g),Snacks & Food,3,84.54,67.64,Nisha Patel,Paid
+2026-08-07,Biscuits (Pack),Snacks & Food,2,40.06,32.16,Vikram Gupta,Paid
+2026-08-07,Rice (5kg),Grocery Staples,1,323.59,293.49,Rohan Gupta,Paid
+2026-08-07,Sugar (1kg),Grocery Staples,10,251.5,231.42,Suresh Chopra,Paid
+2026-08-07,Wheat Flour (5kg),Grocery Staples,4,213.09,193.04,Geeta Desai,Pending
+2026-08-08,Soft Drinks (1L),Beverages,4,56.58,42.03,Rohan Kapoor,Paid
+2026-08-08,Cooking Oil (1L),Grocery Staples,6,345.21,300.54,Anika Nair,Paid
+2026-08-08,Coffee (200g),Beverages,3,48.78,37.69,Ramesh Singh,Partial
+2026-08-08,Toothpaste (150g),Personal Care,4,43.7,33.82,Ramesh Shah,Partial
+2026-08-08,Sugar (1kg),Grocery Staples,3,252.18,232.05,Amit Pillai,Paid
+2026-08-08,Snacks (Namkeen 200g),Snacks & Food,2,84.01,67.22,Sunita Singh,Paid
+2026-08-08,Sugar (1kg),Grocery Staples,5,267.4,246.05,Kabir Chopra,Paid
+2026-08-08,Sugar (1kg),Grocery Staples,4,253.7,233.45,Rajesh Iyer,Pending
+2026-08-08,Rice (5kg),Grocery Staples,5,261.79,237.44,Geeta Chopra,Pending
+2026-08-08,Stationery (Assorted),Stationery,3,133.77,84.24,Neha Chopra,Paid
+2026-08-08,Wheat Flour (5kg),Grocery Staples,4,221.51,200.67,Suresh Chopra,Partial
+2026-08-08,Sugar (1kg),Grocery Staples,3,238.69,219.64,Kiran Sharma,Paid
+2026-08-09,Rice (5kg),Grocery Staples,4,304.95,276.59,Sunita Singh,Paid
+2026-08-09,Rice (5kg),Grocery Staples,2,301.6,273.55,Rakesh Nair,Paid
+2026-08-09,Rice (5kg),Grocery Staples,4,333.06,302.08,Kavya Kapoor,Paid
+2026-08-09,Pulses (1kg),Grocery Staples,7,140.66,123.83,Manoj Sharma,Paid
+2026-08-09,Sugar (1kg),Grocery Staples,4,253.67,233.42,Diya Kumar,Paid
+2026-08-09,Milk (1L),Dairy,3,30.88,28.71,Pooja Verma,Paid
+2026-08-09,Toothpaste (150g),Personal Care,5,44.49,34.43,Pari Pillai,Paid
+2026-08-10,Detergent (1kg),Household,5,67.11,52.28,Pari Gupta,Paid
+2026-08-10,Milk (1L),Dairy,5,27.93,25.97,Suresh Agarwal,Paid
+2026-08-10,Cooking Oil (1L),Grocery Staples,4,345.47,300.77,Pooja Kumar,Paid
+2026-08-10,Soap (Pack of 4),Personal Care,7,90.17,70.06,Isha Joshi,Pending
+2026-08-11,Toothpaste (150g),Personal Care,5,46.07,35.65,Suresh Agarwal,Partial
+2026-08-11,Wheat Flour (5kg),Grocery Staples,5,229.26,207.69,Isha Verma,Paid
+2026-08-11,Toothpaste (150g),Personal Care,2,46.81,36.22,Isha Agarwal,Paid
+2026-08-11,Sugar (1kg),Grocery Staples,6,251.86,231.75,Sanjay Singh,Paid
+2026-08-11,Cooking Oil (1L),Grocery Staples,6,318.77,277.52,Vihaan Gupta,Paid
+2026-08-12,Toothpaste (150g),Personal Care,6,42.62,32.98,Krishna Shah,Paid
+2026-08-12,Rice (5kg),Grocery Staples,4,305.29,276.9,Geeta Kumar,Paid
+2026-08-12,Pulses (1kg),Grocery Staples,6,165.96,146.1,Kabir Desai,Paid
+2026-08-12,Wheat Flour (5kg),Grocery Staples,5,228.33,206.85,Kiran Chopra,Partial
+2026-08-12,Rice (5kg),Grocery Staples,4,307.07,278.51,Myra Reddy,Paid
+2026-08-12,Wheat Flour (5kg),Grocery Staples,3,207.08,187.6,Arjun Gupta,Pending
+2026-08-12,Milk (1L),Dairy,3,28.08,26.11,Riya Singh,Paid
+2026-08-12,Rice (5kg),Grocery Staples,4,325.8,295.5,Pooja Verma,Pending
+2026-08-12,Tea (250g),Beverages,3,117.92,98.62,Ananya Kapoor,Paid
+2026-08-13,Milk (1L),Dairy,6,30.18,28.06,Suresh Reddy,Paid
+2026-08-13,Coffee (200g),Beverages,3,47.31,36.56,Sunita Iyer,Paid
+2026-08-13,Pulses (1kg),Grocery Staples,8,171.74,151.19,Riya Singh,Paid
+2026-08-13,Soft Drinks (1L),Beverages,6,57.71,42.87,Pooja Iyer,Paid
+2026-08-14,Milk (1L),Dairy,3,28.72,26.7,Aditya Mishra,Paid
+2026-08-14,Snacks (Namkeen 200g),Snacks & Food,2,83.06,66.46,Rohan Nair,Paid
+2026-08-14,Household Items (Misc),Household,3,186.96,150.08,Pari Singh,Pending
+2026-08-14,Household Items (Misc),Household,3,189.6,152.2,Mahesh Gupta,Paid
+2026-08-15,Snacks (Namkeen 200g),Snacks & Food,3,87.68,70.16,Kiran Sharma,Pending
+2026-08-15,Household Items (Misc),Household,5,200.39,160.87,Anita Malhotra,Paid
+2026-08-15,Tea (250g),Beverages,3,119.18,99.67,Kavya Agarwal,Pending
+2026-08-15,Sugar (1kg),Grocery Staples,5,264.11,243.03,Sanjay Kumar,Paid
+2026-08-15,Household Items (Misc),Household,5,204.9,164.49,Kiran Chopra,Paid
+2026-08-15,Toothpaste (150g),Personal Care,2,46.28,35.81,Aarav Agarwal,Paid
+2026-08-15,Household Items (Misc),Household,3,187.15,150.24,Isha Agarwal,Paid
+2026-08-15,Detergent (1kg),Household,3,70.07,54.59,Pooja Kumar,Paid
+2026-08-15,Milk (1L),Dairy,3,27.66,25.72,Amit Chopra,Pending
+2026-08-15,Biscuits (Pack),Snacks & Food,5,39.98,32.09,Rakesh Iyer,Paid
+2026-08-15,Biscuits (Pack),Snacks & Food,5,42.55,34.16,Anika Desai,Paid
+2026-08-15,Detergent (1kg),Household,4,73.29,57.1,Krishna Yadav,Paid
+2026-08-15,Wheat Flour (5kg),Grocery Staples,6,223.09,202.1,Saanvi Sharma,Pending
+2026-08-15,Coffee (200g),Beverages,4,48.63,37.58,Rakesh Reddy,Paid
+2026-08-16,Pulses (1kg),Grocery Staples,4,170.16,149.8,Mahesh Kapoor,Paid
+2026-08-16,Household Items (Misc),Household,1,186.67,149.85,Ananya Singh,Partial
+2026-08-16,Snacks (Namkeen 200g),Snacks & Food,5,85.92,68.75,Aadhya Malhotra,Paid
+2026-08-16,Wheat Flour (5kg),Grocery Staples,4,214.53,194.35,Anita Chauhan,Paid
+2026-08-16,Coffee (200g),Beverages,5,46.61,36.02,Aadhya Malhotra,Paid
+2026-08-16,Shampoo (200ml),Personal Care,1,58.18,46.36,Pari Kapoor,Pending
+2026-08-16,Snacks (Namkeen 200g),Snacks & Food,5,89.42,71.55,Neha Iyer,Paid
+2026-08-17,Soft Drinks (1L),Beverages,4,53.07,39.42,Deepak Reddy,Pending
+2026-08-17,Snacks (Namkeen 200g),Snacks & Food,2,86.72,69.39,Riya Nair,Paid
+2026-08-17,Shampoo (200ml),Personal Care,6,53.09,42.3,Reyansh Chauhan,Pending
+2026-08-17,Snacks (Namkeen 200g),Snacks & Food,3,82.17,65.75,Priya Mishra,Paid
+2026-08-17,Shampoo (200ml),Personal Care,2,57.06,45.47,Pari Agarwal,Paid
+2026-08-17,Snacks (Namkeen 200g),Snacks & Food,5,88.97,71.19,Diya Kumar,Paid
+2026-08-17,Coffee (200g),Beverages,4,45.19,34.92,Pari Iyer,Paid
+2026-08-17,Toothpaste (150g),Personal Care,2,45.91,35.53,Krishna Shah,Paid
+2026-08-17,Household Items (Misc),Household,1,206.68,165.92,Sai Chauhan,Paid
+2026-08-17,Detergent (1kg),Household,2,71.06,55.36,Vikram Reddy,Paid
+2026-08-17,Snacks (Namkeen 200g),Snacks & Food,1,83.36,66.7,Kabir Chopra,Partial
+2026-08-17,Biscuits (Pack),Snacks & Food,4,42.46,34.08,Pari Yadav,Paid
+2026-08-17,Milk (1L),Dairy,3,29.31,27.25,Neha Kapoor,Pending
+2026-08-18,Rice (5kg),Grocery Staples,1,250.41,227.12,Saanvi Kapoor,Paid
+2026-08-18,Coffee (200g),Beverages,4,44.97,34.75,Reyansh Menon,Paid
+2026-08-18,Pulses (1kg),Grocery Staples,8,162.28,142.86,Anita Mishra,Paid
+2026-08-18,Cooking Oil (1L),Grocery Staples,5,347.88,302.86,Vivaan Bansal,Paid
+2026-08-18,Biscuits (Pack),Snacks & Food,4,43.24,34.71,Aditya Verma,Paid
+2026-08-18,Toothpaste (150g),Personal Care,3,44.66,34.56,Aadhya Mishra,Paid
+2026-08-19,Biscuits (Pack),Snacks & Food,6,43.61,35.01,Ishaan Menon,Paid
+2026-08-19,Soft Drinks (1L),Beverages,4,45.06,33.47,Reyansh Malhotra,Paid
+2026-08-19,Shampoo (200ml),Personal Care,2,59.22,47.19,Vihaan Bansal,Paid
+2026-08-19,Stationery (Assorted),Stationery,5,126.4,79.6,Vivaan Bansal,Paid
+2026-08-19,Tea (250g),Beverages,6,124.71,104.3,Sunita Kumar,Paid
+2026-08-19,Household Items (Misc),Household,4,188.62,151.42,Amit Pillai,Paid
+2026-08-19,Sugar (1kg),Grocery Staples,7,254.18,233.89,Aarav Menon,Pending
+2026-08-19,Soap (Pack of 4),Personal Care,3,85.84,66.69,Pooja Joshi,Pending
+2026-08-19,Biscuits (Pack),Snacks & Food,8,41.28,33.14,Aadhya Shah,Paid
+2026-08-20,Soft Drinks (1L),Beverages,4,53.79,39.95,Vivaan Patel,Paid
+2026-08-20,Stationery (Assorted),Stationery,5,125.57,79.08,Sanjay Rao,Pending
+2026-08-22,Soft Drinks (1L),Beverages,5,57.13,42.44,Ramesh Shah,Paid
+2026-08-22,Shampoo (200ml),Personal Care,6,56.31,44.87,Sanjay Kumar,Paid
+2026-08-22,Rice (5kg),Grocery Staples,2,326.26,295.92,Neha Chauhan,Partial
+2026-08-22,Pulses (1kg),Grocery Staples,1,171.13,150.65,Pari Gupta,Paid
+2026-08-22,Household Items (Misc),Household,7,200.24,160.75,Diya Desai,Paid
+2026-08-22,Coffee (200g),Beverages,2,45.72,35.33,Sunita Nair,Paid
+2026-08-22,Pulses (1kg),Grocery Staples,2,171.93,151.35,Kavya Agarwal,Paid
+2026-08-22,Coffee (200g),Beverages,9,47.88,37.0,Pari Iyer,Partial
+2026-08-22,Coffee (200g),Beverages,3,46.44,35.89,Deepak Desai,Paid
+2026-08-22,Cooking Oil (1L),Grocery Staples,3,318.03,276.88,Diya Yadav,Paid
+2026-08-23,Sugar (1kg),Grocery Staples,5,243.18,223.77,Manoj Sharma,Paid
+2026-08-23,Biscuits (Pack),Snacks & Food,3,41.02,32.93,Aditya Mishra,Paid
+2026-08-23,Wheat Flour (5kg),Grocery Staples,5,211.65,191.74,Rohan Nair,Paid
+2026-08-23,Soap (Pack of 4),Personal Care,2,86.57,67.26,Sai Chauhan,Paid
+2026-08-23,Soft Drinks (1L),Beverages,2,53.55,39.78,Anita Bansal,Paid
+2026-08-23,Rice (5kg),Grocery Staples,5,297.54,269.87,Krishna Singh,Pending
+2026-08-24,Tea (250g),Beverages,2,122.31,102.29,Rakesh Nair,Paid
+2026-08-24,Tea (250g),Beverages,12,123.8,103.54,Arjun Gupta,Paid
+2026-08-24,Toothpaste (150g),Personal Care,3,45.91,35.53,Aarav Menon,Paid
+2026-08-24,Biscuits (Pack),Snacks & Food,1,40.55,32.55,Anita Chauhan,Paid
+2026-08-24,Detergent (1kg),Household,6,70.22,54.71,Ishaan Yadav,Paid
+2026-08-24,Milk (1L),Dairy,4,30.35,28.22,Ananya Singh,Paid
+2026-08-24,Soft Drinks (1L),Beverages,5,52.39,38.91,Vihaan Agarwal,Paid
+2026-08-24,Pulses (1kg),Grocery Staples,23,157.42,138.58,Ananya Sharma,Partial
+2026-08-24,Snacks (Namkeen 200g),Snacks & Food,3,80.07,64.07,Ananya Sharma,Paid
+2026-08-24,Milk (1L),Dairy,7,28.21,26.23,Pari Iyer,Paid
+2026-08-24,Wheat Flour (5kg),Grocery Staples,5,229.33,207.76,Saanvi Kapoor,Paid
+2026-08-24,Rice (5kg),Grocery Staples,4,320.2,290.42,Rohan Kapoor,Partial
+2026-08-24,Soft Drinks (1L),Beverages,12,52.72,39.16,Priya Nair,Partial
+2026-08-24,Shampoo (200ml),Personal Care,3,58.13,46.32,Kabir Chopra,Pending
+2026-08-24,Detergent (1kg),Household,3,68.87,53.65,Ananya Mehta,Pending
+2026-08-24,Cooking Oil (1L),Grocery Staples,2,272.48,237.22,Geeta Bansal,Paid
+2026-08-24,Pulses (1kg),Grocery Staples,17,156.17,137.48,Rajesh Sharma,Paid
+2026-08-24,Wheat Flour (5kg),Grocery Staples,11,226.28,204.99,Manoj Sharma,Paid
+2026-08-24,Soap (Pack of 4),Personal Care,10,89.64,69.65,Neha Iyer,Paid
+2026-08-24,Biscuits (Pack),Snacks & Food,3,41.47,33.29,Anika Iyer,Paid
+2026-08-24,Sugar (1kg),Grocery Staples,4,266.94,245.63,Diya Chauhan,Paid
+2026-08-24,Sugar (1kg),Grocery Staples,4,246.37,226.7,Ramesh Agarwal,Paid
+2026-08-24,Shampoo (200ml),Personal Care,5,55.28,44.05,Krishna Nair,Partial
+2026-08-24,Detergent (1kg),Household,5,71.67,55.84,Arjun Reddy,Partial
+2026-08-24,Coffee (200g),Beverages,3,45.81,35.4,Neha Singh,Paid
+2026-08-24,Detergent (1kg),Household,4,68.43,53.31,Riya Nair,Pending
+2026-08-24,Milk (1L),Dairy,4,30.4,28.27,Reyansh Rao,Paid
+2026-08-24,Household Items (Misc),Household,3,207.71,166.74,Anika Iyer,Paid
+2026-08-24,Sugar (1kg),Grocery Staples,2,247.2,227.47,Rohan Gupta,Partial
+2026-08-24,Tea (250g),Beverages,8,112.94,94.45,Nisha Patel,Pending
+2026-08-24,Tea (250g),Beverages,2,126.64,105.91,Aadhya Menon,Paid
+2026-08-24,Shampoo (200ml),Personal Care,19,55.44,44.18,Aadhya Desai,Paid
+2026-08-24,Coffee (200g),Beverages,6,44.36,34.28,Aditya Desai,Paid
+2026-08-24,Biscuits (Pack),Snacks & Food,10,41.3,33.15,Diya Kumar,Paid
+2026-08-24,Tea (250g),Beverages,2,124.21,103.88,Deepak Chauhan,Paid
+2026-08-25,Toothpaste (150g),Personal Care,4,45.45,35.17,Rajesh Iyer,Paid
+2026-08-25,Household Items (Misc),Household,3,195.6,157.02,Rakesh Bansal,Paid
+2026-08-25,Sugar (1kg),Grocery Staples,4,239.36,220.25,Saanvi Sharma,Pending
+2026-08-25,Wheat Flour (5kg),Grocery Staples,4,231.33,209.57,Mahesh Kapoor,Paid
+2026-08-25,Toothpaste (150g),Personal Care,2,47.03,36.39,Anika Kumar,Paid
+2026-08-25,Milk (1L),Dairy,2,27.98,26.02,Rohan Agarwal,Paid
+2026-08-25,Wheat Flour (5kg),Grocery Staples,1,190.59,172.66,Aarav Agarwal,Paid
+2026-08-26,Wheat Flour (5kg),Grocery Staples,5,220.03,199.33,Diya Kumar,Paid
+2026-08-26,Soap (Pack of 4),Personal Care,2,89.24,69.34,Mahesh Gupta,Paid
+2026-08-26,Soap (Pack of 4),Personal Care,4,85.8,66.66,Vihaan Gupta,Paid
+2026-08-26,Sugar (1kg),Grocery Staples,4,254.52,234.2,Diya Kapoor,Paid
+2026-08-26,Milk (1L),Dairy,7,28.77,26.75,Ramesh Singh,Paid
+2026-08-26,Toothpaste (150g),Personal Care,3,37.59,29.09,Reyansh Desai,Paid
+2026-08-26,Soft Drinks (1L),Beverages,2,57.58,42.77,Vivaan Kumar,Paid
+2026-08-26,Wheat Flour (5kg),Grocery Staples,4,227.57,206.16,Pari Singh,Paid
+2026-08-26,Biscuits (Pack),Snacks & Food,4,42.1,33.8,Sunita Kumar,Paid
+2026-08-26,Pulses (1kg),Grocery Staples,4,161.68,142.33,Myra Reddy,Paid
+2026-08-26,Pulses (1kg),Grocery Staples,3,162.35,142.92,Vihaan Kapoor,Partial
+2026-08-27,Cooking Oil (1L),Grocery Staples,3,319.72,278.35,Geeta Bansal,Partial
+2026-08-27,Pulses (1kg),Grocery Staples,4,162.36,142.93,Ananya Chopra,Pending
+2026-08-27,Pulses (1kg),Grocery Staples,2,156.48,137.75,Aditya Verma,Paid
+2026-08-27,Coffee (200g),Beverages,2,47.69,36.85,Deepak Chauhan,Paid
+2026-08-27,Milk (1L),Dairy,6,30.24,28.12,Nisha Chauhan,Paid
+2026-08-27,Rice (5kg),Grocery Staples,4,264.15,239.58,Kiran Mehta,Paid
+2026-08-27,Stationery (Assorted),Stationery,6,132.24,83.28,Isha Bansal,Pending
+2026-08-27,Toothpaste (150g),Personal Care,8,38.65,29.91,Meera Chauhan,Paid
+2026-08-27,Snacks (Namkeen 200g),Snacks & Food,4,82.78,66.24,Amit Mehta,Paid
+2026-08-27,Pulses (1kg),Grocery Staples,4,154.61,136.11,Kiran Nair,Pending
+2026-08-27,Rice (5kg),Grocery Staples,2,296.49,268.91,Isha Sharma,Pending
+2026-08-27,Shampoo (200ml),Personal Care,2,51.79,41.27,Amit Sharma,Paid
+2026-08-28,Soft Drinks (1L),Beverages,3,51.35,38.14,Riya Agarwal,Paid
+2026-08-28,Snacks (Namkeen 200g),Snacks & Food,4,79.71,63.78,Aditya Verma,Pending
+2026-08-28,Coffee (200g),Beverages,4,49.14,37.97,Aarav Yadav,Paid
+2026-08-29,Soft Drinks (1L),Beverages,1,54.07,40.16,Reyansh Menon,Paid
+2026-08-29,Pulses (1kg),Grocery Staples,4,156.71,137.95,Amit Sharma,Paid
+2026-08-29,Soap (Pack of 4),Personal Care,1,88.55,68.8,Reyansh Chauhan,Partial
+2026-08-29,Milk (1L),Dairy,4,27.59,25.65,Ananya Desai,Paid
+2026-08-29,Biscuits (Pack),Snacks & Food,2,43.53,34.94,Ramesh Mehta,Paid
+2026-08-29,Coffee (200g),Beverages,5,46.51,35.94,Sunita Nair,Paid
+2026-08-29,Soap (Pack of 4),Personal Care,2,88.81,69.0,Nisha Chauhan,Paid
+2026-08-29,Stationery (Assorted),Stationery,3,133.53,84.09,Pooja Joshi,Partial
+2026-08-29,Rice (5kg),Grocery Staples,4,316.85,287.38,Rakesh Bansal,Partial
+2026-08-29,Biscuits (Pack),Snacks & Food,4,41.3,33.15,Neha Singh,Paid
+2026-08-29,Snacks (Namkeen 200g),Snacks & Food,3,83.11,66.5,Suresh Gupta,Paid
+2026-08-29,Toothpaste (150g),Personal Care,7,43.67,33.79,Rohan Kapoor,Paid
+2026-08-29,Milk (1L),Dairy,6,28.5,26.5,Sanjay Kumar,Paid
+2026-08-29,Rice (5kg),Grocery Staples,4,306.32,277.83,Geeta Reddy,Paid
+2026-08-30,Snacks (Namkeen 200g),Snacks & Food,4,82.77,66.23,Riya Nair,Partial
+2026-08-30,Coffee (200g),Beverages,2,47.57,36.76,Neha Chopra,Pending
+2026-08-30,Biscuits (Pack),Snacks & Food,4,40.87,32.81,Vivaan Bansal,Paid
+2026-08-30,Coffee (200g),Beverages,3,49.01,37.87,Pooja Mehta,Paid
+2026-08-30,Cooking Oil (1L),Grocery Staples,3,341.2,297.05,Kiran Mehta,Paid
+2026-08-30,Stationery (Assorted),Stationery,4,134.67,84.81,Ananya Nair,Paid
+2026-08-30,Biscuits (Pack),Snacks & Food,4,39.23,31.49,Riya Singh,Paid
+2026-08-30,Soap (Pack of 4),Personal Care,4,82.66,64.22,Reyansh Chopra,Paid
+2026-08-31,Soft Drinks (1L),Beverages,5,51.54,38.28,Kavya Shah,Paid
+2026-08-31,Rice (5kg),Grocery Staples,4,330.92,300.14,Riya Agarwal,Paid
+2026-08-31,Sugar (1kg),Grocery Staples,5,239.52,220.4,Vikram Reddy,Pending
+2026-08-31,Soft Drinks (1L),Beverages,3,54.73,40.65,Nisha Yadav,Paid
+2026-09-01,Soft Drinks (1L),Beverages,1,53.38,39.65,Rohan Gupta,Paid
+2026-09-02,Wheat Flour (5kg),Grocery Staples,5,214.35,194.19,Pari Gupta,Pending
+2026-09-02,Detergent (1kg),Household,2,71.7,55.86,Priya Gupta,Paid
+2026-09-02,Coffee (200g),Beverages,4,48.36,37.37,Mahesh Shah,Paid
+2026-09-02,Coffee (200g),Beverages,5,46.27,35.75,Ramesh Shah,Paid
+2026-09-02,Cooking Oil (1L),Grocery Staples,6,324.36,282.39,Ramesh Mehta,Partial
+2026-09-02,Shampoo (200ml),Personal Care,4,55.5,44.22,Vikram Gupta,Paid
+2026-09-02,Wheat Flour (5kg),Grocery Staples,7,228.46,206.97,Rajesh Menon,Paid
+2026-09-02,Snacks (Namkeen 200g),Snacks & Food,5,86.24,69.0,Kiran Kapoor,Paid
+2026-09-02,Detergent (1kg),Household,3,66.63,51.91,Rakesh Joshi,Paid
+2026-09-02,Snacks (Namkeen 200g),Snacks & Food,5,79.75,63.81,Reyansh Patel,Paid
+2026-09-03,Milk (1L),Dairy,4,28.73,26.71,Sanjay Menon,Paid
+2026-09-03,Household Items (Misc),Household,6,190.43,152.87,Anita Desai,Paid
+2026-09-03,Shampoo (200ml),Personal Care,5,57.74,46.01,Diya Kumar,Paid
+2026-09-03,Coffee (200g),Beverages,2,48.18,37.23,Pari Pillai,Paid
+2026-09-03,Pulses (1kg),Grocery Staples,6,156.1,137.42,Anita Rao,Partial
+2026-09-03,Toothpaste (150g),Personal Care,4,43.78,33.88,Ramesh Gupta,Paid
+2026-09-03,Tea (250g),Beverages,5,120.32,100.63,Ananya Kapoor,Paid
+2026-09-03,Soft Drinks (1L),Beverages,4,47.29,35.13,Meera Chauhan,Paid
+2026-09-03,Cooking Oil (1L),Grocery Staples,3,354.83,308.92,Anika Rao,Paid
+2026-09-03,Stationery (Assorted),Stationery,3,132.46,83.42,Aarav Chopra,Paid
+2026-09-03,Coffee (200g),Beverages,3,43.46,33.58,Pooja Kumar,Paid
+2026-09-04,Coffee (200g),Beverages,2,45.05,34.81,Reyansh Patel,Paid
+2026-09-04,Sugar (1kg),Grocery Staples,4,252.86,232.67,Pooja Mishra,Paid
+2026-09-04,Pulses (1kg),Grocery Staples,2,168.46,148.3,Anika Shah,Pending
+2026-09-05,Tea (250g),Beverages,1,104.42,87.33,Krishna Singh,Paid
+2026-09-05,Wheat Flour (5kg),Grocery Staples,4,227.86,206.43,Geeta Agarwal,Paid
+2026-09-05,Sugar (1kg),Grocery Staples,3,266.51,245.24,Diya Chauhan,Paid
+2026-09-05,Household Items (Misc),Household,1,184.84,148.38,Anita Rao,Pending
+2026-09-05,Coffee (200g),Beverages,6,44.29,34.22,Neha Singh,Paid
+2026-09-05,Pulses (1kg),Grocery Staples,3,164.13,144.49,Isha Joshi,Partial
+2026-09-05,Detergent (1kg),Household,5,69.01,53.76,Rajesh Iyer,Paid
+2026-09-05,Pulses (1kg),Grocery Staples,5,165.12,145.36,Geeta Desai,Paid
+2026-09-05,Biscuits (Pack),Snacks & Food,2,39.76,31.92,Kiran Sharma,Partial
+2026-09-05,Snacks (Namkeen 200g),Snacks & Food,3,89.38,71.52,Diya Chauhan,Paid
+2026-09-05,Milk (1L),Dairy,3,29.8,27.71,Aditya Desai,Pending
+2026-09-05,Tea (250g),Beverages,2,124.15,103.83,Anika Shah,Paid
+2026-09-05,Milk (1L),Dairy,2,29.49,27.42,Ananya Shah,Paid
+2026-09-05,Toothpaste (150g),Personal Care,4,43.73,33.84,Arjun Joshi,Paid
+2026-09-06,Snacks (Namkeen 200g),Snacks & Food,6,79.92,63.95,Nisha Pillai,Paid
+2026-09-06,Rice (5kg),Grocery Staples,6,312.01,282.99,Sunita Kumar,Paid
+2026-09-06,Detergent (1kg),Household,2,66.9,52.12,Anita Rao,Paid
+2026-09-07,Rice (5kg),Grocery Staples,5,324.43,294.26,Pooja Kumar,Paid
+2026-09-07,Coffee (200g),Beverages,2,46.97,36.29,Amit Agarwal,Paid
+2026-09-07,Shampoo (200ml),Personal Care,4,59.44,47.36,Aadhya Desai,Pending
+2026-09-07,Cooking Oil (1L),Grocery Staples,4,323.32,281.48,Pooja Verma,Paid
+2026-09-07,Sugar (1kg),Grocery Staples,5,247.56,227.8,Arjun Reddy,Paid
+2026-09-07,Wheat Flour (5kg),Grocery Staples,5,175.28,158.79,Vivaan Patel,Partial
+2026-09-07,Tea (250g),Beverages,3,121.98,102.01,Vihaan Shah,Paid
+2026-09-07,Sugar (1kg),Grocery Staples,3,245.92,226.29,Isha Bansal,Paid
+2026-09-07,Household Items (Misc),Household,4,195.11,156.63,Riya Desai,Paid
+2026-09-07,Toothpaste (150g),Personal Care,4,43.2,33.43,Manoj Sharma,Partial
+2026-09-07,Cooking Oil (1L),Grocery Staples,3,332.77,289.71,Saanvi Mishra,Pending
+2026-09-08,Rice (5kg),Grocery Staples,5,313.48,284.32,Ananya Nair,Paid
+2026-09-08,Wheat Flour (5kg),Grocery Staples,3,229.48,207.89,Rohan Kapoor,Paid
+2026-09-08,Soft Drinks (1L),Beverages,4,51.87,38.53,Ananya Yadav,Paid
+2026-09-08,Wheat Flour (5kg),Grocery Staples,1,214.56,194.38,Ananya Kapoor,Partial
+2026-09-08,Coffee (200g),Beverages,1,46.84,36.19,Vihaan Rao,Paid
+2026-09-08,Stationery (Assorted),Stationery,3,125.48,79.02,Amit Pillai,Paid
+2026-09-08,Wheat Flour (5kg),Grocery Staples,6,229.21,207.65,Kiran Mehta,Paid
+2026-09-08,Snacks (Namkeen 200g),Snacks & Food,5,87.59,70.08,Pari Yadav,Paid
+2026-09-08,Coffee (200g),Beverages,3,49.01,37.87,Diya Gupta,Paid
+2026-09-08,Milk (1L),Dairy,3,29.24,27.19,Anita Desai,Paid
+2026-09-08,Cooking Oil (1L),Grocery Staples,9,336.9,293.31,Manoj Reddy,Pending
+2026-09-09,Wheat Flour (5kg),Grocery Staples,3,201.36,182.42,Rohan Agarwal,Pending
+2026-09-09,Soft Drinks (1L),Beverages,7,55.0,40.85,Reyansh Rao,Paid
+2026-09-09,Tea (250g),Beverages,3,118.98,99.5,Ananya Rao,Paid
+2026-09-09,Wheat Flour (5kg),Grocery Staples,4,219.2,198.58,Saanvi Mehta,Paid
+2026-09-09,Soap (Pack of 4),Personal Care,5,87.86,68.26,Manoj Verma,Pending
+2026-09-09,Soft Drinks (1L),Beverages,9,55.99,41.59,Arjun Joshi,Pending
+2026-09-09,Milk (1L),Dairy,4,30.17,28.05,Geeta Kumar,Paid
+2026-09-10,Soft Drinks (1L),Beverages,4,54.23,40.28,Sanjay Sharma,Partial
+2026-09-10,Rice (5kg),Grocery Staples,4,299.15,271.33,Diya Kapoor,Paid
+2026-09-10,Stationery (Assorted),Stationery,5,129.21,81.37,Kiran Kapoor,Paid
+2026-09-10,Cooking Oil (1L),Grocery Staples,1,346.11,301.32,Sunita Pillai,Partial
+2026-09-10,Coffee (200g),Beverages,3,45.16,34.9,Krishna Malhotra,Paid
+2026-09-10,Wheat Flour (5kg),Grocery Staples,4,225.79,204.55,Sai Mehta,Paid
+2026-09-10,Pulses (1kg),Grocery Staples,8,163.17,143.64,Ananya Shah,Paid
+2026-09-10,Biscuits (Pack),Snacks & Food,4,41.59,33.39,Anika Kumar,Paid
+2026-09-10,Cooking Oil (1L),Grocery Staples,6,345.87,301.11,Neha Reddy,Paid
+2026-09-11,Biscuits (Pack),Snacks & Food,1,41.47,33.29,Nisha Chopra,Paid
+2026-09-11,Household Items (Misc),Household,2,196.71,157.91,Pooja Verma,Paid
+2026-09-11,Household Items (Misc),Household,4,192.25,154.33,Diya Yadav,Partial
+2026-09-11,Cooking Oil (1L),Grocery Staples,5,344.57,299.98,Amit Chopra,Paid
+2026-09-12,Tea (250g),Beverages,6,121.11,101.29,Riya Patel,Paid
+2026-09-12,Rice (5kg),Grocery Staples,7,323.67,293.57,Pooja Singh,Paid
+2026-09-12,Household Items (Misc),Household,2,201.23,161.54,Diya Kapoor,Paid
+2026-09-12,Snacks (Namkeen 200g),Snacks & Food,2,80.92,64.75,Pari Singh,Paid
+2026-09-12,Pulses (1kg),Grocery Staples,2,158.13,139.2,Rohan Agarwal,Paid
+2026-09-12,Coffee (200g),Beverages,8,46.78,36.15,Ananya Chopra,Paid
+2026-09-12,Shampoo (200ml),Personal Care,3,54.06,43.08,Arjun Reddy,Paid
+2026-09-12,Household Items (Misc),Household,4,198.28,159.17,Rakesh Reddy,Paid
+2026-09-12,Shampoo (200ml),Personal Care,3,53.04,42.26,Anika Kumar,Pending
+2026-09-13,Sugar (1kg),Grocery Staples,3,240.51,221.31,Ananya Singh,Paid
+2026-09-13,Pulses (1kg),Grocery Staples,2,166.82,146.85,Aarav Agarwal,Pending
+2026-09-13,Tea (250g),Beverages,3,116.55,97.47,Rakesh Joshi,Paid
+2026-09-13,Rice (5kg),Grocery Staples,2,298.09,270.37,Vihaan Gupta,Partial
+2026-09-13,Snacks (Namkeen 200g),Snacks & Food,3,82.29,65.84,Aadhya Desai,Paid
+2026-09-13,Pulses (1kg),Grocery Staples,9,156.24,137.54,Nisha Kapoor,Paid
+2026-09-14,Milk (1L),Dairy,2,29.59,27.51,Ishaan Gupta,Paid
+2026-09-14,Milk (1L),Dairy,1,28.44,26.44,Rohan Nair,Paid
+2026-09-14,Tea (250g),Beverages,4,119.24,99.72,Kiran Nair,Paid
+2026-09-14,Cooking Oil (1L),Grocery Staples,3,326.4,284.16,Sai Shah,Pending
+2026-09-14,Cooking Oil (1L),Grocery Staples,1,319.21,277.9,Ananya Nair,Paid
+2026-09-15,Milk (1L),Dairy,3,28.17,26.19,Kiran Kapoor,Partial
+2026-09-15,Detergent (1kg),Household,4,72.56,56.53,Kiran Chopra,Paid
+2026-09-15,Tea (250g),Beverages,2,123.99,103.69,Kavya Agarwal,Paid
+2026-09-15,Sugar (1kg),Grocery Staples,4,258.79,238.13,Vivaan Bansal,Partial
+2026-09-15,Sugar (1kg),Grocery Staples,7,249.67,229.74,Kiran Kumar,Paid
+2026-09-15,Cooking Oil (1L),Grocery Staples,4,345.27,300.59,Kabir Bansal,Paid
+2026-09-15,Shampoo (200ml),Personal Care,3,54.9,43.75,Anika Rao,Pending
+2026-09-15,Sugar (1kg),Grocery Staples,2,254.62,234.29,Nisha Chopra,Paid
+2026-09-16,Rice (5kg),Grocery Staples,4,298.31,270.57,Sanjay Gupta,Paid
+2026-09-16,Rice (5kg),Grocery Staples,2,300.5,272.55,Sunita Nair,Partial
+2026-09-16,Biscuits (Pack),Snacks & Food,5,42.75,34.32,Riya Patel,Paid
+2026-09-16,Tea (250g),Beverages,3,115.56,96.64,Vivaan Bansal,Pending
+2026-09-16,Tea (250g),Beverages,3,125.44,104.91,Rakesh Iyer,Paid
+2026-09-16,Rice (5kg),Grocery Staples,5,303.5,275.27,Sanjay Gupta,Pending
+2026-09-17,Snacks (Namkeen 200g),Snacks & Food,7,87.45,69.97,Ishaan Gupta,Paid
+2026-09-17,Rice (5kg),Grocery Staples,2,333.18,302.19,Pooja Shah,Paid
+2026-09-17,Tea (250g),Beverages,8,122.46,102.41,Anita Mishra,Pending
+2026-09-17,Soap (Pack of 4),Personal Care,3,89.12,69.24,Pooja Mehta,Paid
+2026-09-17,Soap (Pack of 4),Personal Care,7,83.67,65.01,Kiran Mehta,Pending
+2026-09-17,Toothpaste (150g),Personal Care,2,44.08,34.11,Mahesh Shah,Paid
+2026-09-17,Wheat Flour (5kg),Grocery Staples,3,225.27,204.08,Pooja Shah,Paid
+2026-09-17,Sugar (1kg),Grocery Staples,3,258.0,237.4,Krishna Yadav,Pending
+2026-09-18,Milk (1L),Dairy,1,28.5,26.5,Rajesh Sharma,Paid
+2026-09-18,Household Items (Misc),Household,4,170.4,136.79,Suresh Singh,Paid
+2026-09-18,Sugar (1kg),Grocery Staples,4,248.03,228.23,Vihaan Gupta,Paid
+2026-09-18,Household Items (Misc),Household,1,196.37,157.64,Krishna Yadav,Pending
+2026-09-18,Snacks (Namkeen 200g),Snacks & Food,4,87.38,69.92,Rakesh Nair,Paid
